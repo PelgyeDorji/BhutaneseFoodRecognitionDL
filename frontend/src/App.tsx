@@ -49,7 +49,7 @@ function NotFound() {
   return (
     <div className="py-10">
       <h1 className="font-serif text-[32px] font-semibold">Page not found</h1>
-      <p className="mt-2 text-muted">That address doesn’t lead anywhere in Druk Lens.</p>
+      <p className="mt-2 text-muted">That address doesn’t lead anywhere in Druk Dishes.</p>
       <Link to="/" className="mt-6 inline-block font-medium underline underline-offset-4">
         Back to scanning
       </Link>

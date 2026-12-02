@@ -19,7 +19,7 @@ from app.services.images import (
     save_image,
     thumb_name,
 )
-from app.services.predictor import get_predictor
+from app.services.predictor import PredictorUnavailable, get_predictor
 
 router = APIRouter(tags=["predictions"])
 
@@ -65,8 +65,15 @@ async def predict(
     except ImageRejected as exc:
         raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, str(exc)) from None
 
-    predictor = get_predictor()
-    guesses = await run_in_threadpool(predictor.predict, image)
+    try:
+        result = await run_in_threadpool(get_predictor().predict, image)
+    except PredictorUnavailable:
+        # Fail closed: no guess and nothing stored rather than a made-up answer.
+        raise HTTPException(
+            status.HTTP_503_SERVICE_UNAVAILABLE,
+            "The recognition model isn't available right now. Please try again in a minute.",
+        ) from None
+    guesses = result.guesses
     image_path = await run_in_threadpool(save_image, image)
 
     best = guesses[0]
@@ -75,7 +82,7 @@ async def predict(
         image_path=image_path,
         predicted_food=best.slug,
         confidence=round(best.confidence, 4),
-        model_used=predictor.name,
+        model_used=result.model,
     )
     db.add(prediction)
     db.commit()

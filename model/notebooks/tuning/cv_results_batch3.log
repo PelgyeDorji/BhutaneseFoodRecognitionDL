@@ -1,0 +1,5 @@
+RESULT mnv2_256_strong fold=0 acc=0.811 acc_tta=0.817 n=169 min=4.2
+RESULT mnv2_256_strong fold=1 acc=0.834 acc_tta=0.846 n=169 min=4.3
+RESULT mnv2_256_strong fold=2 acc=0.899 acc_tta=0.899 n=169 min=4.2
+RESULT mnv2_256_strong fold=3 acc=0.799 acc_tta=0.799 n=169 min=4.3
+RESULT mnv2_256_strong fold=4 acc=0.810 acc_tta=0.815 n=168 min=4.3

@@ -1,0 +1,109 @@
+RESULT mnv2_s42             val_acc=0.803 val_acc_tta=0.803 min=3.1 cfg={'size': 224, 'mixup': 0.0, 'lr2': 0.0001, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 32, 'seed': 42, 'alpha': 1.4}
+RESULT eff_s42              val_acc=0.845 val_acc_tta=0.838 min=4.7 cfg={'size': 224, 'mixup': 0.2, 'lr2': 0.0003, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 32, 'seed': 42, 'alpha': 1.4}
+RESULT mnv2_s1              val_acc=0.796 val_acc_tta=0.782 min=3.1 cfg={'size': 224, 'mixup': 0.0, 'lr2': 0.0001, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 32, 'seed': 1, 'alpha': 1.4}
+RESULT eff_s1               val_acc=0.838 val_acc_tta=0.838 min=4.1 cfg={'size': 224, 'mixup': 0.2, 'lr2': 0.0003, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 32, 'seed': 1, 'alpha': 1.4}
+RESULT mnv2_s2              val_acc=0.775 val_acc_tta=0.782 min=3.3 cfg={'size': 224, 'mixup': 0.0, 'lr2': 0.0001, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 32, 'seed': 2, 'alpha': 1.4}
+RESULT eff_s2               val_acc=0.789 val_acc_tta=0.810 min=6.2 cfg={'size': 224, 'mixup': 0.2, 'lr2': 0.0003, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 32, 'seed': 2, 'alpha': 1.4}
+RESULT eff256_s42           val_acc=0.852 val_acc_tta=0.845 min=9.4 cfg={'size': 256, 'mixup': 0.2, 'lr2': 0.0003, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 16, 'seed': 42, 'alpha': 1.4}
+RESULT mnv2_256_s42         val_acc=0.796 val_acc_tta=0.796 min=5.2 cfg={'size': 256, 'mixup': 0.0, 'lr2': 0.0001, 'ep1': 15, 'ep2': 40, 'wd': 0.0001, 'drop': 0.3, 'ls': 0.1, 'bs': 16, 'seed': 42, 'alpha': 1.4}
+eff256_s42                                                   acc=0.852 f1=0.837 top3=0.965
+eff256_s42 +flipTTA                                          acc=0.845 f1=0.833 top3=0.958
+eff_s1                                                       acc=0.838 f1=0.821 top3=0.944
+eff_s1 +flipTTA                                              acc=0.838 f1=0.821 top3=0.951
+eff_s2                                                       acc=0.789 f1=0.774 top3=0.965
+eff_s2 +flipTTA                                              acc=0.810 f1=0.794 top3=0.958
+eff_s42                                                      acc=0.845 f1=0.831 top3=0.951
+eff_s42 +flipTTA                                             acc=0.838 f1=0.817 top3=0.951
+mnv2_256_s42                                                 acc=0.796 f1=0.772 top3=0.965
+mnv2_256_s42 +flipTTA                                        acc=0.796 f1=0.771 top3=0.958
+mnv2_s1                                                      acc=0.796 f1=0.780 top3=0.951
+mnv2_s1 +flipTTA                                             acc=0.782 f1=0.762 top3=0.944
+mnv2_s2                                                      acc=0.775 f1=0.757 top3=0.944
+mnv2_s2 +flipTTA                                             acc=0.782 f1=0.768 top3=0.944
+mnv2_s42                                                     acc=0.803 f1=0.783 top3=0.930
+mnv2_s42 +flipTTA                                            acc=0.803 f1=0.790 top3=0.930
+eff256_s42 + eff_s1 +TTA                                     acc=0.838 f1=0.819 top3=0.951
+eff256_s42 + eff_s2 +TTA                                     acc=0.831 f1=0.816 top3=0.965
+eff256_s42 + eff_s42 +TTA                                    acc=0.845 f1=0.829 top3=0.958
+eff256_s42 + mnv2_256_s42 +TTA                               acc=0.810 f1=0.786 top3=0.958
+eff256_s42 + mnv2_s1 +TTA                                    acc=0.803 f1=0.782 top3=0.951
+eff256_s42 + mnv2_s2 +TTA                                    acc=0.831 f1=0.813 top3=0.944
+eff256_s42 + mnv2_s42 +TTA                                   acc=0.817 f1=0.800 top3=0.958
+eff_s1 + eff_s2 +TTA                                         acc=0.831 f1=0.816 top3=0.958
+eff_s1 + eff_s42 +TTA                                        acc=0.831 f1=0.814 top3=0.951
+eff_s1 + mnv2_256_s42 +TTA                                   acc=0.831 f1=0.812 top3=0.958
+eff_s1 + mnv2_s1 +TTA                                        acc=0.817 f1=0.801 top3=0.951
+eff_s1 + mnv2_s2 +TTA                                        acc=0.810 f1=0.796 top3=0.944
+eff_s1 + mnv2_s42 +TTA                                       acc=0.817 f1=0.799 top3=0.951
+eff_s2 + eff_s42 +TTA                                        acc=0.824 f1=0.808 top3=0.965
+eff_s2 + mnv2_256_s42 +TTA                                   acc=0.803 f1=0.784 top3=0.965
+eff_s2 + mnv2_s1 +TTA                                        acc=0.796 f1=0.778 top3=0.958
+eff_s2 + mnv2_s2 +TTA                                        acc=0.803 f1=0.794 top3=0.951
+eff_s2 + mnv2_s42 +TTA                                       acc=0.810 f1=0.794 top3=0.958
+eff_s42 + mnv2_256_s42 +TTA                                  acc=0.831 f1=0.814 top3=0.958
+eff_s42 + mnv2_s1 +TTA                                       acc=0.817 f1=0.803 top3=0.958
+eff_s42 + mnv2_s2 +TTA                                       acc=0.824 f1=0.811 top3=0.944
+eff_s42 + mnv2_s42 +TTA                                      acc=0.810 f1=0.794 top3=0.951
+mnv2_256_s42 + mnv2_s1 +TTA                                  acc=0.789 f1=0.764 top3=0.951
+mnv2_256_s42 + mnv2_s2 +TTA                                  acc=0.796 f1=0.783 top3=0.944
+mnv2_256_s42 + mnv2_s42 +TTA                                 acc=0.789 f1=0.766 top3=0.944
+mnv2_s1 + mnv2_s2 +TTA                                       acc=0.803 f1=0.780 top3=0.951
+mnv2_s1 + mnv2_s42 +TTA                                      acc=0.789 f1=0.771 top3=0.951
+mnv2_s2 + mnv2_s42 +TTA                                      acc=0.803 f1=0.792 top3=0.944
+eff256_s42 + eff_s1 + eff_s2 +TTA                            acc=0.838 f1=0.820 top3=0.951
+eff256_s42 + eff_s1 + eff_s42 +TTA                           acc=0.845 f1=0.827 top3=0.958
+eff256_s42 + eff_s1 + mnv2_256_s42 +TTA                      acc=0.824 f1=0.807 top3=0.958
+eff256_s42 + eff_s1 + mnv2_s1 +TTA                           acc=0.824 f1=0.810 top3=0.951
+eff256_s42 + eff_s1 + mnv2_s2 +TTA                           acc=0.831 f1=0.819 top3=0.958
+eff256_s42 + eff_s1 + mnv2_s42 +TTA                          acc=0.824 f1=0.807 top3=0.951
+eff256_s42 + eff_s2 + eff_s42 +TTA                           acc=0.845 f1=0.828 top3=0.958
+eff256_s42 + eff_s2 + mnv2_256_s42 +TTA                      acc=0.810 f1=0.794 top3=0.965
+eff256_s42 + eff_s2 + mnv2_s1 +TTA                           acc=0.803 f1=0.789 top3=0.958
+eff256_s42 + eff_s2 + mnv2_s2 +TTA                           acc=0.838 f1=0.821 top3=0.965
+eff256_s42 + eff_s2 + mnv2_s42 +TTA                          acc=0.817 f1=0.799 top3=0.965
+eff256_s42 + eff_s42 + mnv2_256_s42 +TTA                     acc=0.831 f1=0.813 top3=0.958
+eff256_s42 + eff_s42 + mnv2_s1 +TTA                          acc=0.831 f1=0.816 top3=0.951
+eff256_s42 + eff_s42 + mnv2_s2 +TTA                          acc=0.845 f1=0.831 top3=0.958
+eff256_s42 + eff_s42 + mnv2_s42 +TTA                         acc=0.817 f1=0.801 top3=0.951
+eff256_s42 + mnv2_256_s42 + mnv2_s1 +TTA                     acc=0.796 f1=0.774 top3=0.951
+eff256_s42 + mnv2_256_s42 + mnv2_s2 +TTA                     acc=0.810 f1=0.794 top3=0.951
+eff256_s42 + mnv2_256_s42 + mnv2_s42 +TTA                    acc=0.810 f1=0.789 top3=0.951
+eff256_s42 + mnv2_s1 + mnv2_s2 +TTA                          acc=0.810 f1=0.796 top3=0.944
+eff256_s42 + mnv2_s1 + mnv2_s42 +TTA                         acc=0.810 f1=0.791 top3=0.951
+eff256_s42 + mnv2_s2 + mnv2_s42 +TTA                         acc=0.824 f1=0.810 top3=0.951
+eff_s1 + eff_s2 + eff_s42 +TTA                               acc=0.845 f1=0.830 top3=0.951
+eff_s1 + eff_s2 + mnv2_256_s42 +TTA                          acc=0.817 f1=0.798 top3=0.965
+eff_s1 + eff_s2 + mnv2_s1 +TTA                               acc=0.803 f1=0.789 top3=0.958
+eff_s1 + eff_s2 + mnv2_s2 +TTA                               acc=0.831 f1=0.812 top3=0.951
+eff_s1 + eff_s2 + mnv2_s42 +TTA                              acc=0.810 f1=0.794 top3=0.958
+eff_s1 + eff_s42 + mnv2_256_s42 +TTA                         acc=0.824 f1=0.806 top3=0.951
+eff_s1 + eff_s42 + mnv2_s1 +TTA                              acc=0.824 f1=0.808 top3=0.951
+eff_s1 + eff_s42 + mnv2_s2 +TTA                              acc=0.824 f1=0.806 top3=0.951
+eff_s1 + eff_s42 + mnv2_s42 +TTA                             acc=0.824 f1=0.806 top3=0.951
+eff_s1 + mnv2_256_s42 + mnv2_s1 +TTA                         acc=0.803 f1=0.786 top3=0.951
+eff_s1 + mnv2_256_s42 + mnv2_s2 +TTA                         acc=0.810 f1=0.793 top3=0.944
+eff_s1 + mnv2_256_s42 + mnv2_s42 +TTA                        acc=0.824 f1=0.805 top3=0.951
+eff_s1 + mnv2_s1 + mnv2_s2 +TTA                              acc=0.796 f1=0.781 top3=0.951
+eff_s1 + mnv2_s1 + mnv2_s42 +TTA                             acc=0.803 f1=0.790 top3=0.951
+eff_s1 + mnv2_s2 + mnv2_s42 +TTA                             acc=0.817 f1=0.799 top3=0.951
+eff_s2 + eff_s42 + mnv2_256_s42 +TTA                         acc=0.824 f1=0.807 top3=0.965
+eff_s2 + eff_s42 + mnv2_s1 +TTA                              acc=0.803 f1=0.789 top3=0.958
+eff_s2 + eff_s42 + mnv2_s2 +TTA                              acc=0.824 f1=0.813 top3=0.951
+eff_s2 + eff_s42 + mnv2_s42 +TTA                             acc=0.810 f1=0.794 top3=0.958
+eff_s2 + mnv2_256_s42 + mnv2_s1 +TTA                         acc=0.796 f1=0.779 top3=0.958
+eff_s2 + mnv2_256_s42 + mnv2_s2 +TTA                         acc=0.796 f1=0.780 top3=0.944
+eff_s2 + mnv2_256_s42 + mnv2_s42 +TTA                        acc=0.817 f1=0.801 top3=0.965
+eff_s2 + mnv2_s1 + mnv2_s2 +TTA                              acc=0.796 f1=0.780 top3=0.951
+eff_s2 + mnv2_s1 + mnv2_s42 +TTA                             acc=0.803 f1=0.789 top3=0.951
+eff_s2 + mnv2_s2 + mnv2_s42 +TTA                             acc=0.803 f1=0.791 top3=0.951
+eff_s42 + mnv2_256_s42 + mnv2_s1 +TTA                        acc=0.810 f1=0.792 top3=0.951
+eff_s42 + mnv2_256_s42 + mnv2_s2 +TTA                        acc=0.810 f1=0.793 top3=0.944
+eff_s42 + mnv2_256_s42 + mnv2_s42 +TTA                       acc=0.824 f1=0.807 top3=0.951
+eff_s42 + mnv2_s1 + mnv2_s2 +TTA                             acc=0.796 f1=0.779 top3=0.944
+eff_s42 + mnv2_s1 + mnv2_s42 +TTA                            acc=0.810 f1=0.796 top3=0.958
+eff_s42 + mnv2_s2 + mnv2_s42 +TTA                            acc=0.810 f1=0.799 top3=0.944
+mnv2_256_s42 + mnv2_s1 + mnv2_s2 +TTA                        acc=0.803 f1=0.786 top3=0.944
+mnv2_256_s42 + mnv2_s1 + mnv2_s42 +TTA                       acc=0.796 f1=0.774 top3=0.958
+mnv2_256_s42 + mnv2_s2 + mnv2_s42 +TTA                       acc=0.803 f1=0.786 top3=0.944
+mnv2_s1 + mnv2_s2 + mnv2_s42 +TTA                            acc=0.796 f1=0.780 top3=0.944
+eff256_s42 + eff_s1 + eff_s2 + eff_s42 + mnv2_256_s42 + mnv2_s1 + mnv2_s2 + mnv2_s42 +TTA acc=0.810 f1=0.794 top3=0.958

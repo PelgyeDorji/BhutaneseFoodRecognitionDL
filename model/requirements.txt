@@ -1,0 +1,13 @@
+# Extra packages for the training notebook, installed on top of the
+# tensorflow/tensorflow:latest-gpu image (which already provides TensorFlow, Keras and NumPy).
+scikit-learn
+scipy
+pandas
+matplotlib
+seaborn
+pillow
+imagehash
+jupyterlab
+ipykernel
+nbconvert
+nbformat

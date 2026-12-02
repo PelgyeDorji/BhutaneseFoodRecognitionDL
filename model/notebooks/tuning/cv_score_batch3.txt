@@ -1,0 +1,1955 @@
+eff224                                                  acc=0.823 f1=0.814 top3=0.963
+eff224 +flipTTA                                         acc=0.825 f1=0.813 top3=0.961
+eff224_bn                                               acc=0.749 f1=0.732 top3=0.919
+eff224_bn +flipTTA                                      acc=0.745 f1=0.725 top3=0.929
+eff224_cutmix                                           acc=0.821 f1=0.804 top3=0.955
+eff224_cutmix +flipTTA                                  acc=0.815 f1=0.801 top3=0.957
+eff224_ema                                              acc=0.825 f1=0.814 top3=0.964
+eff224_ema +flipTTA                                     acc=0.829 f1=0.816 top3=0.961
+eff224_ep80                                             acc=0.823 f1=0.814 top3=0.961
+eff224_ep80 +flipTTA                                    acc=0.838 f1=0.830 top3=0.957
+eff224_gradual                                          acc=0.818 f1=0.806 top3=0.959
+eff224_gradual +flipTTA                                 acc=0.813 f1=0.802 top3=0.956
+eff224_strong                                           acc=0.812 f1=0.796 top3=0.953
+eff224_strong +flipTTA                                  acc=0.816 f1=0.801 top3=0.955
+eff256                                                  acc=0.841 f1=0.831 top3=0.966
+eff256 +flipTTA                                         acc=0.838 f1=0.827 top3=0.969
+mnv2_224                                                acc=0.801 f1=0.792 top3=0.957
+mnv2_224 +flipTTA                                       acc=0.810 f1=0.805 top3=0.953
+mnv2_224_bn                                             acc=0.773 f1=0.762 top3=0.927
+mnv2_224_bn +flipTTA                                    acc=0.775 f1=0.765 top3=0.924
+mnv2_224_cutmix                                         acc=0.797 f1=0.790 top3=0.962
+mnv2_224_cutmix +flipTTA                                acc=0.803 f1=0.795 top3=0.960
+mnv2_224_ema                                            acc=0.809 f1=0.806 top3=0.955
+mnv2_224_ema +flipTTA                                   acc=0.810 f1=0.807 top3=0.956
+mnv2_224_ep80                                           acc=0.816 f1=0.811 top3=0.949
+mnv2_224_ep80 +flipTTA                                  acc=0.827 f1=0.819 top3=0.949
+mnv2_224_gradual                                        acc=0.814 f1=0.809 top3=0.953
+mnv2_224_gradual +flipTTA                               acc=0.823 f1=0.815 top3=0.954
+mnv2_224_strong                                         acc=0.821 f1=0.813 top3=0.949
+mnv2_224_strong +flipTTA                                acc=0.813 f1=0.806 top3=0.949
+eff224 + eff224_bn                                      acc=0.812 f1=0.799 top3=0.959
+eff224 + eff224_cutmix                                  acc=0.834 f1=0.822 top3=0.962
+eff224 + eff224_ema                                     acc=0.827 f1=0.818 top3=0.966
+eff224 + eff224_ep80                                    acc=0.832 f1=0.824 top3=0.964
+eff224 + eff224_gradual                                 acc=0.828 f1=0.818 top3=0.960
+eff224 + eff224_strong                                  acc=0.827 f1=0.815 top3=0.962
+eff224 + eff256                                         acc=0.833 f1=0.821 top3=0.967
+eff224 + mnv2_224                                       acc=0.839 f1=0.832 top3=0.974
+eff224 + mnv2_224_bn                                    acc=0.827 f1=0.820 top3=0.961
+eff224 + mnv2_224_cutmix                                acc=0.838 f1=0.828 top3=0.973
+eff224 + mnv2_224_ema                                   acc=0.834 f1=0.828 top3=0.973
+eff224 + mnv2_224_ep80                                  acc=0.840 f1=0.833 top3=0.968
+eff224 + mnv2_224_gradual                               acc=0.845 f1=0.836 top3=0.972
+eff224 + mnv2_224_strong                                acc=0.840 f1=0.832 top3=0.961
+eff224_bn + eff224_cutmix                               acc=0.809 f1=0.797 top3=0.954
+eff224_bn + eff224_ema                                  acc=0.810 f1=0.797 top3=0.959
+eff224_bn + eff224_ep80                                 acc=0.809 f1=0.799 top3=0.953
+eff224_bn + eff224_gradual                              acc=0.808 f1=0.796 top3=0.961
+eff224_bn + eff224_strong                               acc=0.808 f1=0.796 top3=0.953
+eff224_bn + eff256                                      acc=0.818 f1=0.804 top3=0.960
+eff224_bn + mnv2_224                                    acc=0.810 f1=0.803 top3=0.956
+eff224_bn + mnv2_224_bn                                 acc=0.803 f1=0.791 top3=0.948
+eff224_bn + mnv2_224_cutmix                             acc=0.821 f1=0.812 top3=0.957
+eff224_bn + mnv2_224_ema                                acc=0.816 f1=0.811 top3=0.962
+eff224_bn + mnv2_224_ep80                               acc=0.806 f1=0.796 top3=0.959
+eff224_bn + mnv2_224_gradual                            acc=0.815 f1=0.806 top3=0.959
+eff224_bn + mnv2_224_strong                             acc=0.820 f1=0.811 top3=0.956
+eff224_cutmix + eff224_ema                              acc=0.835 f1=0.825 top3=0.964
+eff224_cutmix + eff224_ep80                             acc=0.834 f1=0.826 top3=0.966
+eff224_cutmix + eff224_gradual                          acc=0.835 f1=0.824 top3=0.963
+eff224_cutmix + eff224_strong                           acc=0.823 f1=0.809 top3=0.963
+eff224_cutmix + eff256                                  acc=0.834 f1=0.820 top3=0.969
+eff224_cutmix + mnv2_224                                acc=0.835 f1=0.827 top3=0.969
+eff224_cutmix + mnv2_224_bn                             acc=0.820 f1=0.809 top3=0.961
+eff224_cutmix + mnv2_224_cutmix                         acc=0.836 f1=0.826 top3=0.966
+eff224_cutmix + mnv2_224_ema                            acc=0.835 f1=0.827 top3=0.969
+eff224_cutmix + mnv2_224_ep80                           acc=0.840 f1=0.830 top3=0.968
+eff224_cutmix + mnv2_224_gradual                        acc=0.833 f1=0.820 top3=0.973
+eff224_cutmix + mnv2_224_strong                         acc=0.833 f1=0.824 top3=0.969
+eff224_ema + eff224_ep80                                acc=0.833 f1=0.825 top3=0.966
+eff224_ema + eff224_gradual                             acc=0.826 f1=0.814 top3=0.961
+eff224_ema + eff224_strong                              acc=0.835 f1=0.824 top3=0.961
+eff224_ema + eff256                                     acc=0.833 f1=0.822 top3=0.964
+eff224_ema + mnv2_224                                   acc=0.836 f1=0.828 top3=0.972
+eff224_ema + mnv2_224_bn                                acc=0.825 f1=0.816 top3=0.960
+eff224_ema + mnv2_224_cutmix                            acc=0.840 f1=0.830 top3=0.970
+eff224_ema + mnv2_224_ema                               acc=0.834 f1=0.828 top3=0.974
+eff224_ema + mnv2_224_ep80                              acc=0.842 f1=0.833 top3=0.966
+eff224_ema + mnv2_224_gradual                           acc=0.846 f1=0.837 top3=0.973
+eff224_ema + mnv2_224_strong                            acc=0.841 f1=0.833 top3=0.960
+eff224_ep80 + eff224_gradual                            acc=0.835 f1=0.827 top3=0.962
+eff224_ep80 + eff224_strong                             acc=0.840 f1=0.827 top3=0.963
+eff224_ep80 + eff256                                    acc=0.834 f1=0.824 top3=0.962
+eff224_ep80 + mnv2_224                                  acc=0.833 f1=0.827 top3=0.966
+eff224_ep80 + mnv2_224_bn                               acc=0.826 f1=0.817 top3=0.959
+eff224_ep80 + mnv2_224_cutmix                           acc=0.838 f1=0.828 top3=0.969
+eff224_ep80 + mnv2_224_ema                              acc=0.832 f1=0.826 top3=0.968
+eff224_ep80 + mnv2_224_ep80                             acc=0.842 f1=0.835 top3=0.963
+eff224_ep80 + mnv2_224_gradual                          acc=0.838 f1=0.826 top3=0.972
+eff224_ep80 + mnv2_224_strong                           acc=0.836 f1=0.827 top3=0.964
+eff224_gradual + eff224_strong                          acc=0.840 f1=0.829 top3=0.964
+eff224_gradual + eff256                                 acc=0.834 f1=0.822 top3=0.966
+eff224_gradual + mnv2_224                               acc=0.834 f1=0.826 top3=0.968
+eff224_gradual + mnv2_224_bn                            acc=0.822 f1=0.816 top3=0.956
+eff224_gradual + mnv2_224_cutmix                        acc=0.838 f1=0.829 top3=0.969
+eff224_gradual + mnv2_224_ema                           acc=0.839 f1=0.831 top3=0.972
+eff224_gradual + mnv2_224_ep80                          acc=0.835 f1=0.825 top3=0.966
+eff224_gradual + mnv2_224_gradual                       acc=0.838 f1=0.829 top3=0.968
+eff224_gradual + mnv2_224_strong                        acc=0.835 f1=0.827 top3=0.966
+eff224_strong + eff256                                  acc=0.828 f1=0.812 top3=0.967
+eff224_strong + mnv2_224                                acc=0.844 f1=0.835 top3=0.962
+eff224_strong + mnv2_224_bn                             acc=0.826 f1=0.816 top3=0.960
+eff224_strong + mnv2_224_cutmix                         acc=0.847 f1=0.834 top3=0.968
+eff224_strong + mnv2_224_ema                            acc=0.838 f1=0.829 top3=0.963
+eff224_strong + mnv2_224_ep80                           acc=0.841 f1=0.831 top3=0.962
+eff224_strong + mnv2_224_gradual                        acc=0.840 f1=0.827 top3=0.962
+eff224_strong + mnv2_224_strong                         acc=0.839 f1=0.829 top3=0.961
+eff256 + mnv2_224                                       acc=0.838 f1=0.830 top3=0.968
+eff256 + mnv2_224_bn                                    acc=0.832 f1=0.823 top3=0.962
+eff256 + mnv2_224_cutmix                                acc=0.840 f1=0.833 top3=0.974
+eff256 + mnv2_224_ema                                   acc=0.850 f1=0.842 top3=0.974
+eff256 + mnv2_224_ep80                                  acc=0.852 f1=0.845 top3=0.964
+eff256 + mnv2_224_gradual                               acc=0.844 f1=0.835 top3=0.969
+eff256 + mnv2_224_strong                                acc=0.841 f1=0.833 top3=0.969
+mnv2_224 + mnv2_224_bn                                  acc=0.819 f1=0.809 top3=0.950
+mnv2_224 + mnv2_224_cutmix                              acc=0.812 f1=0.806 top3=0.963
+mnv2_224 + mnv2_224_ema                                 acc=0.810 f1=0.806 top3=0.960
+mnv2_224 + mnv2_224_ep80                                acc=0.814 f1=0.810 top3=0.955
+mnv2_224 + mnv2_224_gradual                             acc=0.818 f1=0.810 top3=0.954
+mnv2_224 + mnv2_224_strong                              acc=0.822 f1=0.815 top3=0.944
+mnv2_224_bn + mnv2_224_cutmix                           acc=0.820 f1=0.808 top3=0.951
+mnv2_224_bn + mnv2_224_ema                              acc=0.813 f1=0.808 top3=0.950
+mnv2_224_bn + mnv2_224_ep80                             acc=0.818 f1=0.811 top3=0.953
+mnv2_224_bn + mnv2_224_gradual                          acc=0.815 f1=0.806 top3=0.955
+mnv2_224_bn + mnv2_224_strong                           acc=0.818 f1=0.810 top3=0.953
+mnv2_224_cutmix + mnv2_224_ema                          acc=0.810 f1=0.805 top3=0.964
+mnv2_224_cutmix + mnv2_224_ep80                         acc=0.823 f1=0.818 top3=0.962
+mnv2_224_cutmix + mnv2_224_gradual                      acc=0.820 f1=0.811 top3=0.964
+mnv2_224_cutmix + mnv2_224_strong                       acc=0.818 f1=0.812 top3=0.961
+mnv2_224_ema + mnv2_224_ep80                            acc=0.820 f1=0.815 top3=0.954
+mnv2_224_ema + mnv2_224_gradual                         acc=0.828 f1=0.821 top3=0.959
+mnv2_224_ema + mnv2_224_strong                          acc=0.821 f1=0.819 top3=0.951
+mnv2_224_ep80 + mnv2_224_gradual                        acc=0.833 f1=0.825 top3=0.956
+mnv2_224_ep80 + mnv2_224_strong                         acc=0.827 f1=0.822 top3=0.949
+mnv2_224_gradual + mnv2_224_strong                      acc=0.823 f1=0.817 top3=0.954
+eff224 + eff224_bn + eff224_cutmix                      acc=0.821 f1=0.810 top3=0.964
+eff224 + eff224_bn + eff224_ema                         acc=0.819 f1=0.807 top3=0.960
+eff224 + eff224_bn + eff224_ep80                        acc=0.825 f1=0.814 top3=0.960
+eff224 + eff224_bn + eff224_gradual                     acc=0.816 f1=0.806 top3=0.961
+eff224 + eff224_bn + eff224_strong                      acc=0.823 f1=0.812 top3=0.962
+eff224 + eff224_bn + eff256                             acc=0.828 f1=0.816 top3=0.962
+eff224 + eff224_bn + mnv2_224                           acc=0.826 f1=0.817 top3=0.963
+eff224 + eff224_bn + mnv2_224_bn                        acc=0.834 f1=0.824 top3=0.959
+eff224 + eff224_bn + mnv2_224_cutmix                    acc=0.831 f1=0.822 top3=0.963
+eff224 + eff224_bn + mnv2_224_ema                       acc=0.826 f1=0.819 top3=0.964
+eff224 + eff224_bn + mnv2_224_ep80                      acc=0.825 f1=0.814 top3=0.961
+eff224 + eff224_bn + mnv2_224_gradual                   acc=0.826 f1=0.815 top3=0.970
+eff224 + eff224_bn + mnv2_224_strong                    acc=0.829 f1=0.820 top3=0.964
+eff224 + eff224_cutmix + eff224_ema                     acc=0.831 f1=0.819 top3=0.962
+eff224 + eff224_cutmix + eff224_ep80                    acc=0.838 f1=0.828 top3=0.960
+eff224 + eff224_cutmix + eff224_gradual                 acc=0.832 f1=0.821 top3=0.964
+eff224 + eff224_cutmix + eff224_strong                  acc=0.834 f1=0.823 top3=0.963
+eff224 + eff224_cutmix + eff256                         acc=0.840 f1=0.829 top3=0.969
+eff224 + eff224_cutmix + mnv2_224                       acc=0.841 f1=0.833 top3=0.973
+eff224 + eff224_cutmix + mnv2_224_bn                    acc=0.832 f1=0.821 top3=0.960
+eff224 + eff224_cutmix + mnv2_224_cutmix                acc=0.842 f1=0.832 top3=0.972
+eff224 + eff224_cutmix + mnv2_224_ema                   acc=0.840 f1=0.832 top3=0.974
+eff224 + eff224_cutmix + mnv2_224_ep80                  acc=0.847 f1=0.838 top3=0.972
+eff224 + eff224_cutmix + mnv2_224_gradual               acc=0.840 f1=0.830 top3=0.973
+eff224 + eff224_cutmix + mnv2_224_strong                acc=0.845 f1=0.833 top3=0.970
+eff224 + eff224_ema + eff224_ep80                       acc=0.832 f1=0.823 top3=0.963
+eff224 + eff224_ema + eff224_gradual                    acc=0.826 f1=0.817 top3=0.961
+eff224 + eff224_ema + eff224_strong                     acc=0.835 f1=0.824 top3=0.964
+eff224 + eff224_ema + eff256                            acc=0.831 f1=0.818 top3=0.967
+eff224 + eff224_ema + mnv2_224                          acc=0.840 f1=0.832 top3=0.973
+eff224 + eff224_ema + mnv2_224_bn                       acc=0.838 f1=0.830 top3=0.962
+eff224 + eff224_ema + mnv2_224_cutmix                   acc=0.844 f1=0.835 top3=0.973
+eff224 + eff224_ema + mnv2_224_ema                      acc=0.840 f1=0.834 top3=0.973
+eff224 + eff224_ema + mnv2_224_ep80                     acc=0.846 f1=0.836 top3=0.969
+eff224 + eff224_ema + mnv2_224_gradual                  acc=0.841 f1=0.831 top3=0.972
+eff224 + eff224_ema + mnv2_224_strong                   acc=0.839 f1=0.831 top3=0.970
+eff224 + eff224_ep80 + eff224_gradual                   acc=0.831 f1=0.824 top3=0.962
+eff224 + eff224_ep80 + eff224_strong                    acc=0.838 f1=0.828 top3=0.968
+eff224 + eff224_ep80 + eff256                           acc=0.836 f1=0.826 top3=0.963
+eff224 + eff224_ep80 + mnv2_224                         acc=0.842 f1=0.838 top3=0.968
+eff224 + eff224_ep80 + mnv2_224_bn                      acc=0.839 f1=0.831 top3=0.961
+eff224 + eff224_ep80 + mnv2_224_cutmix                  acc=0.844 f1=0.836 top3=0.968
+eff224 + eff224_ep80 + mnv2_224_ema                     acc=0.840 f1=0.835 top3=0.974
+eff224 + eff224_ep80 + mnv2_224_ep80                    acc=0.844 f1=0.837 top3=0.967
+eff224 + eff224_ep80 + mnv2_224_gradual                 acc=0.847 f1=0.839 top3=0.969
+eff224 + eff224_ep80 + mnv2_224_strong                  acc=0.841 f1=0.833 top3=0.967
+eff224 + eff224_gradual + eff224_strong                 acc=0.842 f1=0.832 top3=0.968
+eff224 + eff224_gradual + eff256                        acc=0.839 f1=0.829 top3=0.968
+eff224 + eff224_gradual + mnv2_224                      acc=0.839 f1=0.829 top3=0.972
+eff224 + eff224_gradual + mnv2_224_bn                   acc=0.840 f1=0.831 top3=0.959
+eff224 + eff224_gradual + mnv2_224_cutmix               acc=0.845 f1=0.835 top3=0.969
+eff224 + eff224_gradual + mnv2_224_ema                  acc=0.844 f1=0.836 top3=0.974
+eff224 + eff224_gradual + mnv2_224_ep80                 acc=0.847 f1=0.837 top3=0.970
+eff224 + eff224_gradual + mnv2_224_gradual              acc=0.846 f1=0.836 top3=0.972
+eff224 + eff224_gradual + mnv2_224_strong               acc=0.841 f1=0.832 top3=0.967
+eff224 + eff224_strong + eff256                         acc=0.833 f1=0.819 top3=0.963
+eff224 + eff224_strong + mnv2_224                       acc=0.846 f1=0.837 top3=0.969
+eff224 + eff224_strong + mnv2_224_bn                    acc=0.841 f1=0.833 top3=0.962
+eff224 + eff224_strong + mnv2_224_cutmix                acc=0.850 f1=0.838 top3=0.974
+eff224 + eff224_strong + mnv2_224_ema                   acc=0.846 f1=0.838 top3=0.969
+eff224 + eff224_strong + mnv2_224_ep80                  acc=0.844 f1=0.834 top3=0.969
+eff224 + eff224_strong + mnv2_224_gradual               acc=0.842 f1=0.830 top3=0.970
+eff224 + eff224_strong + mnv2_224_strong                acc=0.840 f1=0.831 top3=0.968
+eff224 + eff256 + mnv2_224                              acc=0.842 f1=0.835 top3=0.972
+eff224 + eff256 + mnv2_224_bn                           acc=0.834 f1=0.825 top3=0.964
+eff224 + eff256 + mnv2_224_cutmix                       acc=0.850 f1=0.839 top3=0.975
+eff224 + eff256 + mnv2_224_ema                          acc=0.846 f1=0.838 top3=0.974
+eff224 + eff256 + mnv2_224_ep80                         acc=0.855 f1=0.847 top3=0.968
+eff224 + eff256 + mnv2_224_gradual                      acc=0.848 f1=0.839 top3=0.972
+eff224 + eff256 + mnv2_224_strong                       acc=0.850 f1=0.841 top3=0.973
+eff224 + mnv2_224 + mnv2_224_bn                         acc=0.835 f1=0.827 top3=0.963
+eff224 + mnv2_224 + mnv2_224_cutmix                     acc=0.842 f1=0.835 top3=0.969
+eff224 + mnv2_224 + mnv2_224_ema                        acc=0.834 f1=0.828 top3=0.973
+eff224 + mnv2_224 + mnv2_224_ep80                       acc=0.835 f1=0.828 top3=0.967
+eff224 + mnv2_224 + mnv2_224_gradual                    acc=0.834 f1=0.826 top3=0.969
+eff224 + mnv2_224 + mnv2_224_strong                     acc=0.839 f1=0.833 top3=0.963
+eff224 + mnv2_224_bn + mnv2_224_cutmix                  acc=0.845 f1=0.835 top3=0.963
+eff224 + mnv2_224_bn + mnv2_224_ema                     acc=0.835 f1=0.828 top3=0.967
+eff224 + mnv2_224_bn + mnv2_224_ep80                    acc=0.841 f1=0.833 top3=0.964
+eff224 + mnv2_224_bn + mnv2_224_gradual                 acc=0.838 f1=0.829 top3=0.966
+eff224 + mnv2_224_bn + mnv2_224_strong                  acc=0.840 f1=0.832 top3=0.966
+eff224 + mnv2_224_cutmix + mnv2_224_ema                 acc=0.835 f1=0.829 top3=0.974
+eff224 + mnv2_224_cutmix + mnv2_224_ep80                acc=0.839 f1=0.832 top3=0.972
+eff224 + mnv2_224_cutmix + mnv2_224_gradual             acc=0.845 f1=0.835 top3=0.970
+eff224 + mnv2_224_cutmix + mnv2_224_strong              acc=0.839 f1=0.830 top3=0.969
+eff224 + mnv2_224_ema + mnv2_224_ep80                   acc=0.829 f1=0.822 top3=0.970
+eff224 + mnv2_224_ema + mnv2_224_gradual                acc=0.834 f1=0.826 top3=0.970
+eff224 + mnv2_224_ema + mnv2_224_strong                 acc=0.839 f1=0.832 top3=0.968
+eff224 + mnv2_224_ep80 + mnv2_224_gradual               acc=0.840 f1=0.830 top3=0.969
+eff224 + mnv2_224_ep80 + mnv2_224_strong                acc=0.840 f1=0.833 top3=0.967
+eff224 + mnv2_224_gradual + mnv2_224_strong             acc=0.841 f1=0.832 top3=0.963
+eff224_bn + eff224_cutmix + eff224_ema                  acc=0.822 f1=0.811 top3=0.964
+eff224_bn + eff224_cutmix + eff224_ep80                 acc=0.822 f1=0.809 top3=0.962
+eff224_bn + eff224_cutmix + eff224_gradual              acc=0.822 f1=0.813 top3=0.963
+eff224_bn + eff224_cutmix + eff224_strong               acc=0.823 f1=0.810 top3=0.966
+eff224_bn + eff224_cutmix + eff256                      acc=0.829 f1=0.815 top3=0.966
+eff224_bn + eff224_cutmix + mnv2_224                    acc=0.819 f1=0.810 top3=0.960
+eff224_bn + eff224_cutmix + mnv2_224_bn                 acc=0.825 f1=0.813 top3=0.956
+eff224_bn + eff224_cutmix + mnv2_224_cutmix             acc=0.823 f1=0.814 top3=0.962
+eff224_bn + eff224_cutmix + mnv2_224_ema                acc=0.826 f1=0.819 top3=0.972
+eff224_bn + eff224_cutmix + mnv2_224_ep80               acc=0.828 f1=0.820 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224_gradual            acc=0.821 f1=0.809 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224_strong             acc=0.829 f1=0.819 top3=0.964
+eff224_bn + eff224_ema + eff224_ep80                    acc=0.821 f1=0.810 top3=0.960
+eff224_bn + eff224_ema + eff224_gradual                 acc=0.818 f1=0.806 top3=0.960
+eff224_bn + eff224_ema + eff224_strong                  acc=0.822 f1=0.811 top3=0.960
+eff224_bn + eff224_ema + eff256                         acc=0.825 f1=0.813 top3=0.962
+eff224_bn + eff224_ema + mnv2_224                       acc=0.827 f1=0.818 top3=0.962
+eff224_bn + eff224_ema + mnv2_224_bn                    acc=0.832 f1=0.822 top3=0.960
+eff224_bn + eff224_ema + mnv2_224_cutmix                acc=0.832 f1=0.824 top3=0.961
+eff224_bn + eff224_ema + mnv2_224_ema                   acc=0.828 f1=0.820 top3=0.966
+eff224_bn + eff224_ema + mnv2_224_ep80                  acc=0.825 f1=0.814 top3=0.961
+eff224_bn + eff224_ema + mnv2_224_gradual               acc=0.822 f1=0.811 top3=0.970
+eff224_bn + eff224_ema + mnv2_224_strong                acc=0.832 f1=0.821 top3=0.964
+eff224_bn + eff224_ep80 + eff224_gradual                acc=0.823 f1=0.813 top3=0.960
+eff224_bn + eff224_ep80 + eff224_strong                 acc=0.829 f1=0.817 top3=0.960
+eff224_bn + eff224_ep80 + eff256                        acc=0.832 f1=0.821 top3=0.962
+eff224_bn + eff224_ep80 + mnv2_224                      acc=0.829 f1=0.820 top3=0.955
+eff224_bn + eff224_ep80 + mnv2_224_bn                   acc=0.828 f1=0.818 top3=0.956
+eff224_bn + eff224_ep80 + mnv2_224_cutmix               acc=0.826 f1=0.817 top3=0.962
+eff224_bn + eff224_ep80 + mnv2_224_ema                  acc=0.828 f1=0.818 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_ep80                 acc=0.828 f1=0.820 top3=0.961
+eff224_bn + eff224_ep80 + mnv2_224_gradual              acc=0.825 f1=0.813 top3=0.959
+eff224_bn + eff224_ep80 + mnv2_224_strong               acc=0.827 f1=0.816 top3=0.963
+eff224_bn + eff224_gradual + eff224_strong              acc=0.827 f1=0.817 top3=0.961
+eff224_bn + eff224_gradual + eff256                     acc=0.822 f1=0.809 top3=0.967
+eff224_bn + eff224_gradual + mnv2_224                   acc=0.823 f1=0.813 top3=0.963
+eff224_bn + eff224_gradual + mnv2_224_bn                acc=0.825 f1=0.815 top3=0.960
+eff224_bn + eff224_gradual + mnv2_224_cutmix            acc=0.827 f1=0.820 top3=0.964
+eff224_bn + eff224_gradual + mnv2_224_ema               acc=0.828 f1=0.819 top3=0.964
+eff224_bn + eff224_gradual + mnv2_224_ep80              acc=0.829 f1=0.820 top3=0.967
+eff224_bn + eff224_gradual + mnv2_224_gradual           acc=0.822 f1=0.814 top3=0.968
+eff224_bn + eff224_gradual + mnv2_224_strong            acc=0.833 f1=0.824 top3=0.963
+eff224_bn + eff224_strong + eff256                      acc=0.828 f1=0.814 top3=0.961
+eff224_bn + eff224_strong + mnv2_224                    acc=0.822 f1=0.814 top3=0.957
+eff224_bn + eff224_strong + mnv2_224_bn                 acc=0.831 f1=0.822 top3=0.953
+eff224_bn + eff224_strong + mnv2_224_cutmix             acc=0.827 f1=0.816 top3=0.961
+eff224_bn + eff224_strong + mnv2_224_ema                acc=0.825 f1=0.815 top3=0.967
+eff224_bn + eff224_strong + mnv2_224_ep80               acc=0.820 f1=0.810 top3=0.961
+eff224_bn + eff224_strong + mnv2_224_gradual            acc=0.821 f1=0.809 top3=0.963
+eff224_bn + eff224_strong + mnv2_224_strong             acc=0.825 f1=0.813 top3=0.957
+eff224_bn + eff256 + mnv2_224                           acc=0.832 f1=0.823 top3=0.961
+eff224_bn + eff256 + mnv2_224_bn                        acc=0.834 f1=0.824 top3=0.953
+eff224_bn + eff256 + mnv2_224_cutmix                    acc=0.832 f1=0.825 top3=0.964
+eff224_bn + eff256 + mnv2_224_ema                       acc=0.835 f1=0.827 top3=0.966
+eff224_bn + eff256 + mnv2_224_ep80                      acc=0.833 f1=0.826 top3=0.961
+eff224_bn + eff256 + mnv2_224_gradual                   acc=0.832 f1=0.822 top3=0.967
+eff224_bn + eff256 + mnv2_224_strong                    acc=0.829 f1=0.821 top3=0.961
+eff224_bn + mnv2_224 + mnv2_224_bn                      acc=0.823 f1=0.816 top3=0.961
+eff224_bn + mnv2_224 + mnv2_224_cutmix                  acc=0.825 f1=0.821 top3=0.960
+eff224_bn + mnv2_224 + mnv2_224_ema                     acc=0.821 f1=0.818 top3=0.962
+eff224_bn + mnv2_224 + mnv2_224_ep80                    acc=0.822 f1=0.817 top3=0.960
+eff224_bn + mnv2_224 + mnv2_224_gradual                 acc=0.822 f1=0.815 top3=0.956
+eff224_bn + mnv2_224 + mnv2_224_strong                  acc=0.829 f1=0.823 top3=0.954
+eff224_bn + mnv2_224_bn + mnv2_224_cutmix               acc=0.831 f1=0.822 top3=0.956
+eff224_bn + mnv2_224_bn + mnv2_224_ema                  acc=0.823 f1=0.820 top3=0.956
+eff224_bn + mnv2_224_bn + mnv2_224_ep80                 acc=0.828 f1=0.821 top3=0.959
+eff224_bn + mnv2_224_bn + mnv2_224_gradual              acc=0.822 f1=0.814 top3=0.957
+eff224_bn + mnv2_224_bn + mnv2_224_strong               acc=0.827 f1=0.817 top3=0.957
+eff224_bn + mnv2_224_cutmix + mnv2_224_ema              acc=0.827 f1=0.823 top3=0.963
+eff224_bn + mnv2_224_cutmix + mnv2_224_ep80             acc=0.834 f1=0.831 top3=0.964
+eff224_bn + mnv2_224_cutmix + mnv2_224_gradual          acc=0.820 f1=0.812 top3=0.962
+eff224_bn + mnv2_224_cutmix + mnv2_224_strong           acc=0.826 f1=0.820 top3=0.961
+eff224_bn + mnv2_224_ema + mnv2_224_ep80                acc=0.818 f1=0.813 top3=0.967
+eff224_bn + mnv2_224_ema + mnv2_224_gradual             acc=0.826 f1=0.819 top3=0.962
+eff224_bn + mnv2_224_ema + mnv2_224_strong              acc=0.821 f1=0.816 top3=0.962
+eff224_bn + mnv2_224_ep80 + mnv2_224_gradual            acc=0.823 f1=0.816 top3=0.962
+eff224_bn + mnv2_224_ep80 + mnv2_224_strong             acc=0.826 f1=0.819 top3=0.957
+eff224_bn + mnv2_224_gradual + mnv2_224_strong          acc=0.827 f1=0.817 top3=0.959
+eff224_cutmix + eff224_ema + eff224_ep80                acc=0.838 f1=0.828 top3=0.963
+eff224_cutmix + eff224_ema + eff224_gradual             acc=0.831 f1=0.819 top3=0.966
+eff224_cutmix + eff224_ema + eff224_strong              acc=0.836 f1=0.825 top3=0.963
+eff224_cutmix + eff224_ema + eff256                     acc=0.842 f1=0.832 top3=0.973
+eff224_cutmix + eff224_ema + mnv2_224                   acc=0.839 f1=0.831 top3=0.974
+eff224_cutmix + eff224_ema + mnv2_224_bn                acc=0.831 f1=0.819 top3=0.962
+eff224_cutmix + eff224_ema + mnv2_224_cutmix            acc=0.840 f1=0.830 top3=0.970
+eff224_cutmix + eff224_ema + mnv2_224_ema               acc=0.839 f1=0.830 top3=0.974
+eff224_cutmix + eff224_ema + mnv2_224_ep80              acc=0.844 f1=0.834 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_gradual           acc=0.836 f1=0.827 top3=0.973
+eff224_cutmix + eff224_ema + mnv2_224_strong            acc=0.845 f1=0.833 top3=0.970
+eff224_cutmix + eff224_ep80 + eff224_gradual            acc=0.839 f1=0.830 top3=0.966
+eff224_cutmix + eff224_ep80 + eff224_strong             acc=0.842 f1=0.832 top3=0.967
+eff224_cutmix + eff224_ep80 + eff256                    acc=0.840 f1=0.829 top3=0.972
+eff224_cutmix + eff224_ep80 + mnv2_224                  acc=0.839 f1=0.831 top3=0.969
+eff224_cutmix + eff224_ep80 + mnv2_224_bn               acc=0.836 f1=0.828 top3=0.960
+eff224_cutmix + eff224_ep80 + mnv2_224_cutmix           acc=0.844 f1=0.832 top3=0.972
+eff224_cutmix + eff224_ep80 + mnv2_224_ema              acc=0.841 f1=0.832 top3=0.973
+eff224_cutmix + eff224_ep80 + mnv2_224_ep80             acc=0.842 f1=0.834 top3=0.970
+eff224_cutmix + eff224_ep80 + mnv2_224_gradual          acc=0.831 f1=0.819 top3=0.974
+eff224_cutmix + eff224_ep80 + mnv2_224_strong           acc=0.841 f1=0.831 top3=0.969
+eff224_cutmix + eff224_gradual + eff224_strong          acc=0.841 f1=0.830 top3=0.967
+eff224_cutmix + eff224_gradual + eff256                 acc=0.846 f1=0.836 top3=0.972
+eff224_cutmix + eff224_gradual + mnv2_224               acc=0.834 f1=0.826 top3=0.974
+eff224_cutmix + eff224_gradual + mnv2_224_bn            acc=0.835 f1=0.826 top3=0.964
+eff224_cutmix + eff224_gradual + mnv2_224_cutmix        acc=0.844 f1=0.833 top3=0.968
+eff224_cutmix + eff224_gradual + mnv2_224_ema           acc=0.839 f1=0.831 top3=0.973
+eff224_cutmix + eff224_gradual + mnv2_224_ep80          acc=0.848 f1=0.840 top3=0.972
+eff224_cutmix + eff224_gradual + mnv2_224_gradual       acc=0.836 f1=0.826 top3=0.973
+eff224_cutmix + eff224_gradual + mnv2_224_strong        acc=0.839 f1=0.828 top3=0.972
+eff224_cutmix + eff224_strong + eff256                  acc=0.840 f1=0.826 top3=0.968
+eff224_cutmix + eff224_strong + mnv2_224                acc=0.838 f1=0.829 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224_bn             acc=0.835 f1=0.824 top3=0.962
+eff224_cutmix + eff224_strong + mnv2_224_cutmix         acc=0.847 f1=0.835 top3=0.968
+eff224_cutmix + eff224_strong + mnv2_224_ema            acc=0.841 f1=0.831 top3=0.969
+eff224_cutmix + eff224_strong + mnv2_224_ep80           acc=0.841 f1=0.831 top3=0.969
+eff224_cutmix + eff224_strong + mnv2_224_gradual        acc=0.838 f1=0.825 top3=0.976
+eff224_cutmix + eff224_strong + mnv2_224_strong         acc=0.842 f1=0.831 top3=0.969
+eff224_cutmix + eff256 + mnv2_224                       acc=0.841 f1=0.832 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_bn                    acc=0.838 f1=0.828 top3=0.964
+eff224_cutmix + eff256 + mnv2_224_cutmix                acc=0.844 f1=0.831 top3=0.974
+eff224_cutmix + eff256 + mnv2_224_ema                   acc=0.848 f1=0.840 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_ep80                  acc=0.845 f1=0.833 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_gradual               acc=0.841 f1=0.830 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_strong                acc=0.839 f1=0.826 top3=0.974
+eff224_cutmix + mnv2_224 + mnv2_224_bn                  acc=0.838 f1=0.828 top3=0.963
+eff224_cutmix + mnv2_224 + mnv2_224_cutmix              acc=0.833 f1=0.824 top3=0.972
+eff224_cutmix + mnv2_224 + mnv2_224_ema                 acc=0.827 f1=0.821 top3=0.968
+eff224_cutmix + mnv2_224 + mnv2_224_ep80                acc=0.825 f1=0.818 top3=0.966
+eff224_cutmix + mnv2_224 + mnv2_224_gradual             acc=0.835 f1=0.826 top3=0.967
+eff224_cutmix + mnv2_224 + mnv2_224_strong              acc=0.831 f1=0.823 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix           acc=0.836 f1=0.826 top3=0.961
+eff224_cutmix + mnv2_224_bn + mnv2_224_ema              acc=0.831 f1=0.824 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_ep80             acc=0.841 f1=0.833 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_gradual          acc=0.836 f1=0.828 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_strong           acc=0.832 f1=0.823 top3=0.967
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ema          acc=0.828 f1=0.821 top3=0.972
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ep80         acc=0.834 f1=0.827 top3=0.969
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_gradual      acc=0.835 f1=0.828 top3=0.968
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_strong       acc=0.838 f1=0.829 top3=0.974
+eff224_cutmix + mnv2_224_ema + mnv2_224_ep80            acc=0.832 f1=0.825 top3=0.967
+eff224_cutmix + mnv2_224_ema + mnv2_224_gradual         acc=0.836 f1=0.828 top3=0.967
+eff224_cutmix + mnv2_224_ema + mnv2_224_strong          acc=0.829 f1=0.822 top3=0.967
+eff224_cutmix + mnv2_224_ep80 + mnv2_224_gradual        acc=0.831 f1=0.821 top3=0.966
+eff224_cutmix + mnv2_224_ep80 + mnv2_224_strong         acc=0.836 f1=0.829 top3=0.963
+eff224_cutmix + mnv2_224_gradual + mnv2_224_strong      acc=0.836 f1=0.827 top3=0.967
+eff224_ema + eff224_ep80 + eff224_gradual               acc=0.828 f1=0.822 top3=0.962
+eff224_ema + eff224_ep80 + eff224_strong                acc=0.840 f1=0.830 top3=0.969
+eff224_ema + eff224_ep80 + eff256                       acc=0.836 f1=0.826 top3=0.964
+eff224_ema + eff224_ep80 + mnv2_224                     acc=0.842 f1=0.838 top3=0.969
+eff224_ema + eff224_ep80 + mnv2_224_bn                  acc=0.840 f1=0.832 top3=0.961
+eff224_ema + eff224_ep80 + mnv2_224_cutmix              acc=0.845 f1=0.837 top3=0.966
+eff224_ema + eff224_ep80 + mnv2_224_ema                 acc=0.838 f1=0.831 top3=0.974
+eff224_ema + eff224_ep80 + mnv2_224_ep80                acc=0.844 f1=0.836 top3=0.967
+eff224_ema + eff224_ep80 + mnv2_224_gradual             acc=0.845 f1=0.837 top3=0.969
+eff224_ema + eff224_ep80 + mnv2_224_strong              acc=0.841 f1=0.832 top3=0.964
+eff224_ema + eff224_gradual + eff224_strong             acc=0.845 f1=0.835 top3=0.968
+eff224_ema + eff224_gradual + eff256                    acc=0.835 f1=0.825 top3=0.970
+eff224_ema + eff224_gradual + mnv2_224                  acc=0.841 f1=0.832 top3=0.973
+eff224_ema + eff224_gradual + mnv2_224_bn               acc=0.840 f1=0.832 top3=0.961
+eff224_ema + eff224_gradual + mnv2_224_cutmix           acc=0.845 f1=0.836 top3=0.970
+eff224_ema + eff224_gradual + mnv2_224_ema              acc=0.844 f1=0.836 top3=0.974
+eff224_ema + eff224_gradual + mnv2_224_ep80             acc=0.845 f1=0.835 top3=0.969
+eff224_ema + eff224_gradual + mnv2_224_gradual          acc=0.848 f1=0.838 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224_strong           acc=0.840 f1=0.831 top3=0.967
+eff224_ema + eff224_strong + eff256                     acc=0.833 f1=0.819 top3=0.964
+eff224_ema + eff224_strong + mnv2_224                   acc=0.845 f1=0.836 top3=0.968
+eff224_ema + eff224_strong + mnv2_224_bn                acc=0.842 f1=0.833 top3=0.962
+eff224_ema + eff224_strong + mnv2_224_cutmix            acc=0.847 f1=0.835 top3=0.972
+eff224_ema + eff224_strong + mnv2_224_ema               acc=0.847 f1=0.838 top3=0.969
+eff224_ema + eff224_strong + mnv2_224_ep80              acc=0.842 f1=0.831 top3=0.968
+eff224_ema + eff224_strong + mnv2_224_gradual           acc=0.840 f1=0.828 top3=0.972
+eff224_ema + eff224_strong + mnv2_224_strong            acc=0.840 f1=0.831 top3=0.966
+eff224_ema + eff256 + mnv2_224                          acc=0.845 f1=0.836 top3=0.972
+eff224_ema + eff256 + mnv2_224_bn                       acc=0.836 f1=0.827 top3=0.966
+eff224_ema + eff256 + mnv2_224_cutmix                   acc=0.848 f1=0.837 top3=0.975
+eff224_ema + eff256 + mnv2_224_ema                      acc=0.847 f1=0.839 top3=0.974
+eff224_ema + eff256 + mnv2_224_ep80                     acc=0.858 f1=0.848 top3=0.968
+eff224_ema + eff256 + mnv2_224_gradual                  acc=0.847 f1=0.837 top3=0.972
+eff224_ema + eff256 + mnv2_224_strong                   acc=0.848 f1=0.839 top3=0.974
+eff224_ema + mnv2_224 + mnv2_224_bn                     acc=0.834 f1=0.825 top3=0.966
+eff224_ema + mnv2_224 + mnv2_224_cutmix                 acc=0.842 f1=0.835 top3=0.970
+eff224_ema + mnv2_224 + mnv2_224_ema                    acc=0.834 f1=0.829 top3=0.973
+eff224_ema + mnv2_224 + mnv2_224_ep80                   acc=0.835 f1=0.829 top3=0.966
+eff224_ema + mnv2_224 + mnv2_224_gradual                acc=0.834 f1=0.826 top3=0.968
+eff224_ema + mnv2_224 + mnv2_224_strong                 acc=0.839 f1=0.832 top3=0.960
+eff224_ema + mnv2_224_bn + mnv2_224_cutmix              acc=0.846 f1=0.836 top3=0.963
+eff224_ema + mnv2_224_bn + mnv2_224_ema                 acc=0.834 f1=0.828 top3=0.967
+eff224_ema + mnv2_224_bn + mnv2_224_ep80                acc=0.840 f1=0.832 top3=0.963
+eff224_ema + mnv2_224_bn + mnv2_224_gradual             acc=0.839 f1=0.830 top3=0.967
+eff224_ema + mnv2_224_bn + mnv2_224_strong              acc=0.840 f1=0.831 top3=0.963
+eff224_ema + mnv2_224_cutmix + mnv2_224_ema             acc=0.839 f1=0.832 top3=0.974
+eff224_ema + mnv2_224_cutmix + mnv2_224_ep80            acc=0.839 f1=0.832 top3=0.972
+eff224_ema + mnv2_224_cutmix + mnv2_224_gradual         acc=0.844 f1=0.835 top3=0.970
+eff224_ema + mnv2_224_cutmix + mnv2_224_strong          acc=0.838 f1=0.829 top3=0.969
+eff224_ema + mnv2_224_ema + mnv2_224_ep80               acc=0.828 f1=0.820 top3=0.968
+eff224_ema + mnv2_224_ema + mnv2_224_gradual            acc=0.833 f1=0.825 top3=0.972
+eff224_ema + mnv2_224_ema + mnv2_224_strong             acc=0.840 f1=0.832 top3=0.967
+eff224_ema + mnv2_224_ep80 + mnv2_224_gradual           acc=0.839 f1=0.830 top3=0.968
+eff224_ema + mnv2_224_ep80 + mnv2_224_strong            acc=0.838 f1=0.830 top3=0.963
+eff224_ema + mnv2_224_gradual + mnv2_224_strong         acc=0.841 f1=0.831 top3=0.961
+eff224_ep80 + eff224_gradual + eff224_strong            acc=0.845 f1=0.835 top3=0.967
+eff224_ep80 + eff224_gradual + eff256                   acc=0.839 f1=0.827 top3=0.968
+eff224_ep80 + eff224_gradual + mnv2_224                 acc=0.840 f1=0.832 top3=0.967
+eff224_ep80 + eff224_gradual + mnv2_224_bn              acc=0.841 f1=0.832 top3=0.962
+eff224_ep80 + eff224_gradual + mnv2_224_cutmix          acc=0.845 f1=0.837 top3=0.967
+eff224_ep80 + eff224_gradual + mnv2_224_ema             acc=0.839 f1=0.833 top3=0.974
+eff224_ep80 + eff224_gradual + mnv2_224_ep80            acc=0.848 f1=0.840 top3=0.964
+eff224_ep80 + eff224_gradual + mnv2_224_gradual         acc=0.846 f1=0.836 top3=0.970
+eff224_ep80 + eff224_gradual + mnv2_224_strong          acc=0.842 f1=0.833 top3=0.967
+eff224_ep80 + eff224_strong + eff256                    acc=0.844 f1=0.831 top3=0.962
+eff224_ep80 + eff224_strong + mnv2_224                  acc=0.841 f1=0.834 top3=0.964
+eff224_ep80 + eff224_strong + mnv2_224_bn               acc=0.841 f1=0.832 top3=0.962
+eff224_ep80 + eff224_strong + mnv2_224_cutmix           acc=0.850 f1=0.838 top3=0.974
+eff224_ep80 + eff224_strong + mnv2_224_ema              acc=0.842 f1=0.835 top3=0.970
+eff224_ep80 + eff224_strong + mnv2_224_ep80             acc=0.854 f1=0.846 top3=0.968
+eff224_ep80 + eff224_strong + mnv2_224_gradual          acc=0.845 f1=0.834 top3=0.973
+eff224_ep80 + eff224_strong + mnv2_224_strong           acc=0.841 f1=0.831 top3=0.967
+eff224_ep80 + eff256 + mnv2_224                         acc=0.838 f1=0.829 top3=0.970
+eff224_ep80 + eff256 + mnv2_224_bn                      acc=0.839 f1=0.831 top3=0.960
+eff224_ep80 + eff256 + mnv2_224_cutmix                  acc=0.851 f1=0.840 top3=0.972
+eff224_ep80 + eff256 + mnv2_224_ema                     acc=0.841 f1=0.834 top3=0.975
+eff224_ep80 + eff256 + mnv2_224_ep80                    acc=0.852 f1=0.845 top3=0.969
+eff224_ep80 + eff256 + mnv2_224_gradual                 acc=0.846 f1=0.836 top3=0.972
+eff224_ep80 + eff256 + mnv2_224_strong                  acc=0.847 f1=0.838 top3=0.972
+eff224_ep80 + mnv2_224 + mnv2_224_bn                    acc=0.836 f1=0.830 top3=0.964
+eff224_ep80 + mnv2_224 + mnv2_224_cutmix                acc=0.838 f1=0.829 top3=0.967
+eff224_ep80 + mnv2_224 + mnv2_224_ema                   acc=0.839 f1=0.835 top3=0.969
+eff224_ep80 + mnv2_224 + mnv2_224_ep80                  acc=0.834 f1=0.828 top3=0.967
+eff224_ep80 + mnv2_224 + mnv2_224_gradual               acc=0.839 f1=0.829 top3=0.966
+eff224_ep80 + mnv2_224 + mnv2_224_strong                acc=0.834 f1=0.827 top3=0.961
+eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix             acc=0.842 f1=0.834 top3=0.960
+eff224_ep80 + mnv2_224_bn + mnv2_224_ema                acc=0.838 f1=0.834 top3=0.967
+eff224_ep80 + mnv2_224_bn + mnv2_224_ep80               acc=0.833 f1=0.826 top3=0.962
+eff224_ep80 + mnv2_224_bn + mnv2_224_gradual            acc=0.839 f1=0.833 top3=0.961
+eff224_ep80 + mnv2_224_bn + mnv2_224_strong             acc=0.835 f1=0.827 top3=0.968
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema            acc=0.838 f1=0.830 top3=0.969
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80           acc=0.838 f1=0.830 top3=0.968
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_gradual        acc=0.841 f1=0.830 top3=0.973
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_strong         acc=0.836 f1=0.828 top3=0.968
+eff224_ep80 + mnv2_224_ema + mnv2_224_ep80              acc=0.833 f1=0.828 top3=0.968
+eff224_ep80 + mnv2_224_ema + mnv2_224_gradual           acc=0.835 f1=0.826 top3=0.970
+eff224_ep80 + mnv2_224_ema + mnv2_224_strong            acc=0.832 f1=0.823 top3=0.969
+eff224_ep80 + mnv2_224_ep80 + mnv2_224_gradual          acc=0.846 f1=0.838 top3=0.968
+eff224_ep80 + mnv2_224_ep80 + mnv2_224_strong           acc=0.838 f1=0.830 top3=0.967
+eff224_ep80 + mnv2_224_gradual + mnv2_224_strong        acc=0.839 f1=0.830 top3=0.966
+eff224_gradual + eff224_strong + eff256                 acc=0.844 f1=0.830 top3=0.970
+eff224_gradual + eff224_strong + mnv2_224               acc=0.841 f1=0.831 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224_bn            acc=0.840 f1=0.830 top3=0.962
+eff224_gradual + eff224_strong + mnv2_224_cutmix        acc=0.848 f1=0.837 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224_ema           acc=0.852 f1=0.843 top3=0.974
+eff224_gradual + eff224_strong + mnv2_224_ep80          acc=0.851 f1=0.843 top3=0.974
+eff224_gradual + eff224_strong + mnv2_224_gradual       acc=0.846 f1=0.834 top3=0.976
+eff224_gradual + eff224_strong + mnv2_224_strong        acc=0.842 f1=0.833 top3=0.969
+eff224_gradual + eff256 + mnv2_224                      acc=0.841 f1=0.833 top3=0.975
+eff224_gradual + eff256 + mnv2_224_bn                   acc=0.840 f1=0.832 top3=0.967
+eff224_gradual + eff256 + mnv2_224_cutmix               acc=0.850 f1=0.840 top3=0.973
+eff224_gradual + eff256 + mnv2_224_ema                  acc=0.853 f1=0.844 top3=0.976
+eff224_gradual + eff256 + mnv2_224_ep80                 acc=0.852 f1=0.843 top3=0.970
+eff224_gradual + eff256 + mnv2_224_gradual              acc=0.847 f1=0.838 top3=0.975
+eff224_gradual + eff256 + mnv2_224_strong               acc=0.845 f1=0.834 top3=0.974
+eff224_gradual + mnv2_224 + mnv2_224_bn                 acc=0.832 f1=0.823 top3=0.964
+eff224_gradual + mnv2_224 + mnv2_224_cutmix             acc=0.841 f1=0.836 top3=0.970
+eff224_gradual + mnv2_224 + mnv2_224_ema                acc=0.828 f1=0.823 top3=0.975
+eff224_gradual + mnv2_224 + mnv2_224_ep80               acc=0.826 f1=0.821 top3=0.970
+eff224_gradual + mnv2_224 + mnv2_224_gradual            acc=0.831 f1=0.822 top3=0.963
+eff224_gradual + mnv2_224 + mnv2_224_strong             acc=0.835 f1=0.829 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_cutmix          acc=0.839 f1=0.829 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_ema             acc=0.833 f1=0.828 top3=0.967
+eff224_gradual + mnv2_224_bn + mnv2_224_ep80            acc=0.834 f1=0.827 top3=0.962
+eff224_gradual + mnv2_224_bn + mnv2_224_gradual         acc=0.839 f1=0.832 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_strong          acc=0.841 f1=0.832 top3=0.966
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ema         acc=0.828 f1=0.822 top3=0.973
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80        acc=0.834 f1=0.828 top3=0.970
+eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual     acc=0.847 f1=0.839 top3=0.970
+eff224_gradual + mnv2_224_cutmix + mnv2_224_strong      acc=0.844 f1=0.836 top3=0.972
+eff224_gradual + mnv2_224_ema + mnv2_224_ep80           acc=0.834 f1=0.827 top3=0.968
+eff224_gradual + mnv2_224_ema + mnv2_224_gradual        acc=0.827 f1=0.817 top3=0.970
+eff224_gradual + mnv2_224_ema + mnv2_224_strong         acc=0.836 f1=0.830 top3=0.967
+eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual       acc=0.834 f1=0.826 top3=0.966
+eff224_gradual + mnv2_224_ep80 + mnv2_224_strong        acc=0.834 f1=0.828 top3=0.964
+eff224_gradual + mnv2_224_gradual + mnv2_224_strong     acc=0.834 f1=0.824 top3=0.966
+eff224_strong + eff256 + mnv2_224                       acc=0.844 f1=0.836 top3=0.969
+eff224_strong + eff256 + mnv2_224_bn                    acc=0.851 f1=0.844 top3=0.966
+eff224_strong + eff256 + mnv2_224_cutmix                acc=0.848 f1=0.838 top3=0.975
+eff224_strong + eff256 + mnv2_224_ema                   acc=0.847 f1=0.839 top3=0.973
+eff224_strong + eff256 + mnv2_224_ep80                  acc=0.851 f1=0.840 top3=0.974
+eff224_strong + eff256 + mnv2_224_gradual               acc=0.848 f1=0.838 top3=0.973
+eff224_strong + eff256 + mnv2_224_strong                acc=0.844 f1=0.833 top3=0.966
+eff224_strong + mnv2_224 + mnv2_224_bn                  acc=0.842 f1=0.836 top3=0.959
+eff224_strong + mnv2_224 + mnv2_224_cutmix              acc=0.844 f1=0.837 top3=0.966
+eff224_strong + mnv2_224 + mnv2_224_ema                 acc=0.840 f1=0.833 top3=0.968
+eff224_strong + mnv2_224 + mnv2_224_ep80                acc=0.840 f1=0.834 top3=0.961
+eff224_strong + mnv2_224 + mnv2_224_gradual             acc=0.838 f1=0.827 top3=0.963
+eff224_strong + mnv2_224 + mnv2_224_strong              acc=0.836 f1=0.827 top3=0.957
+eff224_strong + mnv2_224_bn + mnv2_224_cutmix           acc=0.839 f1=0.827 top3=0.960
+eff224_strong + mnv2_224_bn + mnv2_224_ema              acc=0.840 f1=0.834 top3=0.962
+eff224_strong + mnv2_224_bn + mnv2_224_ep80             acc=0.847 f1=0.838 top3=0.961
+eff224_strong + mnv2_224_bn + mnv2_224_gradual          acc=0.840 f1=0.832 top3=0.960
+eff224_strong + mnv2_224_bn + mnv2_224_strong           acc=0.844 f1=0.835 top3=0.963
+eff224_strong + mnv2_224_cutmix + mnv2_224_ema          acc=0.844 f1=0.834 top3=0.967
+eff224_strong + mnv2_224_cutmix + mnv2_224_ep80         acc=0.847 f1=0.837 top3=0.967
+eff224_strong + mnv2_224_cutmix + mnv2_224_gradual      acc=0.846 f1=0.835 top3=0.968
+eff224_strong + mnv2_224_cutmix + mnv2_224_strong       acc=0.842 f1=0.834 top3=0.963
+eff224_strong + mnv2_224_ema + mnv2_224_ep80            acc=0.836 f1=0.830 top3=0.967
+eff224_strong + mnv2_224_ema + mnv2_224_gradual         acc=0.844 f1=0.833 top3=0.967
+eff224_strong + mnv2_224_ema + mnv2_224_strong          acc=0.835 f1=0.828 top3=0.961
+eff224_strong + mnv2_224_ep80 + mnv2_224_gradual        acc=0.844 f1=0.832 top3=0.961
+eff224_strong + mnv2_224_ep80 + mnv2_224_strong         acc=0.842 f1=0.834 top3=0.961
+eff224_strong + mnv2_224_gradual + mnv2_224_strong      acc=0.839 f1=0.829 top3=0.960
+eff256 + mnv2_224 + mnv2_224_bn                         acc=0.841 f1=0.834 top3=0.961
+eff256 + mnv2_224 + mnv2_224_cutmix                     acc=0.838 f1=0.832 top3=0.969
+eff256 + mnv2_224 + mnv2_224_ema                        acc=0.834 f1=0.829 top3=0.966
+eff256 + mnv2_224 + mnv2_224_ep80                       acc=0.834 f1=0.829 top3=0.966
+eff256 + mnv2_224 + mnv2_224_gradual                    acc=0.839 f1=0.831 top3=0.966
+eff256 + mnv2_224 + mnv2_224_strong                     acc=0.836 f1=0.829 top3=0.962
+eff256 + mnv2_224_bn + mnv2_224_cutmix                  acc=0.841 f1=0.831 top3=0.963
+eff256 + mnv2_224_bn + mnv2_224_ema                     acc=0.841 f1=0.836 top3=0.967
+eff256 + mnv2_224_bn + mnv2_224_ep80                    acc=0.834 f1=0.826 top3=0.961
+eff256 + mnv2_224_bn + mnv2_224_gradual                 acc=0.840 f1=0.833 top3=0.960
+eff256 + mnv2_224_bn + mnv2_224_strong                  acc=0.840 f1=0.832 top3=0.963
+eff256 + mnv2_224_cutmix + mnv2_224_ema                 acc=0.840 f1=0.834 top3=0.972
+eff256 + mnv2_224_cutmix + mnv2_224_ep80                acc=0.841 f1=0.834 top3=0.970
+eff256 + mnv2_224_cutmix + mnv2_224_gradual             acc=0.848 f1=0.837 top3=0.969
+eff256 + mnv2_224_cutmix + mnv2_224_strong              acc=0.836 f1=0.826 top3=0.970
+eff256 + mnv2_224_ema + mnv2_224_ep80                   acc=0.835 f1=0.829 top3=0.970
+eff256 + mnv2_224_ema + mnv2_224_gradual                acc=0.840 f1=0.832 top3=0.970
+eff256 + mnv2_224_ema + mnv2_224_strong                 acc=0.832 f1=0.825 top3=0.970
+eff256 + mnv2_224_ep80 + mnv2_224_gradual               acc=0.844 f1=0.836 top3=0.964
+eff256 + mnv2_224_ep80 + mnv2_224_strong                acc=0.844 f1=0.838 top3=0.963
+eff256 + mnv2_224_gradual + mnv2_224_strong             acc=0.842 f1=0.833 top3=0.968
+mnv2_224 + mnv2_224_bn + mnv2_224_cutmix                acc=0.829 f1=0.820 top3=0.961
+mnv2_224 + mnv2_224_bn + mnv2_224_ema                   acc=0.825 f1=0.819 top3=0.955
+mnv2_224 + mnv2_224_bn + mnv2_224_ep80                  acc=0.818 f1=0.810 top3=0.953
+mnv2_224 + mnv2_224_bn + mnv2_224_gradual               acc=0.826 f1=0.818 top3=0.953
+mnv2_224 + mnv2_224_bn + mnv2_224_strong                acc=0.831 f1=0.825 top3=0.955
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ema               acc=0.814 f1=0.808 top3=0.964
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80              acc=0.822 f1=0.819 top3=0.960
+mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual           acc=0.823 f1=0.817 top3=0.961
+mnv2_224 + mnv2_224_cutmix + mnv2_224_strong            acc=0.823 f1=0.818 top3=0.960
+mnv2_224 + mnv2_224_ema + mnv2_224_ep80                 acc=0.814 f1=0.811 top3=0.959
+mnv2_224 + mnv2_224_ema + mnv2_224_gradual              acc=0.810 f1=0.805 top3=0.960
+mnv2_224 + mnv2_224_ema + mnv2_224_strong               acc=0.819 f1=0.815 top3=0.954
+mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual             acc=0.825 f1=0.819 top3=0.957
+mnv2_224 + mnv2_224_ep80 + mnv2_224_strong              acc=0.818 f1=0.814 top3=0.949
+mnv2_224 + mnv2_224_gradual + mnv2_224_strong           acc=0.822 f1=0.815 top3=0.953
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema            acc=0.826 f1=0.818 top3=0.962
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80           acc=0.828 f1=0.820 top3=0.959
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual        acc=0.831 f1=0.823 top3=0.963
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong         acc=0.828 f1=0.818 top3=0.961
+mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80              acc=0.827 f1=0.823 top3=0.953
+mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual           acc=0.825 f1=0.819 top3=0.955
+mnv2_224_bn + mnv2_224_ema + mnv2_224_strong            acc=0.828 f1=0.825 top3=0.957
+mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual          acc=0.822 f1=0.815 top3=0.959
+mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong           acc=0.829 f1=0.823 top3=0.954
+mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong        acc=0.826 f1=0.818 top3=0.956
+mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80          acc=0.818 f1=0.814 top3=0.963
+mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual       acc=0.823 f1=0.818 top3=0.964
+mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong        acc=0.820 f1=0.816 top3=0.963
+mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual      acc=0.834 f1=0.828 top3=0.960
+mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong       acc=0.828 f1=0.823 top3=0.961
+mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong    acc=0.827 f1=0.821 top3=0.960
+mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual         acc=0.828 f1=0.823 top3=0.959
+mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong          acc=0.823 f1=0.821 top3=0.956
+mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong       acc=0.827 f1=0.823 top3=0.950
+mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong      acc=0.826 f1=0.820 top3=0.954
+eff224 + eff224_bn + eff224_cutmix + eff224_ema         acc=0.828 f1=0.818 top3=0.963
+eff224 + eff224_bn + eff224_cutmix + eff224_ep80        acc=0.836 f1=0.827 top3=0.963
+eff224 + eff224_bn + eff224_cutmix + eff224_gradual     acc=0.826 f1=0.815 top3=0.964
+eff224 + eff224_bn + eff224_cutmix + eff224_strong      acc=0.827 f1=0.815 top3=0.966
+eff224 + eff224_bn + eff224_cutmix + eff256             acc=0.835 f1=0.824 top3=0.966
+eff224 + eff224_bn + eff224_cutmix + mnv2_224           acc=0.836 f1=0.829 top3=0.968
+eff224 + eff224_bn + eff224_cutmix + mnv2_224_bn        acc=0.834 f1=0.822 top3=0.960
+eff224 + eff224_bn + eff224_cutmix + mnv2_224_cutmix    acc=0.834 f1=0.825 top3=0.969
+eff224 + eff224_bn + eff224_cutmix + mnv2_224_ema       acc=0.834 f1=0.826 top3=0.970
+eff224 + eff224_bn + eff224_cutmix + mnv2_224_ep80      acc=0.838 f1=0.829 top3=0.969
+eff224 + eff224_bn + eff224_cutmix + mnv2_224_gradual   acc=0.833 f1=0.825 top3=0.972
+eff224 + eff224_bn + eff224_cutmix + mnv2_224_strong    acc=0.840 f1=0.828 top3=0.966
+eff224 + eff224_bn + eff224_ema + eff224_ep80           acc=0.832 f1=0.821 top3=0.957
+eff224 + eff224_bn + eff224_ema + eff224_gradual        acc=0.821 f1=0.810 top3=0.960
+eff224 + eff224_bn + eff224_ema + eff224_strong         acc=0.829 f1=0.820 top3=0.962
+eff224 + eff224_bn + eff224_ema + eff256                acc=0.828 f1=0.818 top3=0.963
+eff224 + eff224_bn + eff224_ema + mnv2_224              acc=0.835 f1=0.827 top3=0.961
+eff224 + eff224_bn + eff224_ema + mnv2_224_bn           acc=0.838 f1=0.828 top3=0.956
+eff224 + eff224_bn + eff224_ema + mnv2_224_cutmix       acc=0.839 f1=0.830 top3=0.966
+eff224 + eff224_bn + eff224_ema + mnv2_224_ema          acc=0.838 f1=0.829 top3=0.964
+eff224 + eff224_bn + eff224_ema + mnv2_224_ep80         acc=0.833 f1=0.821 top3=0.966
+eff224 + eff224_bn + eff224_ema + mnv2_224_gradual      acc=0.836 f1=0.825 top3=0.974
+eff224 + eff224_bn + eff224_ema + mnv2_224_strong       acc=0.838 f1=0.828 top3=0.967
+eff224 + eff224_bn + eff224_ep80 + eff224_gradual       acc=0.827 f1=0.815 top3=0.961
+eff224 + eff224_bn + eff224_ep80 + eff224_strong        acc=0.841 f1=0.832 top3=0.966
+eff224 + eff224_bn + eff224_ep80 + eff256               acc=0.834 f1=0.823 top3=0.963
+eff224 + eff224_bn + eff224_ep80 + mnv2_224             acc=0.839 f1=0.829 top3=0.962
+eff224 + eff224_bn + eff224_ep80 + mnv2_224_bn          acc=0.840 f1=0.829 top3=0.957
+eff224 + eff224_bn + eff224_ep80 + mnv2_224_cutmix      acc=0.840 f1=0.831 top3=0.963
+eff224 + eff224_bn + eff224_ep80 + mnv2_224_ema         acc=0.839 f1=0.830 top3=0.967
+eff224 + eff224_bn + eff224_ep80 + mnv2_224_ep80        acc=0.839 f1=0.830 top3=0.964
+eff224 + eff224_bn + eff224_ep80 + mnv2_224_gradual     acc=0.832 f1=0.821 top3=0.968
+eff224 + eff224_bn + eff224_ep80 + mnv2_224_strong      acc=0.839 f1=0.827 top3=0.964
+eff224 + eff224_bn + eff224_gradual + eff224_strong     acc=0.833 f1=0.823 top3=0.962
+eff224 + eff224_bn + eff224_gradual + eff256            acc=0.833 f1=0.823 top3=0.964
+eff224 + eff224_bn + eff224_gradual + mnv2_224          acc=0.834 f1=0.823 top3=0.966
+eff224 + eff224_bn + eff224_gradual + mnv2_224_bn       acc=0.836 f1=0.826 top3=0.956
+eff224 + eff224_bn + eff224_gradual + mnv2_224_cutmix   acc=0.835 f1=0.827 top3=0.967
+eff224 + eff224_bn + eff224_gradual + mnv2_224_ema      acc=0.835 f1=0.826 top3=0.967
+eff224 + eff224_bn + eff224_gradual + mnv2_224_ep80     acc=0.832 f1=0.820 top3=0.968
+eff224 + eff224_bn + eff224_gradual + mnv2_224_gradual  acc=0.831 f1=0.819 top3=0.972
+eff224 + eff224_bn + eff224_gradual + mnv2_224_strong   acc=0.838 f1=0.828 top3=0.967
+eff224 + eff224_bn + eff224_strong + eff256             acc=0.835 f1=0.824 top3=0.962
+eff224 + eff224_bn + eff224_strong + mnv2_224           acc=0.836 f1=0.826 top3=0.963
+eff224 + eff224_bn + eff224_strong + mnv2_224_bn        acc=0.839 f1=0.830 top3=0.959
+eff224 + eff224_bn + eff224_strong + mnv2_224_cutmix    acc=0.835 f1=0.825 top3=0.964
+eff224 + eff224_bn + eff224_strong + mnv2_224_ema       acc=0.833 f1=0.823 top3=0.967
+eff224 + eff224_bn + eff224_strong + mnv2_224_ep80      acc=0.839 f1=0.829 top3=0.961
+eff224 + eff224_bn + eff224_strong + mnv2_224_gradual   acc=0.831 f1=0.818 top3=0.972
+eff224 + eff224_bn + eff224_strong + mnv2_224_strong    acc=0.836 f1=0.827 top3=0.964
+eff224 + eff224_bn + eff256 + mnv2_224                  acc=0.842 f1=0.832 top3=0.969
+eff224 + eff224_bn + eff256 + mnv2_224_bn               acc=0.845 f1=0.833 top3=0.962
+eff224 + eff224_bn + eff256 + mnv2_224_cutmix           acc=0.839 f1=0.829 top3=0.968
+eff224 + eff224_bn + eff256 + mnv2_224_ema              acc=0.836 f1=0.828 top3=0.968
+eff224 + eff224_bn + eff256 + mnv2_224_ep80             acc=0.840 f1=0.831 top3=0.968
+eff224 + eff224_bn + eff256 + mnv2_224_gradual          acc=0.836 f1=0.825 top3=0.974
+eff224 + eff224_bn + eff256 + mnv2_224_strong           acc=0.845 f1=0.836 top3=0.966
+eff224 + eff224_bn + mnv2_224 + mnv2_224_bn             acc=0.838 f1=0.830 top3=0.967
+eff224 + eff224_bn + mnv2_224 + mnv2_224_cutmix         acc=0.840 f1=0.833 top3=0.969
+eff224 + eff224_bn + mnv2_224 + mnv2_224_ema            acc=0.829 f1=0.824 top3=0.967
+eff224 + eff224_bn + mnv2_224 + mnv2_224_ep80           acc=0.839 f1=0.831 top3=0.964
+eff224 + eff224_bn + mnv2_224 + mnv2_224_gradual        acc=0.833 f1=0.825 top3=0.968
+eff224 + eff224_bn + mnv2_224 + mnv2_224_strong         acc=0.838 f1=0.832 top3=0.963
+eff224 + eff224_bn + mnv2_224_bn + mnv2_224_cutmix      acc=0.833 f1=0.823 top3=0.960
+eff224 + eff224_bn + mnv2_224_bn + mnv2_224_ema         acc=0.836 f1=0.830 top3=0.967
+eff224 + eff224_bn + mnv2_224_bn + mnv2_224_ep80        acc=0.836 f1=0.827 top3=0.962
+eff224 + eff224_bn + mnv2_224_bn + mnv2_224_gradual     acc=0.835 f1=0.827 top3=0.962
+eff224 + eff224_bn + mnv2_224_bn + mnv2_224_strong      acc=0.841 f1=0.832 top3=0.967
+eff224 + eff224_bn + mnv2_224_cutmix + mnv2_224_ema     acc=0.834 f1=0.826 top3=0.969
+eff224 + eff224_bn + mnv2_224_cutmix + mnv2_224_ep80    acc=0.835 f1=0.827 top3=0.968
+eff224 + eff224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.832 f1=0.823 top3=0.969
+eff224 + eff224_bn + mnv2_224_cutmix + mnv2_224_strong  acc=0.833 f1=0.825 top3=0.967
+eff224 + eff224_bn + mnv2_224_ema + mnv2_224_ep80       acc=0.833 f1=0.824 top3=0.968
+eff224 + eff224_bn + mnv2_224_ema + mnv2_224_gradual    acc=0.832 f1=0.821 top3=0.970
+eff224 + eff224_bn + mnv2_224_ema + mnv2_224_strong     acc=0.833 f1=0.825 top3=0.968
+eff224 + eff224_bn + mnv2_224_ep80 + mnv2_224_gradual   acc=0.829 f1=0.819 top3=0.967
+eff224 + eff224_bn + mnv2_224_ep80 + mnv2_224_strong    acc=0.835 f1=0.827 top3=0.966
+eff224 + eff224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.833 f1=0.822 top3=0.967
+eff224 + eff224_cutmix + eff224_ema + eff224_ep80       acc=0.835 f1=0.826 top3=0.963
+eff224 + eff224_cutmix + eff224_ema + eff224_gradual    acc=0.829 f1=0.820 top3=0.963
+eff224 + eff224_cutmix + eff224_ema + eff224_strong     acc=0.833 f1=0.820 top3=0.966
+eff224 + eff224_cutmix + eff224_ema + eff256            acc=0.835 f1=0.824 top3=0.968
+eff224 + eff224_cutmix + eff224_ema + mnv2_224          acc=0.845 f1=0.838 top3=0.969
+eff224 + eff224_cutmix + eff224_ema + mnv2_224_bn       acc=0.844 f1=0.832 top3=0.961
+eff224 + eff224_cutmix + eff224_ema + mnv2_224_cutmix   acc=0.845 f1=0.835 top3=0.972
+eff224 + eff224_cutmix + eff224_ema + mnv2_224_ema      acc=0.840 f1=0.833 top3=0.973
+eff224 + eff224_cutmix + eff224_ema + mnv2_224_ep80     acc=0.844 f1=0.836 top3=0.970
+eff224 + eff224_cutmix + eff224_ema + mnv2_224_gradual  acc=0.836 f1=0.826 top3=0.973
+eff224 + eff224_cutmix + eff224_ema + mnv2_224_strong   acc=0.840 f1=0.830 top3=0.969
+eff224 + eff224_cutmix + eff224_ep80 + eff224_gradual   acc=0.836 f1=0.827 top3=0.962
+eff224 + eff224_cutmix + eff224_ep80 + eff224_strong    acc=0.836 f1=0.826 top3=0.966
+eff224 + eff224_cutmix + eff224_ep80 + eff256           acc=0.844 f1=0.833 top3=0.968
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224         acc=0.841 f1=0.835 top3=0.968
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224_bn      acc=0.848 f1=0.839 top3=0.960
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224_cutmix  acc=0.845 f1=0.837 top3=0.970
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224_ema     acc=0.839 f1=0.833 top3=0.972
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224_ep80    acc=0.846 f1=0.839 top3=0.968
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224_gradual acc=0.844 f1=0.835 top3=0.973
+eff224 + eff224_cutmix + eff224_ep80 + mnv2_224_strong  acc=0.841 f1=0.831 top3=0.968
+eff224 + eff224_cutmix + eff224_gradual + eff224_strong acc=0.841 f1=0.831 top3=0.966
+eff224 + eff224_cutmix + eff224_gradual + eff256        acc=0.845 f1=0.835 top3=0.970
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224      acc=0.838 f1=0.829 top3=0.973
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224_bn   acc=0.846 f1=0.835 top3=0.964
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224_cutmix acc=0.844 f1=0.834 top3=0.970
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224_ema  acc=0.841 f1=0.835 top3=0.973
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224_ep80 acc=0.845 f1=0.837 top3=0.970
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224_gradual acc=0.833 f1=0.823 top3=0.970
+eff224 + eff224_cutmix + eff224_gradual + mnv2_224_strong acc=0.839 f1=0.829 top3=0.970
+eff224 + eff224_cutmix + eff224_strong + eff256         acc=0.845 f1=0.833 top3=0.970
+eff224 + eff224_cutmix + eff224_strong + mnv2_224       acc=0.841 f1=0.831 top3=0.970
+eff224 + eff224_cutmix + eff224_strong + mnv2_224_bn    acc=0.839 f1=0.828 top3=0.962
+eff224 + eff224_cutmix + eff224_strong + mnv2_224_cutmix acc=0.846 f1=0.834 top3=0.973
+eff224 + eff224_cutmix + eff224_strong + mnv2_224_ema   acc=0.845 f1=0.836 top3=0.973
+eff224 + eff224_cutmix + eff224_strong + mnv2_224_ep80  acc=0.848 f1=0.839 top3=0.972
+eff224 + eff224_cutmix + eff224_strong + mnv2_224_gradual acc=0.845 f1=0.834 top3=0.973
+eff224 + eff224_cutmix + eff224_strong + mnv2_224_strong acc=0.841 f1=0.831 top3=0.969
+eff224 + eff224_cutmix + eff256 + mnv2_224              acc=0.841 f1=0.834 top3=0.975
+eff224 + eff224_cutmix + eff256 + mnv2_224_bn           acc=0.845 f1=0.835 top3=0.967
+eff224 + eff224_cutmix + eff256 + mnv2_224_cutmix       acc=0.846 f1=0.836 top3=0.974
+eff224 + eff224_cutmix + eff256 + mnv2_224_ema          acc=0.844 f1=0.835 top3=0.975
+eff224 + eff224_cutmix + eff256 + mnv2_224_ep80         acc=0.844 f1=0.833 top3=0.973
+eff224 + eff224_cutmix + eff256 + mnv2_224_gradual      acc=0.846 f1=0.836 top3=0.975
+eff224 + eff224_cutmix + eff256 + mnv2_224_strong       acc=0.845 f1=0.833 top3=0.974
+eff224 + eff224_cutmix + mnv2_224 + mnv2_224_bn         acc=0.839 f1=0.831 top3=0.970
+eff224 + eff224_cutmix + mnv2_224 + mnv2_224_cutmix     acc=0.845 f1=0.836 top3=0.969
+eff224 + eff224_cutmix + mnv2_224 + mnv2_224_ema        acc=0.838 f1=0.830 top3=0.973
+eff224 + eff224_cutmix + mnv2_224 + mnv2_224_ep80       acc=0.839 f1=0.832 top3=0.973
+eff224 + eff224_cutmix + mnv2_224 + mnv2_224_gradual    acc=0.838 f1=0.827 top3=0.970
+eff224 + eff224_cutmix + mnv2_224 + mnv2_224_strong     acc=0.842 f1=0.833 top3=0.972
+eff224 + eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix  acc=0.840 f1=0.830 top3=0.964
+eff224 + eff224_cutmix + mnv2_224_bn + mnv2_224_ema     acc=0.840 f1=0.831 top3=0.967
+eff224 + eff224_cutmix + mnv2_224_bn + mnv2_224_ep80    acc=0.840 f1=0.831 top3=0.966
+eff224 + eff224_cutmix + mnv2_224_bn + mnv2_224_gradual acc=0.839 f1=0.829 top3=0.968
+eff224 + eff224_cutmix + mnv2_224_bn + mnv2_224_strong  acc=0.845 f1=0.835 top3=0.970
+eff224 + eff224_cutmix + mnv2_224_cutmix + mnv2_224_ema acc=0.845 f1=0.835 top3=0.973
+eff224 + eff224_cutmix + mnv2_224_cutmix + mnv2_224_ep80 acc=0.847 f1=0.838 top3=0.969
+eff224 + eff224_cutmix + mnv2_224_cutmix + mnv2_224_gradual acc=0.847 f1=0.838 top3=0.973
+eff224 + eff224_cutmix + mnv2_224_cutmix + mnv2_224_strong acc=0.840 f1=0.830 top3=0.969
+eff224 + eff224_cutmix + mnv2_224_ema + mnv2_224_ep80   acc=0.835 f1=0.826 top3=0.972
+eff224 + eff224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.972
+eff224 + eff224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.839 f1=0.828 top3=0.973
+eff224 + eff224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.827 top3=0.970
+eff224 + eff224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.841 f1=0.830 top3=0.970
+eff224 + eff224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.831 top3=0.970
+eff224 + eff224_ema + eff224_ep80 + eff224_gradual      acc=0.831 f1=0.823 top3=0.962
+eff224 + eff224_ema + eff224_ep80 + eff224_strong       acc=0.836 f1=0.827 top3=0.967
+eff224 + eff224_ema + eff224_ep80 + eff256              acc=0.840 f1=0.830 top3=0.964
+eff224 + eff224_ema + eff224_ep80 + mnv2_224            acc=0.842 f1=0.837 top3=0.972
+eff224 + eff224_ema + eff224_ep80 + mnv2_224_bn         acc=0.847 f1=0.838 top3=0.961
+eff224 + eff224_ema + eff224_ep80 + mnv2_224_cutmix     acc=0.842 f1=0.836 top3=0.969
+eff224 + eff224_ema + eff224_ep80 + mnv2_224_ema        acc=0.840 f1=0.833 top3=0.973
+eff224 + eff224_ema + eff224_ep80 + mnv2_224_ep80       acc=0.844 f1=0.835 top3=0.967
+eff224 + eff224_ema + eff224_ep80 + mnv2_224_gradual    acc=0.842 f1=0.834 top3=0.968
+eff224 + eff224_ema + eff224_ep80 + mnv2_224_strong     acc=0.842 f1=0.832 top3=0.967
+eff224 + eff224_ema + eff224_gradual + eff224_strong    acc=0.833 f1=0.824 top3=0.966
+eff224 + eff224_ema + eff224_gradual + eff256           acc=0.838 f1=0.827 top3=0.964
+eff224 + eff224_ema + eff224_gradual + mnv2_224         acc=0.840 f1=0.830 top3=0.972
+eff224 + eff224_ema + eff224_gradual + mnv2_224_bn      acc=0.847 f1=0.838 top3=0.960
+eff224 + eff224_ema + eff224_gradual + mnv2_224_cutmix  acc=0.845 f1=0.834 top3=0.967
+eff224 + eff224_ema + eff224_gradual + mnv2_224_ema     acc=0.844 f1=0.835 top3=0.973
+eff224 + eff224_ema + eff224_gradual + mnv2_224_ep80    acc=0.842 f1=0.832 top3=0.972
+eff224 + eff224_ema + eff224_gradual + mnv2_224_gradual acc=0.839 f1=0.829 top3=0.970
+eff224 + eff224_ema + eff224_gradual + mnv2_224_strong  acc=0.838 f1=0.829 top3=0.967
+eff224 + eff224_ema + eff224_strong + eff256            acc=0.835 f1=0.822 top3=0.968
+eff224 + eff224_ema + eff224_strong + mnv2_224          acc=0.845 f1=0.836 top3=0.967
+eff224 + eff224_ema + eff224_strong + mnv2_224_bn       acc=0.842 f1=0.832 top3=0.962
+eff224 + eff224_ema + eff224_strong + mnv2_224_cutmix   acc=0.847 f1=0.836 top3=0.974
+eff224 + eff224_ema + eff224_strong + mnv2_224_ema      acc=0.842 f1=0.834 top3=0.970
+eff224 + eff224_ema + eff224_strong + mnv2_224_ep80     acc=0.851 f1=0.839 top3=0.970
+eff224 + eff224_ema + eff224_strong + mnv2_224_gradual  acc=0.840 f1=0.830 top3=0.970
+eff224 + eff224_ema + eff224_strong + mnv2_224_strong   acc=0.840 f1=0.830 top3=0.970
+eff224 + eff224_ema + eff256 + mnv2_224                 acc=0.842 f1=0.833 top3=0.972
+eff224 + eff224_ema + eff256 + mnv2_224_bn              acc=0.845 f1=0.836 top3=0.964
+eff224 + eff224_ema + eff256 + mnv2_224_cutmix          acc=0.850 f1=0.840 top3=0.973
+eff224 + eff224_ema + eff256 + mnv2_224_ema             acc=0.848 f1=0.840 top3=0.973
+eff224 + eff224_ema + eff256 + mnv2_224_ep80            acc=0.854 f1=0.844 top3=0.967
+eff224 + eff224_ema + eff256 + mnv2_224_gradual         acc=0.853 f1=0.845 top3=0.970
+eff224 + eff224_ema + eff256 + mnv2_224_strong          acc=0.851 f1=0.843 top3=0.969
+eff224 + eff224_ema + mnv2_224 + mnv2_224_bn            acc=0.845 f1=0.836 top3=0.969
+eff224 + eff224_ema + mnv2_224 + mnv2_224_cutmix        acc=0.847 f1=0.841 top3=0.972
+eff224 + eff224_ema + mnv2_224 + mnv2_224_ema           acc=0.842 f1=0.836 top3=0.973
+eff224 + eff224_ema + mnv2_224 + mnv2_224_ep80          acc=0.840 f1=0.835 top3=0.970
+eff224 + eff224_ema + mnv2_224 + mnv2_224_gradual       acc=0.844 f1=0.837 top3=0.970
+eff224 + eff224_ema + mnv2_224 + mnv2_224_strong        acc=0.845 f1=0.837 top3=0.973
+eff224 + eff224_ema + mnv2_224_bn + mnv2_224_cutmix     acc=0.844 f1=0.835 top3=0.964
+eff224 + eff224_ema + mnv2_224_bn + mnv2_224_ema        acc=0.841 f1=0.833 top3=0.968
+eff224 + eff224_ema + mnv2_224_bn + mnv2_224_ep80       acc=0.839 f1=0.831 top3=0.964
+eff224 + eff224_ema + mnv2_224_bn + mnv2_224_gradual    acc=0.845 f1=0.833 top3=0.970
+eff224 + eff224_ema + mnv2_224_bn + mnv2_224_strong     acc=0.844 f1=0.835 top3=0.966
+eff224 + eff224_ema + mnv2_224_cutmix + mnv2_224_ema    acc=0.841 f1=0.833 top3=0.973
+eff224 + eff224_ema + mnv2_224_cutmix + mnv2_224_ep80   acc=0.848 f1=0.840 top3=0.972
+eff224 + eff224_ema + mnv2_224_cutmix + mnv2_224_gradual acc=0.847 f1=0.838 top3=0.972
+eff224 + eff224_ema + mnv2_224_cutmix + mnv2_224_strong acc=0.851 f1=0.842 top3=0.970
+eff224 + eff224_ema + mnv2_224_ema + mnv2_224_ep80      acc=0.833 f1=0.825 top3=0.969
+eff224 + eff224_ema + mnv2_224_ema + mnv2_224_gradual   acc=0.844 f1=0.835 top3=0.972
+eff224 + eff224_ema + mnv2_224_ema + mnv2_224_strong    acc=0.840 f1=0.832 top3=0.970
+eff224 + eff224_ema + mnv2_224_ep80 + mnv2_224_gradual  acc=0.844 f1=0.834 top3=0.972
+eff224 + eff224_ema + mnv2_224_ep80 + mnv2_224_strong   acc=0.840 f1=0.832 top3=0.972
+eff224 + eff224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.831 top3=0.972
+eff224 + eff224_ep80 + eff224_gradual + eff224_strong   acc=0.844 f1=0.834 top3=0.968
+eff224 + eff224_ep80 + eff224_gradual + eff256          acc=0.839 f1=0.829 top3=0.964
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224        acc=0.847 f1=0.842 top3=0.972
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224_bn     acc=0.847 f1=0.839 top3=0.960
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224_cutmix acc=0.850 f1=0.841 top3=0.967
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224_ema    acc=0.841 f1=0.835 top3=0.972
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224_ep80   acc=0.842 f1=0.832 top3=0.966
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224_gradual acc=0.840 f1=0.831 top3=0.968
+eff224 + eff224_ep80 + eff224_gradual + mnv2_224_strong acc=0.846 f1=0.836 top3=0.968
+eff224 + eff224_ep80 + eff224_strong + eff256           acc=0.840 f1=0.828 top3=0.967
+eff224 + eff224_ep80 + eff224_strong + mnv2_224         acc=0.842 f1=0.835 top3=0.967
+eff224 + eff224_ep80 + eff224_strong + mnv2_224_bn      acc=0.847 f1=0.838 top3=0.967
+eff224 + eff224_ep80 + eff224_strong + mnv2_224_cutmix  acc=0.852 f1=0.844 top3=0.972
+eff224 + eff224_ep80 + eff224_strong + mnv2_224_ema     acc=0.846 f1=0.840 top3=0.972
+eff224 + eff224_ep80 + eff224_strong + mnv2_224_ep80    acc=0.850 f1=0.839 top3=0.972
+eff224 + eff224_ep80 + eff224_strong + mnv2_224_gradual acc=0.845 f1=0.834 top3=0.972
+eff224 + eff224_ep80 + eff224_strong + mnv2_224_strong  acc=0.846 f1=0.837 top3=0.970
+eff224 + eff224_ep80 + eff256 + mnv2_224                acc=0.841 f1=0.835 top3=0.972
+eff224 + eff224_ep80 + eff256 + mnv2_224_bn             acc=0.847 f1=0.839 top3=0.964
+eff224 + eff224_ep80 + eff256 + mnv2_224_cutmix         acc=0.847 f1=0.838 top3=0.974
+eff224 + eff224_ep80 + eff256 + mnv2_224_ema            acc=0.846 f1=0.841 top3=0.973
+eff224 + eff224_ep80 + eff256 + mnv2_224_ep80           acc=0.847 f1=0.838 top3=0.967
+eff224 + eff224_ep80 + eff256 + mnv2_224_gradual        acc=0.846 f1=0.838 top3=0.969
+eff224 + eff224_ep80 + eff256 + mnv2_224_strong         acc=0.846 f1=0.837 top3=0.972
+eff224 + eff224_ep80 + mnv2_224 + mnv2_224_bn           acc=0.844 f1=0.836 top3=0.967
+eff224 + eff224_ep80 + mnv2_224 + mnv2_224_cutmix       acc=0.845 f1=0.837 top3=0.970
+eff224 + eff224_ep80 + mnv2_224 + mnv2_224_ema          acc=0.840 f1=0.832 top3=0.968
+eff224 + eff224_ep80 + mnv2_224 + mnv2_224_ep80         acc=0.842 f1=0.836 top3=0.970
+eff224 + eff224_ep80 + mnv2_224 + mnv2_224_gradual      acc=0.845 f1=0.834 top3=0.968
+eff224 + eff224_ep80 + mnv2_224 + mnv2_224_strong       acc=0.841 f1=0.833 top3=0.969
+eff224 + eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix    acc=0.845 f1=0.837 top3=0.963
+eff224 + eff224_ep80 + mnv2_224_bn + mnv2_224_ema       acc=0.842 f1=0.835 top3=0.968
+eff224 + eff224_ep80 + mnv2_224_bn + mnv2_224_ep80      acc=0.846 f1=0.840 top3=0.960
+eff224 + eff224_ep80 + mnv2_224_bn + mnv2_224_gradual   acc=0.839 f1=0.831 top3=0.964
+eff224 + eff224_ep80 + mnv2_224_bn + mnv2_224_strong    acc=0.836 f1=0.827 top3=0.963
+eff224 + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema   acc=0.840 f1=0.830 top3=0.973
+eff224 + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80  acc=0.839 f1=0.832 top3=0.969
+eff224 + eff224_ep80 + mnv2_224_cutmix + mnv2_224_gradual acc=0.847 f1=0.838 top3=0.970
+eff224 + eff224_ep80 + mnv2_224_cutmix + mnv2_224_strong acc=0.846 f1=0.837 top3=0.968
+eff224 + eff224_ep80 + mnv2_224_ema + mnv2_224_ep80     acc=0.841 f1=0.835 top3=0.970
+eff224 + eff224_ep80 + mnv2_224_ema + mnv2_224_gradual  acc=0.839 f1=0.830 top3=0.972
+eff224 + eff224_ep80 + mnv2_224_ema + mnv2_224_strong   acc=0.838 f1=0.829 top3=0.969
+eff224 + eff224_ep80 + mnv2_224_ep80 + mnv2_224_gradual acc=0.844 f1=0.835 top3=0.967
+eff224 + eff224_ep80 + mnv2_224_ep80 + mnv2_224_strong  acc=0.846 f1=0.836 top3=0.969
+eff224 + eff224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.834 top3=0.968
+eff224 + eff224_gradual + eff224_strong + eff256        acc=0.841 f1=0.829 top3=0.969
+eff224 + eff224_gradual + eff224_strong + mnv2_224      acc=0.846 f1=0.836 top3=0.973
+eff224 + eff224_gradual + eff224_strong + mnv2_224_bn   acc=0.845 f1=0.835 top3=0.961
+eff224 + eff224_gradual + eff224_strong + mnv2_224_cutmix acc=0.846 f1=0.834 top3=0.973
+eff224 + eff224_gradual + eff224_strong + mnv2_224_ema  acc=0.844 f1=0.835 top3=0.970
+eff224 + eff224_gradual + eff224_strong + mnv2_224_ep80 acc=0.851 f1=0.840 top3=0.973
+eff224 + eff224_gradual + eff224_strong + mnv2_224_gradual acc=0.846 f1=0.834 top3=0.973
+eff224 + eff224_gradual + eff224_strong + mnv2_224_strong acc=0.839 f1=0.830 top3=0.972
+eff224 + eff224_gradual + eff256 + mnv2_224             acc=0.847 f1=0.838 top3=0.974
+eff224 + eff224_gradual + eff256 + mnv2_224_bn          acc=0.850 f1=0.840 top3=0.969
+eff224 + eff224_gradual + eff256 + mnv2_224_cutmix      acc=0.848 f1=0.838 top3=0.973
+eff224 + eff224_gradual + eff256 + mnv2_224_ema         acc=0.848 f1=0.840 top3=0.975
+eff224 + eff224_gradual + eff256 + mnv2_224_ep80        acc=0.853 f1=0.844 top3=0.973
+eff224 + eff224_gradual + eff256 + mnv2_224_gradual     acc=0.847 f1=0.838 top3=0.974
+eff224 + eff224_gradual + eff256 + mnv2_224_strong      acc=0.847 f1=0.838 top3=0.972
+eff224 + eff224_gradual + mnv2_224 + mnv2_224_bn        acc=0.841 f1=0.832 top3=0.969
+eff224 + eff224_gradual + mnv2_224 + mnv2_224_cutmix    acc=0.845 f1=0.838 top3=0.972
+eff224 + eff224_gradual + mnv2_224 + mnv2_224_ema       acc=0.838 f1=0.830 top3=0.976
+eff224 + eff224_gradual + mnv2_224 + mnv2_224_ep80      acc=0.835 f1=0.828 top3=0.973
+eff224 + eff224_gradual + mnv2_224 + mnv2_224_gradual   acc=0.842 f1=0.834 top3=0.973
+eff224 + eff224_gradual + mnv2_224 + mnv2_224_strong    acc=0.845 f1=0.837 top3=0.969
+eff224 + eff224_gradual + mnv2_224_bn + mnv2_224_cutmix acc=0.845 f1=0.835 top3=0.964
+eff224 + eff224_gradual + mnv2_224_bn + mnv2_224_ema    acc=0.841 f1=0.833 top3=0.970
+eff224 + eff224_gradual + mnv2_224_bn + mnv2_224_ep80   acc=0.845 f1=0.837 top3=0.964
+eff224 + eff224_gradual + mnv2_224_bn + mnv2_224_gradual acc=0.842 f1=0.832 top3=0.970
+eff224 + eff224_gradual + mnv2_224_bn + mnv2_224_strong acc=0.844 f1=0.835 top3=0.967
+eff224 + eff224_gradual + mnv2_224_cutmix + mnv2_224_ema acc=0.844 f1=0.835 top3=0.974
+eff224 + eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 acc=0.846 f1=0.837 top3=0.972
+eff224 + eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual acc=0.851 f1=0.841 top3=0.974
+eff224 + eff224_gradual + mnv2_224_cutmix + mnv2_224_strong acc=0.838 f1=0.829 top3=0.969
+eff224 + eff224_gradual + mnv2_224_ema + mnv2_224_ep80  acc=0.836 f1=0.830 top3=0.972
+eff224 + eff224_gradual + mnv2_224_ema + mnv2_224_gradual acc=0.841 f1=0.831 top3=0.973
+eff224 + eff224_gradual + mnv2_224_ema + mnv2_224_strong acc=0.839 f1=0.831 top3=0.972
+eff224 + eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual acc=0.844 f1=0.834 top3=0.973
+eff224 + eff224_gradual + mnv2_224_ep80 + mnv2_224_strong acc=0.842 f1=0.835 top3=0.972
+eff224 + eff224_gradual + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.832 top3=0.969
+eff224 + eff224_strong + eff256 + mnv2_224              acc=0.845 f1=0.835 top3=0.972
+eff224 + eff224_strong + eff256 + mnv2_224_bn           acc=0.851 f1=0.842 top3=0.964
+eff224 + eff224_strong + eff256 + mnv2_224_cutmix       acc=0.846 f1=0.835 top3=0.977
+eff224 + eff224_strong + eff256 + mnv2_224_ema          acc=0.845 f1=0.836 top3=0.972
+eff224 + eff224_strong + eff256 + mnv2_224_ep80         acc=0.850 f1=0.837 top3=0.972
+eff224 + eff224_strong + eff256 + mnv2_224_gradual      acc=0.850 f1=0.840 top3=0.973
+eff224 + eff224_strong + eff256 + mnv2_224_strong       acc=0.847 f1=0.839 top3=0.970
+eff224 + eff224_strong + mnv2_224 + mnv2_224_bn         acc=0.846 f1=0.837 top3=0.969
+eff224 + eff224_strong + mnv2_224 + mnv2_224_cutmix     acc=0.841 f1=0.833 top3=0.972
+eff224 + eff224_strong + mnv2_224 + mnv2_224_ema        acc=0.844 f1=0.835 top3=0.969
+eff224 + eff224_strong + mnv2_224 + mnv2_224_ep80       acc=0.841 f1=0.835 top3=0.968
+eff224 + eff224_strong + mnv2_224 + mnv2_224_gradual    acc=0.841 f1=0.831 top3=0.968
+eff224 + eff224_strong + mnv2_224 + mnv2_224_strong     acc=0.844 f1=0.836 top3=0.966
+eff224 + eff224_strong + mnv2_224_bn + mnv2_224_cutmix  acc=0.848 f1=0.838 top3=0.963
+eff224 + eff224_strong + mnv2_224_bn + mnv2_224_ema     acc=0.842 f1=0.835 top3=0.968
+eff224 + eff224_strong + mnv2_224_bn + mnv2_224_ep80    acc=0.847 f1=0.840 top3=0.967
+eff224 + eff224_strong + mnv2_224_bn + mnv2_224_gradual acc=0.846 f1=0.836 top3=0.969
+eff224 + eff224_strong + mnv2_224_bn + mnv2_224_strong  acc=0.847 f1=0.838 top3=0.964
+eff224 + eff224_strong + mnv2_224_cutmix + mnv2_224_ema acc=0.838 f1=0.828 top3=0.973
+eff224 + eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 acc=0.847 f1=0.836 top3=0.972
+eff224 + eff224_strong + mnv2_224_cutmix + mnv2_224_gradual acc=0.852 f1=0.841 top3=0.972
+eff224 + eff224_strong + mnv2_224_cutmix + mnv2_224_strong acc=0.855 f1=0.846 top3=0.969
+eff224 + eff224_strong + mnv2_224_ema + mnv2_224_ep80   acc=0.841 f1=0.834 top3=0.970
+eff224 + eff224_strong + mnv2_224_ema + mnv2_224_gradual acc=0.847 f1=0.837 top3=0.969
+eff224 + eff224_strong + mnv2_224_ema + mnv2_224_strong acc=0.845 f1=0.836 top3=0.969
+eff224 + eff224_strong + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.830 top3=0.970
+eff224 + eff224_strong + mnv2_224_ep80 + mnv2_224_strong acc=0.844 f1=0.835 top3=0.967
+eff224 + eff224_strong + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.832 top3=0.969
+eff224 + eff256 + mnv2_224 + mnv2_224_bn                acc=0.846 f1=0.837 top3=0.970
+eff224 + eff256 + mnv2_224 + mnv2_224_cutmix            acc=0.846 f1=0.838 top3=0.974
+eff224 + eff256 + mnv2_224 + mnv2_224_ema               acc=0.845 f1=0.840 top3=0.975
+eff224 + eff256 + mnv2_224 + mnv2_224_ep80              acc=0.846 f1=0.839 top3=0.973
+eff224 + eff256 + mnv2_224 + mnv2_224_gradual           acc=0.850 f1=0.840 top3=0.972
+eff224 + eff256 + mnv2_224 + mnv2_224_strong            acc=0.841 f1=0.833 top3=0.969
+eff224 + eff256 + mnv2_224_bn + mnv2_224_cutmix         acc=0.844 f1=0.834 top3=0.966
+eff224 + eff256 + mnv2_224_bn + mnv2_224_ema            acc=0.844 f1=0.835 top3=0.969
+eff224 + eff256 + mnv2_224_bn + mnv2_224_ep80           acc=0.851 f1=0.841 top3=0.968
+eff224 + eff256 + mnv2_224_bn + mnv2_224_gradual        acc=0.846 f1=0.836 top3=0.970
+eff224 + eff256 + mnv2_224_bn + mnv2_224_strong         acc=0.850 f1=0.841 top3=0.969
+eff224 + eff256 + mnv2_224_cutmix + mnv2_224_ema        acc=0.848 f1=0.840 top3=0.976
+eff224 + eff256 + mnv2_224_cutmix + mnv2_224_ep80       acc=0.850 f1=0.840 top3=0.973
+eff224 + eff256 + mnv2_224_cutmix + mnv2_224_gradual    acc=0.853 f1=0.842 top3=0.973
+eff224 + eff256 + mnv2_224_cutmix + mnv2_224_strong     acc=0.841 f1=0.833 top3=0.970
+eff224 + eff256 + mnv2_224_ema + mnv2_224_ep80          acc=0.841 f1=0.833 top3=0.976
+eff224 + eff256 + mnv2_224_ema + mnv2_224_gradual       acc=0.848 f1=0.839 top3=0.973
+eff224 + eff256 + mnv2_224_ema + mnv2_224_strong        acc=0.846 f1=0.837 top3=0.973
+eff224 + eff256 + mnv2_224_ep80 + mnv2_224_gradual      acc=0.846 f1=0.837 top3=0.970
+eff224 + eff256 + mnv2_224_ep80 + mnv2_224_strong       acc=0.842 f1=0.834 top3=0.972
+eff224 + eff256 + mnv2_224_gradual + mnv2_224_strong    acc=0.844 f1=0.834 top3=0.969
+eff224 + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix       acc=0.840 f1=0.831 top3=0.966
+eff224 + mnv2_224 + mnv2_224_bn + mnv2_224_ema          acc=0.841 f1=0.834 top3=0.960
+eff224 + mnv2_224 + mnv2_224_bn + mnv2_224_ep80         acc=0.835 f1=0.826 top3=0.962
+eff224 + mnv2_224 + mnv2_224_bn + mnv2_224_gradual      acc=0.834 f1=0.827 top3=0.966
+eff224 + mnv2_224 + mnv2_224_bn + mnv2_224_strong       acc=0.836 f1=0.829 top3=0.962
+eff224 + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema      acc=0.835 f1=0.831 top3=0.970
+eff224 + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80     acc=0.836 f1=0.832 top3=0.969
+eff224 + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual  acc=0.840 f1=0.831 top3=0.968
+eff224 + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong   acc=0.835 f1=0.830 top3=0.969
+eff224 + mnv2_224 + mnv2_224_ema + mnv2_224_ep80        acc=0.833 f1=0.828 top3=0.970
+eff224 + mnv2_224 + mnv2_224_ema + mnv2_224_gradual     acc=0.828 f1=0.822 top3=0.972
+eff224 + mnv2_224 + mnv2_224_ema + mnv2_224_strong      acc=0.831 f1=0.825 top3=0.968
+eff224 + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual    acc=0.831 f1=0.823 top3=0.968
+eff224 + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong     acc=0.834 f1=0.829 top3=0.962
+eff224 + mnv2_224 + mnv2_224_gradual + mnv2_224_strong  acc=0.839 f1=0.831 top3=0.960
+eff224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema   acc=0.838 f1=0.829 top3=0.964
+eff224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80  acc=0.840 f1=0.832 top3=0.962
+eff224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.964
+eff224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.840 f1=0.831 top3=0.961
+eff224 + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80     acc=0.833 f1=0.826 top3=0.966
+eff224 + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual  acc=0.834 f1=0.827 top3=0.966
+eff224 + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong   acc=0.838 f1=0.832 top3=0.966
+eff224 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.833 f1=0.826 top3=0.964
+eff224 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong  acc=0.836 f1=0.829 top3=0.962
+eff224 + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.837 top3=0.962
+eff224 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.831 top3=0.974
+eff224 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.835 f1=0.829 top3=0.972
+eff224 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.833 f1=0.828 top3=0.968
+eff224 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.835 top3=0.968
+eff224 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.838 f1=0.830 top3=0.966
+eff224 + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.834 top3=0.964
+eff224 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.828 top3=0.968
+eff224 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.828 f1=0.822 top3=0.966
+eff224 + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.845 f1=0.838 top3=0.963
+eff224 + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.838 f1=0.828 top3=0.961
+eff224_bn + eff224_cutmix + eff224_ema + eff224_ep80    acc=0.834 f1=0.824 top3=0.963
+eff224_bn + eff224_cutmix + eff224_ema + eff224_gradual acc=0.827 f1=0.816 top3=0.964
+eff224_bn + eff224_cutmix + eff224_ema + eff224_strong  acc=0.831 f1=0.819 top3=0.966
+eff224_bn + eff224_cutmix + eff224_ema + eff256         acc=0.834 f1=0.823 top3=0.964
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224       acc=0.835 f1=0.827 top3=0.967
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224_bn    acc=0.833 f1=0.822 top3=0.960
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224_cutmix acc=0.836 f1=0.828 top3=0.969
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224_ema   acc=0.836 f1=0.829 top3=0.969
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224_ep80  acc=0.838 f1=0.829 top3=0.970
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224_gradual acc=0.833 f1=0.825 top3=0.972
+eff224_bn + eff224_cutmix + eff224_ema + mnv2_224_strong acc=0.840 f1=0.828 top3=0.966
+eff224_bn + eff224_cutmix + eff224_ep80 + eff224_gradual acc=0.831 f1=0.821 top3=0.963
+eff224_bn + eff224_cutmix + eff224_ep80 + eff224_strong acc=0.834 f1=0.823 top3=0.963
+eff224_bn + eff224_cutmix + eff224_ep80 + eff256        acc=0.836 f1=0.825 top3=0.963
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224      acc=0.835 f1=0.828 top3=0.964
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224_bn   acc=0.835 f1=0.824 top3=0.961
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224_cutmix acc=0.835 f1=0.825 top3=0.966
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224_ema  acc=0.833 f1=0.822 top3=0.968
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224_ep80 acc=0.839 f1=0.830 top3=0.967
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224_gradual acc=0.827 f1=0.814 top3=0.967
+eff224_bn + eff224_cutmix + eff224_ep80 + mnv2_224_strong acc=0.840 f1=0.829 top3=0.966
+eff224_bn + eff224_cutmix + eff224_gradual + eff224_strong acc=0.831 f1=0.819 top3=0.963
+eff224_bn + eff224_cutmix + eff224_gradual + eff256     acc=0.839 f1=0.827 top3=0.964
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224   acc=0.831 f1=0.821 top3=0.969
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224_bn acc=0.836 f1=0.825 top3=0.962
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224_cutmix acc=0.839 f1=0.829 top3=0.967
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224_ema acc=0.832 f1=0.824 top3=0.972
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224_ep80 acc=0.835 f1=0.829 top3=0.970
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224_gradual acc=0.829 f1=0.820 top3=0.970
+eff224_bn + eff224_cutmix + eff224_gradual + mnv2_224_strong acc=0.835 f1=0.825 top3=0.967
+eff224_bn + eff224_cutmix + eff224_strong + eff256      acc=0.832 f1=0.819 top3=0.966
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224    acc=0.833 f1=0.824 top3=0.963
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224_bn acc=0.839 f1=0.828 top3=0.961
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224_cutmix acc=0.839 f1=0.827 top3=0.966
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224_ema acc=0.829 f1=0.820 top3=0.969
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224_ep80 acc=0.835 f1=0.827 top3=0.969
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224_gradual acc=0.831 f1=0.817 top3=0.968
+eff224_bn + eff224_cutmix + eff224_strong + mnv2_224_strong acc=0.840 f1=0.828 top3=0.961
+eff224_bn + eff224_cutmix + eff256 + mnv2_224           acc=0.838 f1=0.828 top3=0.970
+eff224_bn + eff224_cutmix + eff256 + mnv2_224_bn        acc=0.836 f1=0.825 top3=0.960
+eff224_bn + eff224_cutmix + eff256 + mnv2_224_cutmix    acc=0.839 f1=0.828 top3=0.968
+eff224_bn + eff224_cutmix + eff256 + mnv2_224_ema       acc=0.839 f1=0.830 top3=0.972
+eff224_bn + eff224_cutmix + eff256 + mnv2_224_ep80      acc=0.838 f1=0.827 top3=0.972
+eff224_bn + eff224_cutmix + eff256 + mnv2_224_gradual   acc=0.834 f1=0.824 top3=0.969
+eff224_bn + eff224_cutmix + eff256 + mnv2_224_strong    acc=0.839 f1=0.826 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224 + mnv2_224_bn      acc=0.835 f1=0.827 top3=0.964
+eff224_bn + eff224_cutmix + mnv2_224 + mnv2_224_cutmix  acc=0.835 f1=0.827 top3=0.968
+eff224_bn + eff224_cutmix + mnv2_224 + mnv2_224_ema     acc=0.825 f1=0.819 top3=0.968
+eff224_bn + eff224_cutmix + mnv2_224 + mnv2_224_ep80    acc=0.834 f1=0.828 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224 + mnv2_224_gradual acc=0.827 f1=0.817 top3=0.964
+eff224_bn + eff224_cutmix + mnv2_224 + mnv2_224_strong  acc=0.829 f1=0.822 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix acc=0.834 f1=0.825 top3=0.963
+eff224_bn + eff224_cutmix + mnv2_224_bn + mnv2_224_ema  acc=0.839 f1=0.830 top3=0.964
+eff224_bn + eff224_cutmix + mnv2_224_bn + mnv2_224_ep80 acc=0.832 f1=0.823 top3=0.963
+eff224_bn + eff224_cutmix + mnv2_224_bn + mnv2_224_gradual acc=0.832 f1=0.823 top3=0.963
+eff224_bn + eff224_cutmix + mnv2_224_bn + mnv2_224_strong acc=0.834 f1=0.825 top3=0.964
+eff224_bn + eff224_cutmix + mnv2_224_cutmix + mnv2_224_ema acc=0.831 f1=0.822 top3=0.969
+eff224_bn + eff224_cutmix + mnv2_224_cutmix + mnv2_224_ep80 acc=0.833 f1=0.825 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224_cutmix + mnv2_224_gradual acc=0.828 f1=0.820 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224_cutmix + mnv2_224_strong acc=0.832 f1=0.822 top3=0.963
+eff224_bn + eff224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.831 f1=0.823 top3=0.969
+eff224_bn + eff224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.826 f1=0.816 top3=0.967
+eff224_bn + eff224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.825 f1=0.816 top3=0.966
+eff224_bn + eff224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.832 f1=0.823 top3=0.964
+eff224_bn + eff224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.831 f1=0.822 top3=0.964
+eff224_bn + eff224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.834 f1=0.824 top3=0.966
+eff224_bn + eff224_ema + eff224_ep80 + eff224_gradual   acc=0.829 f1=0.818 top3=0.961
+eff224_bn + eff224_ema + eff224_ep80 + eff224_strong    acc=0.838 f1=0.828 top3=0.967
+eff224_bn + eff224_ema + eff224_ep80 + eff256           acc=0.833 f1=0.823 top3=0.961
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224         acc=0.836 f1=0.826 top3=0.963
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224_bn      acc=0.840 f1=0.829 top3=0.956
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224_cutmix  acc=0.839 f1=0.830 top3=0.963
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224_ema     acc=0.839 f1=0.830 top3=0.967
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224_ep80    acc=0.840 f1=0.830 top3=0.964
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224_gradual acc=0.831 f1=0.820 top3=0.967
+eff224_bn + eff224_ema + eff224_ep80 + mnv2_224_strong  acc=0.838 f1=0.826 top3=0.963
+eff224_bn + eff224_ema + eff224_gradual + eff224_strong acc=0.832 f1=0.821 top3=0.961
+eff224_bn + eff224_ema + eff224_gradual + eff256        acc=0.832 f1=0.820 top3=0.964
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224      acc=0.836 f1=0.825 top3=0.967
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224_bn   acc=0.835 f1=0.825 top3=0.956
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224_cutmix acc=0.836 f1=0.828 top3=0.967
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224_ema  acc=0.836 f1=0.826 top3=0.967
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224_ep80 acc=0.834 f1=0.823 top3=0.968
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224_gradual acc=0.828 f1=0.817 top3=0.972
+eff224_bn + eff224_ema + eff224_gradual + mnv2_224_strong acc=0.835 f1=0.825 top3=0.966
+eff224_bn + eff224_ema + eff224_strong + eff256         acc=0.836 f1=0.825 top3=0.962
+eff224_bn + eff224_ema + eff224_strong + mnv2_224       acc=0.838 f1=0.827 top3=0.964
+eff224_bn + eff224_ema + eff224_strong + mnv2_224_bn    acc=0.839 f1=0.829 top3=0.961
+eff224_bn + eff224_ema + eff224_strong + mnv2_224_cutmix acc=0.838 f1=0.827 top3=0.963
+eff224_bn + eff224_ema + eff224_strong + mnv2_224_ema   acc=0.834 f1=0.824 top3=0.964
+eff224_bn + eff224_ema + eff224_strong + mnv2_224_ep80  acc=0.835 f1=0.824 top3=0.962
+eff224_bn + eff224_ema + eff224_strong + mnv2_224_gradual acc=0.833 f1=0.821 top3=0.970
+eff224_bn + eff224_ema + eff224_strong + mnv2_224_strong acc=0.838 f1=0.827 top3=0.962
+eff224_bn + eff224_ema + eff256 + mnv2_224              acc=0.841 f1=0.832 top3=0.967
+eff224_bn + eff224_ema + eff256 + mnv2_224_bn           acc=0.844 f1=0.832 top3=0.960
+eff224_bn + eff224_ema + eff256 + mnv2_224_cutmix       acc=0.840 f1=0.831 top3=0.967
+eff224_bn + eff224_ema + eff256 + mnv2_224_ema          acc=0.838 f1=0.829 top3=0.969
+eff224_bn + eff224_ema + eff256 + mnv2_224_ep80         acc=0.841 f1=0.832 top3=0.968
+eff224_bn + eff224_ema + eff256 + mnv2_224_gradual      acc=0.839 f1=0.828 top3=0.972
+eff224_bn + eff224_ema + eff256 + mnv2_224_strong       acc=0.844 f1=0.835 top3=0.966
+eff224_bn + eff224_ema + mnv2_224 + mnv2_224_bn         acc=0.835 f1=0.827 top3=0.967
+eff224_bn + eff224_ema + mnv2_224 + mnv2_224_cutmix     acc=0.840 f1=0.833 top3=0.969
+eff224_bn + eff224_ema + mnv2_224 + mnv2_224_ema        acc=0.833 f1=0.827 top3=0.969
+eff224_bn + eff224_ema + mnv2_224 + mnv2_224_ep80       acc=0.834 f1=0.826 top3=0.966
+eff224_bn + eff224_ema + mnv2_224 + mnv2_224_gradual    acc=0.835 f1=0.827 top3=0.967
+eff224_bn + eff224_ema + mnv2_224 + mnv2_224_strong     acc=0.838 f1=0.832 top3=0.963
+eff224_bn + eff224_ema + mnv2_224_bn + mnv2_224_cutmix  acc=0.834 f1=0.824 top3=0.960
+eff224_bn + eff224_ema + mnv2_224_bn + mnv2_224_ema     acc=0.836 f1=0.830 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_bn + mnv2_224_ep80    acc=0.834 f1=0.825 top3=0.963
+eff224_bn + eff224_ema + mnv2_224_bn + mnv2_224_gradual acc=0.836 f1=0.828 top3=0.962
+eff224_bn + eff224_ema + mnv2_224_bn + mnv2_224_strong  acc=0.839 f1=0.830 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_cutmix + mnv2_224_ema acc=0.834 f1=0.826 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_cutmix + mnv2_224_ep80 acc=0.839 f1=0.832 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_cutmix + mnv2_224_gradual acc=0.833 f1=0.825 top3=0.969
+eff224_bn + eff224_ema + mnv2_224_cutmix + mnv2_224_strong acc=0.833 f1=0.824 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_ema + mnv2_224_ep80   acc=0.832 f1=0.822 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_ema + mnv2_224_gradual acc=0.831 f1=0.820 top3=0.969
+eff224_bn + eff224_ema + mnv2_224_ema + mnv2_224_strong acc=0.831 f1=0.822 top3=0.970
+eff224_bn + eff224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.833 f1=0.823 top3=0.967
+eff224_bn + eff224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.828 top3=0.964
+eff224_bn + eff224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.835 f1=0.824 top3=0.967
+eff224_bn + eff224_ep80 + eff224_gradual + eff224_strong acc=0.836 f1=0.826 top3=0.964
+eff224_bn + eff224_ep80 + eff224_gradual + eff256       acc=0.836 f1=0.826 top3=0.968
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224     acc=0.834 f1=0.824 top3=0.963
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224_bn  acc=0.835 f1=0.824 top3=0.962
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224_cutmix acc=0.838 f1=0.829 top3=0.967
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224_ema acc=0.834 f1=0.825 top3=0.967
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224_ep80 acc=0.832 f1=0.819 top3=0.963
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224_gradual acc=0.828 f1=0.816 top3=0.970
+eff224_bn + eff224_ep80 + eff224_gradual + mnv2_224_strong acc=0.839 f1=0.827 top3=0.966
+eff224_bn + eff224_ep80 + eff224_strong + eff256        acc=0.839 f1=0.826 top3=0.961
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224      acc=0.839 f1=0.829 top3=0.960
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224_bn   acc=0.841 f1=0.831 top3=0.961
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224_cutmix acc=0.842 f1=0.833 top3=0.963
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224_ema  acc=0.840 f1=0.832 top3=0.968
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224_ep80 acc=0.838 f1=0.828 top3=0.964
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224_gradual acc=0.834 f1=0.822 top3=0.967
+eff224_bn + eff224_ep80 + eff224_strong + mnv2_224_strong acc=0.841 f1=0.831 top3=0.964
+eff224_bn + eff224_ep80 + eff256 + mnv2_224             acc=0.838 f1=0.828 top3=0.964
+eff224_bn + eff224_ep80 + eff256 + mnv2_224_bn          acc=0.839 f1=0.828 top3=0.959
+eff224_bn + eff224_ep80 + eff256 + mnv2_224_cutmix      acc=0.838 f1=0.829 top3=0.966
+eff224_bn + eff224_ep80 + eff256 + mnv2_224_ema         acc=0.840 f1=0.833 top3=0.968
+eff224_bn + eff224_ep80 + eff256 + mnv2_224_ep80        acc=0.833 f1=0.824 top3=0.962
+eff224_bn + eff224_ep80 + eff256 + mnv2_224_gradual     acc=0.839 f1=0.830 top3=0.968
+eff224_bn + eff224_ep80 + eff256 + mnv2_224_strong      acc=0.842 f1=0.832 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224 + mnv2_224_bn        acc=0.839 f1=0.830 top3=0.961
+eff224_bn + eff224_ep80 + mnv2_224 + mnv2_224_cutmix    acc=0.838 f1=0.828 top3=0.964
+eff224_bn + eff224_ep80 + mnv2_224 + mnv2_224_ema       acc=0.832 f1=0.825 top3=0.968
+eff224_bn + eff224_ep80 + mnv2_224 + mnv2_224_ep80      acc=0.832 f1=0.822 top3=0.961
+eff224_bn + eff224_ep80 + mnv2_224 + mnv2_224_gradual   acc=0.833 f1=0.822 top3=0.964
+eff224_bn + eff224_ep80 + mnv2_224 + mnv2_224_strong    acc=0.836 f1=0.828 top3=0.961
+eff224_bn + eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix acc=0.841 f1=0.832 top3=0.960
+eff224_bn + eff224_ep80 + mnv2_224_bn + mnv2_224_ema    acc=0.835 f1=0.828 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_bn + mnv2_224_ep80   acc=0.833 f1=0.825 top3=0.962
+eff224_bn + eff224_ep80 + mnv2_224_bn + mnv2_224_gradual acc=0.838 f1=0.828 top3=0.961
+eff224_bn + eff224_ep80 + mnv2_224_bn + mnv2_224_strong acc=0.836 f1=0.826 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema acc=0.829 f1=0.820 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.833 f1=0.824 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_cutmix + mnv2_224_gradual acc=0.833 f1=0.823 top3=0.967
+eff224_bn + eff224_ep80 + mnv2_224_cutmix + mnv2_224_strong acc=0.841 f1=0.834 top3=0.964
+eff224_bn + eff224_ep80 + mnv2_224_ema + mnv2_224_ep80  acc=0.829 f1=0.821 top3=0.967
+eff224_bn + eff224_ep80 + mnv2_224_ema + mnv2_224_gradual acc=0.833 f1=0.823 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_ema + mnv2_224_strong acc=0.834 f1=0.824 top3=0.966
+eff224_bn + eff224_ep80 + mnv2_224_ep80 + mnv2_224_gradual acc=0.829 f1=0.819 top3=0.964
+eff224_bn + eff224_ep80 + mnv2_224_ep80 + mnv2_224_strong acc=0.838 f1=0.827 top3=0.963
+eff224_bn + eff224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.835 f1=0.823 top3=0.967
+eff224_bn + eff224_gradual + eff224_strong + eff256     acc=0.838 f1=0.825 top3=0.967
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224   acc=0.835 f1=0.825 top3=0.964
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224_bn acc=0.835 f1=0.825 top3=0.959
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224_cutmix acc=0.839 f1=0.828 top3=0.964
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224_ema acc=0.839 f1=0.830 top3=0.966
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224_ep80 acc=0.834 f1=0.824 top3=0.968
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224_gradual acc=0.827 f1=0.814 top3=0.972
+eff224_bn + eff224_gradual + eff224_strong + mnv2_224_strong acc=0.832 f1=0.820 top3=0.960
+eff224_bn + eff224_gradual + eff256 + mnv2_224          acc=0.839 f1=0.829 top3=0.973
+eff224_bn + eff224_gradual + eff256 + mnv2_224_bn       acc=0.842 f1=0.832 top3=0.961
+eff224_bn + eff224_gradual + eff256 + mnv2_224_cutmix   acc=0.842 f1=0.833 top3=0.969
+eff224_bn + eff224_gradual + eff256 + mnv2_224_ema      acc=0.842 f1=0.833 top3=0.969
+eff224_bn + eff224_gradual + eff256 + mnv2_224_ep80     acc=0.836 f1=0.827 top3=0.968
+eff224_bn + eff224_gradual + eff256 + mnv2_224_gradual  acc=0.833 f1=0.821 top3=0.973
+eff224_bn + eff224_gradual + eff256 + mnv2_224_strong   acc=0.842 f1=0.832 top3=0.964
+eff224_bn + eff224_gradual + mnv2_224 + mnv2_224_bn     acc=0.833 f1=0.825 top3=0.968
+eff224_bn + eff224_gradual + mnv2_224 + mnv2_224_cutmix acc=0.839 f1=0.833 top3=0.970
+eff224_bn + eff224_gradual + mnv2_224 + mnv2_224_ema    acc=0.828 f1=0.822 top3=0.969
+eff224_bn + eff224_gradual + mnv2_224 + mnv2_224_ep80   acc=0.825 f1=0.817 top3=0.966
+eff224_bn + eff224_gradual + mnv2_224 + mnv2_224_gradual acc=0.829 f1=0.819 top3=0.968
+eff224_bn + eff224_gradual + mnv2_224 + mnv2_224_strong acc=0.836 f1=0.831 top3=0.964
+eff224_bn + eff224_gradual + mnv2_224_bn + mnv2_224_cutmix acc=0.841 f1=0.831 top3=0.964
+eff224_bn + eff224_gradual + mnv2_224_bn + mnv2_224_ema acc=0.835 f1=0.829 top3=0.966
+eff224_bn + eff224_gradual + mnv2_224_bn + mnv2_224_ep80 acc=0.833 f1=0.825 top3=0.963
+eff224_bn + eff224_gradual + mnv2_224_bn + mnv2_224_gradual acc=0.833 f1=0.823 top3=0.968
+eff224_bn + eff224_gradual + mnv2_224_bn + mnv2_224_strong acc=0.838 f1=0.828 top3=0.966
+eff224_bn + eff224_gradual + mnv2_224_cutmix + mnv2_224_ema acc=0.828 f1=0.820 top3=0.970
+eff224_bn + eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 acc=0.834 f1=0.826 top3=0.970
+eff224_bn + eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual acc=0.831 f1=0.823 top3=0.968
+eff224_bn + eff224_gradual + mnv2_224_cutmix + mnv2_224_strong acc=0.833 f1=0.825 top3=0.967
+eff224_bn + eff224_gradual + mnv2_224_ema + mnv2_224_ep80 acc=0.831 f1=0.823 top3=0.963
+eff224_bn + eff224_gradual + mnv2_224_ema + mnv2_224_gradual acc=0.834 f1=0.824 top3=0.964
+eff224_bn + eff224_gradual + mnv2_224_ema + mnv2_224_strong acc=0.835 f1=0.828 top3=0.966
+eff224_bn + eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual acc=0.828 f1=0.819 top3=0.967
+eff224_bn + eff224_gradual + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.827 top3=0.967
+eff224_bn + eff224_gradual + mnv2_224_gradual + mnv2_224_strong acc=0.833 f1=0.823 top3=0.969
+eff224_bn + eff224_strong + eff256 + mnv2_224           acc=0.838 f1=0.829 top3=0.964
+eff224_bn + eff224_strong + eff256 + mnv2_224_bn        acc=0.842 f1=0.832 top3=0.960
+eff224_bn + eff224_strong + eff256 + mnv2_224_cutmix    acc=0.844 f1=0.834 top3=0.962
+eff224_bn + eff224_strong + eff256 + mnv2_224_ema       acc=0.838 f1=0.829 top3=0.966
+eff224_bn + eff224_strong + eff256 + mnv2_224_ep80      acc=0.839 f1=0.829 top3=0.964
+eff224_bn + eff224_strong + eff256 + mnv2_224_gradual   acc=0.836 f1=0.825 top3=0.963
+eff224_bn + eff224_strong + eff256 + mnv2_224_strong    acc=0.841 f1=0.830 top3=0.963
+eff224_bn + eff224_strong + mnv2_224 + mnv2_224_bn      acc=0.841 f1=0.835 top3=0.962
+eff224_bn + eff224_strong + mnv2_224 + mnv2_224_cutmix  acc=0.835 f1=0.827 top3=0.962
+eff224_bn + eff224_strong + mnv2_224 + mnv2_224_ema     acc=0.836 f1=0.830 top3=0.963
+eff224_bn + eff224_strong + mnv2_224 + mnv2_224_ep80    acc=0.834 f1=0.828 top3=0.963
+eff224_bn + eff224_strong + mnv2_224 + mnv2_224_gradual acc=0.836 f1=0.828 top3=0.962
+eff224_bn + eff224_strong + mnv2_224 + mnv2_224_strong  acc=0.839 f1=0.832 top3=0.955
+eff224_bn + eff224_strong + mnv2_224_bn + mnv2_224_cutmix acc=0.840 f1=0.832 top3=0.956
+eff224_bn + eff224_strong + mnv2_224_bn + mnv2_224_ema  acc=0.833 f1=0.827 top3=0.961
+eff224_bn + eff224_strong + mnv2_224_bn + mnv2_224_ep80 acc=0.834 f1=0.826 top3=0.959
+eff224_bn + eff224_strong + mnv2_224_bn + mnv2_224_gradual acc=0.834 f1=0.825 top3=0.960
+eff224_bn + eff224_strong + mnv2_224_bn + mnv2_224_strong acc=0.838 f1=0.827 top3=0.961
+eff224_bn + eff224_strong + mnv2_224_cutmix + mnv2_224_ema acc=0.835 f1=0.826 top3=0.968
+eff224_bn + eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 acc=0.835 f1=0.826 top3=0.963
+eff224_bn + eff224_strong + mnv2_224_cutmix + mnv2_224_gradual acc=0.840 f1=0.831 top3=0.967
+eff224_bn + eff224_strong + mnv2_224_cutmix + mnv2_224_strong acc=0.840 f1=0.832 top3=0.964
+eff224_bn + eff224_strong + mnv2_224_ema + mnv2_224_ep80 acc=0.831 f1=0.822 top3=0.966
+eff224_bn + eff224_strong + mnv2_224_ema + mnv2_224_gradual acc=0.839 f1=0.828 top3=0.966
+eff224_bn + eff224_strong + mnv2_224_ema + mnv2_224_strong acc=0.838 f1=0.829 top3=0.962
+eff224_bn + eff224_strong + mnv2_224_ep80 + mnv2_224_gradual acc=0.829 f1=0.819 top3=0.961
+eff224_bn + eff224_strong + mnv2_224_ep80 + mnv2_224_strong acc=0.834 f1=0.824 top3=0.960
+eff224_bn + eff224_strong + mnv2_224_gradual + mnv2_224_strong acc=0.835 f1=0.826 top3=0.960
+eff224_bn + eff256 + mnv2_224 + mnv2_224_bn             acc=0.839 f1=0.832 top3=0.962
+eff224_bn + eff256 + mnv2_224 + mnv2_224_cutmix         acc=0.835 f1=0.827 top3=0.967
+eff224_bn + eff256 + mnv2_224 + mnv2_224_ema            acc=0.838 f1=0.832 top3=0.964
+eff224_bn + eff256 + mnv2_224 + mnv2_224_ep80           acc=0.836 f1=0.830 top3=0.963
+eff224_bn + eff256 + mnv2_224 + mnv2_224_gradual        acc=0.834 f1=0.825 top3=0.969
+eff224_bn + eff256 + mnv2_224 + mnv2_224_strong         acc=0.844 f1=0.837 top3=0.961
+eff224_bn + eff256 + mnv2_224_bn + mnv2_224_cutmix      acc=0.839 f1=0.829 top3=0.959
+eff224_bn + eff256 + mnv2_224_bn + mnv2_224_ema         acc=0.838 f1=0.831 top3=0.961
+eff224_bn + eff256 + mnv2_224_bn + mnv2_224_ep80        acc=0.838 f1=0.829 top3=0.960
+eff224_bn + eff256 + mnv2_224_bn + mnv2_224_gradual     acc=0.838 f1=0.829 top3=0.963
+eff224_bn + eff256 + mnv2_224_bn + mnv2_224_strong      acc=0.841 f1=0.832 top3=0.961
+eff224_bn + eff256 + mnv2_224_cutmix + mnv2_224_ema     acc=0.832 f1=0.825 top3=0.967
+eff224_bn + eff256 + mnv2_224_cutmix + mnv2_224_ep80    acc=0.836 f1=0.830 top3=0.966
+eff224_bn + eff256 + mnv2_224_cutmix + mnv2_224_gradual acc=0.832 f1=0.823 top3=0.969
+eff224_bn + eff256 + mnv2_224_cutmix + mnv2_224_strong  acc=0.838 f1=0.829 top3=0.964
+eff224_bn + eff256 + mnv2_224_ema + mnv2_224_ep80       acc=0.833 f1=0.825 top3=0.966
+eff224_bn + eff256 + mnv2_224_ema + mnv2_224_gradual    acc=0.836 f1=0.828 top3=0.970
+eff224_bn + eff256 + mnv2_224_ema + mnv2_224_strong     acc=0.835 f1=0.827 top3=0.966
+eff224_bn + eff256 + mnv2_224_ep80 + mnv2_224_gradual   acc=0.834 f1=0.826 top3=0.967
+eff224_bn + eff256 + mnv2_224_ep80 + mnv2_224_strong    acc=0.834 f1=0.826 top3=0.962
+eff224_bn + eff256 + mnv2_224_gradual + mnv2_224_strong acc=0.833 f1=0.823 top3=0.967
+eff224_bn + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix    acc=0.834 f1=0.828 top3=0.962
+eff224_bn + mnv2_224 + mnv2_224_bn + mnv2_224_ema       acc=0.827 f1=0.823 top3=0.963
+eff224_bn + mnv2_224 + mnv2_224_bn + mnv2_224_ep80      acc=0.828 f1=0.821 top3=0.963
+eff224_bn + mnv2_224 + mnv2_224_bn + mnv2_224_gradual   acc=0.827 f1=0.821 top3=0.964
+eff224_bn + mnv2_224 + mnv2_224_bn + mnv2_224_strong    acc=0.832 f1=0.826 top3=0.964
+eff224_bn + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema   acc=0.827 f1=0.822 top3=0.964
+eff224_bn + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80  acc=0.828 f1=0.824 top3=0.963
+eff224_bn + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual acc=0.828 f1=0.822 top3=0.964
+eff224_bn + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong acc=0.829 f1=0.824 top3=0.960
+eff224_bn + mnv2_224 + mnv2_224_ema + mnv2_224_ep80     acc=0.825 f1=0.822 top3=0.961
+eff224_bn + mnv2_224 + mnv2_224_ema + mnv2_224_gradual  acc=0.827 f1=0.820 top3=0.960
+eff224_bn + mnv2_224 + mnv2_224_ema + mnv2_224_strong   acc=0.831 f1=0.827 top3=0.960
+eff224_bn + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual acc=0.828 f1=0.822 top3=0.960
+eff224_bn + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong  acc=0.831 f1=0.826 top3=0.954
+eff224_bn + mnv2_224 + mnv2_224_gradual + mnv2_224_strong acc=0.832 f1=0.825 top3=0.957
+eff224_bn + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.831 f1=0.825 top3=0.963
+eff224_bn + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.829 f1=0.822 top3=0.963
+eff224_bn + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.831 f1=0.824 top3=0.961
+eff224_bn + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.831 f1=0.824 top3=0.966
+eff224_bn + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80  acc=0.823 f1=0.819 top3=0.963
+eff224_bn + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.831 f1=0.825 top3=0.964
+eff224_bn + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.833 f1=0.827 top3=0.962
+eff224_bn + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.828 f1=0.820 top3=0.963
+eff224_bn + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.835 f1=0.828 top3=0.964
+eff224_bn + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.834 f1=0.826 top3=0.964
+eff224_bn + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.820 f1=0.816 top3=0.962
+eff224_bn + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.825 f1=0.820 top3=0.964
+eff224_bn + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.822 f1=0.816 top3=0.964
+eff224_bn + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.827 f1=0.822 top3=0.967
+eff224_bn + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.828 f1=0.824 top3=0.961
+eff224_bn + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.833 f1=0.825 top3=0.964
+eff224_bn + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.825 f1=0.819 top3=0.960
+eff224_bn + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.822 f1=0.817 top3=0.960
+eff224_bn + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.831 f1=0.825 top3=0.960
+eff224_bn + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.831 f1=0.820 top3=0.964
+eff224_cutmix + eff224_ema + eff224_ep80 + eff224_gradual acc=0.836 f1=0.826 top3=0.966
+eff224_cutmix + eff224_ema + eff224_ep80 + eff224_strong acc=0.840 f1=0.829 top3=0.966
+eff224_cutmix + eff224_ema + eff224_ep80 + eff256       acc=0.842 f1=0.832 top3=0.968
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224     acc=0.840 f1=0.834 top3=0.969
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224_bn  acc=0.847 f1=0.837 top3=0.960
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224_cutmix acc=0.840 f1=0.831 top3=0.972
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224_ema acc=0.840 f1=0.834 top3=0.973
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224_ep80 acc=0.847 f1=0.840 top3=0.969
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224_gradual acc=0.840 f1=0.830 top3=0.973
+eff224_cutmix + eff224_ema + eff224_ep80 + mnv2_224_strong acc=0.840 f1=0.830 top3=0.969
+eff224_cutmix + eff224_ema + eff224_gradual + eff224_strong acc=0.839 f1=0.828 top3=0.969
+eff224_cutmix + eff224_ema + eff224_gradual + eff256    acc=0.846 f1=0.838 top3=0.970
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224  acc=0.836 f1=0.828 top3=0.973
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224_bn acc=0.844 f1=0.832 top3=0.963
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224_cutmix acc=0.844 f1=0.834 top3=0.970
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224_ema acc=0.838 f1=0.831 top3=0.974
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224_ep80 acc=0.845 f1=0.837 top3=0.970
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224_gradual acc=0.834 f1=0.824 top3=0.970
+eff224_cutmix + eff224_ema + eff224_gradual + mnv2_224_strong acc=0.836 f1=0.826 top3=0.972
+eff224_cutmix + eff224_ema + eff224_strong + eff256     acc=0.845 f1=0.833 top3=0.972
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224   acc=0.844 f1=0.834 top3=0.972
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224_bn acc=0.839 f1=0.828 top3=0.963
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224_cutmix acc=0.844 f1=0.832 top3=0.974
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224_ema acc=0.846 f1=0.837 top3=0.973
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224_ep80 acc=0.848 f1=0.839 top3=0.972
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224_gradual acc=0.842 f1=0.831 top3=0.974
+eff224_cutmix + eff224_ema + eff224_strong + mnv2_224_strong acc=0.844 f1=0.832 top3=0.970
+eff224_cutmix + eff224_ema + eff256 + mnv2_224          acc=0.840 f1=0.832 top3=0.975
+eff224_cutmix + eff224_ema + eff256 + mnv2_224_bn       acc=0.845 f1=0.834 top3=0.966
+eff224_cutmix + eff224_ema + eff256 + mnv2_224_cutmix   acc=0.846 f1=0.835 top3=0.973
+eff224_cutmix + eff224_ema + eff256 + mnv2_224_ema      acc=0.842 f1=0.834 top3=0.975
+eff224_cutmix + eff224_ema + eff256 + mnv2_224_ep80     acc=0.847 f1=0.836 top3=0.974
+eff224_cutmix + eff224_ema + eff256 + mnv2_224_gradual  acc=0.845 f1=0.835 top3=0.976
+eff224_cutmix + eff224_ema + eff256 + mnv2_224_strong   acc=0.847 f1=0.835 top3=0.975
+eff224_cutmix + eff224_ema + mnv2_224 + mnv2_224_bn     acc=0.840 f1=0.832 top3=0.970
+eff224_cutmix + eff224_ema + mnv2_224 + mnv2_224_cutmix acc=0.844 f1=0.835 top3=0.970
+eff224_cutmix + eff224_ema + mnv2_224 + mnv2_224_ema    acc=0.836 f1=0.829 top3=0.974
+eff224_cutmix + eff224_ema + mnv2_224 + mnv2_224_ep80   acc=0.835 f1=0.827 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224 + mnv2_224_gradual acc=0.838 f1=0.827 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224 + mnv2_224_strong acc=0.842 f1=0.833 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_bn + mnv2_224_cutmix acc=0.840 f1=0.830 top3=0.967
+eff224_cutmix + eff224_ema + mnv2_224_bn + mnv2_224_ema acc=0.838 f1=0.830 top3=0.968
+eff224_cutmix + eff224_ema + mnv2_224_bn + mnv2_224_ep80 acc=0.840 f1=0.832 top3=0.966
+eff224_cutmix + eff224_ema + mnv2_224_bn + mnv2_224_gradual acc=0.840 f1=0.830 top3=0.968
+eff224_cutmix + eff224_ema + mnv2_224_bn + mnv2_224_strong acc=0.845 f1=0.835 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_cutmix + mnv2_224_ema acc=0.844 f1=0.834 top3=0.974
+eff224_cutmix + eff224_ema + mnv2_224_cutmix + mnv2_224_ep80 acc=0.848 f1=0.838 top3=0.969
+eff224_cutmix + eff224_ema + mnv2_224_cutmix + mnv2_224_gradual acc=0.847 f1=0.838 top3=0.973
+eff224_cutmix + eff224_ema + mnv2_224_cutmix + mnv2_224_strong acc=0.842 f1=0.833 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_ema + mnv2_224_ep80 acc=0.838 f1=0.829 top3=0.970
+eff224_cutmix + eff224_ema + mnv2_224_ema + mnv2_224_gradual acc=0.841 f1=0.833 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_ema + mnv2_224_strong acc=0.840 f1=0.829 top3=0.973
+eff224_cutmix + eff224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.828 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.840 f1=0.829 top3=0.972
+eff224_cutmix + eff224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.831 top3=0.972
+eff224_cutmix + eff224_ep80 + eff224_gradual + eff224_strong acc=0.845 f1=0.835 top3=0.967
+eff224_cutmix + eff224_ep80 + eff224_gradual + eff256   acc=0.842 f1=0.833 top3=0.970
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224 acc=0.835 f1=0.826 top3=0.970
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224_bn acc=0.847 f1=0.838 top3=0.963
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224_cutmix acc=0.845 f1=0.837 top3=0.968
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224_ema acc=0.838 f1=0.830 top3=0.973
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224_ep80 acc=0.844 f1=0.836 top3=0.967
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224_gradual acc=0.839 f1=0.829 top3=0.973
+eff224_cutmix + eff224_ep80 + eff224_gradual + mnv2_224_strong acc=0.832 f1=0.822 top3=0.966
+eff224_cutmix + eff224_ep80 + eff224_strong + eff256    acc=0.841 f1=0.829 top3=0.968
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224  acc=0.840 f1=0.831 top3=0.972
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224_bn acc=0.845 f1=0.834 top3=0.966
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224_cutmix acc=0.848 f1=0.837 top3=0.973
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224_ema acc=0.846 f1=0.837 top3=0.974
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224_ep80 acc=0.846 f1=0.839 top3=0.970
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224_gradual acc=0.842 f1=0.832 top3=0.976
+eff224_cutmix + eff224_ep80 + eff224_strong + mnv2_224_strong acc=0.844 f1=0.833 top3=0.968
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224         acc=0.842 f1=0.835 top3=0.974
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224_bn      acc=0.846 f1=0.835 top3=0.963
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224_cutmix  acc=0.848 f1=0.838 top3=0.974
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224_ema     acc=0.842 f1=0.834 top3=0.976
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224_ep80    acc=0.842 f1=0.834 top3=0.972
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224_gradual acc=0.845 f1=0.835 top3=0.976
+eff224_cutmix + eff224_ep80 + eff256 + mnv2_224_strong  acc=0.841 f1=0.830 top3=0.972
+eff224_cutmix + eff224_ep80 + mnv2_224 + mnv2_224_bn    acc=0.842 f1=0.835 top3=0.970
+eff224_cutmix + eff224_ep80 + mnv2_224 + mnv2_224_cutmix acc=0.847 f1=0.837 top3=0.969
+eff224_cutmix + eff224_ep80 + mnv2_224 + mnv2_224_ema   acc=0.834 f1=0.827 top3=0.970
+eff224_cutmix + eff224_ep80 + mnv2_224 + mnv2_224_ep80  acc=0.832 f1=0.824 top3=0.970
+eff224_cutmix + eff224_ep80 + mnv2_224 + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.970
+eff224_cutmix + eff224_ep80 + mnv2_224 + mnv2_224_strong acc=0.841 f1=0.831 top3=0.969
+eff224_cutmix + eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix acc=0.839 f1=0.830 top3=0.963
+eff224_cutmix + eff224_ep80 + mnv2_224_bn + mnv2_224_ema acc=0.844 f1=0.835 top3=0.964
+eff224_cutmix + eff224_ep80 + mnv2_224_bn + mnv2_224_ep80 acc=0.840 f1=0.832 top3=0.962
+eff224_cutmix + eff224_ep80 + mnv2_224_bn + mnv2_224_gradual acc=0.838 f1=0.831 top3=0.964
+eff224_cutmix + eff224_ep80 + mnv2_224_bn + mnv2_224_strong acc=0.841 f1=0.831 top3=0.968
+eff224_cutmix + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema acc=0.841 f1=0.832 top3=0.972
+eff224_cutmix + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.844 f1=0.833 top3=0.968
+eff224_cutmix + eff224_ep80 + mnv2_224_cutmix + mnv2_224_gradual acc=0.842 f1=0.833 top3=0.969
+eff224_cutmix + eff224_ep80 + mnv2_224_cutmix + mnv2_224_strong acc=0.844 f1=0.834 top3=0.968
+eff224_cutmix + eff224_ep80 + mnv2_224_ema + mnv2_224_ep80 acc=0.839 f1=0.831 top3=0.968
+eff224_cutmix + eff224_ep80 + mnv2_224_ema + mnv2_224_gradual acc=0.838 f1=0.830 top3=0.973
+eff224_cutmix + eff224_ep80 + mnv2_224_ema + mnv2_224_strong acc=0.839 f1=0.829 top3=0.970
+eff224_cutmix + eff224_ep80 + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.828 top3=0.969
+eff224_cutmix + eff224_ep80 + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.827 top3=0.967
+eff224_cutmix + eff224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.831 top3=0.968
+eff224_cutmix + eff224_gradual + eff224_strong + eff256 acc=0.841 f1=0.829 top3=0.970
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224 acc=0.846 f1=0.837 top3=0.972
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224_bn acc=0.844 f1=0.833 top3=0.962
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224_cutmix acc=0.848 f1=0.837 top3=0.969
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224_ema acc=0.841 f1=0.832 top3=0.973
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224_ep80 acc=0.851 f1=0.841 top3=0.973
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224_gradual acc=0.839 f1=0.827 top3=0.970
+eff224_cutmix + eff224_gradual + eff224_strong + mnv2_224_strong acc=0.841 f1=0.830 top3=0.970
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224      acc=0.840 f1=0.832 top3=0.975
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224_bn   acc=0.852 f1=0.842 top3=0.967
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224_cutmix acc=0.846 f1=0.834 top3=0.975
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224_ema  acc=0.840 f1=0.832 top3=0.975
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224_ep80 acc=0.846 f1=0.836 top3=0.974
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224_gradual acc=0.840 f1=0.830 top3=0.976
+eff224_cutmix + eff224_gradual + eff256 + mnv2_224_strong acc=0.846 f1=0.834 top3=0.970
+eff224_cutmix + eff224_gradual + mnv2_224 + mnv2_224_bn acc=0.839 f1=0.830 top3=0.969
+eff224_cutmix + eff224_gradual + mnv2_224 + mnv2_224_cutmix acc=0.845 f1=0.837 top3=0.972
+eff224_cutmix + eff224_gradual + mnv2_224 + mnv2_224_ema acc=0.829 f1=0.821 top3=0.973
+eff224_cutmix + eff224_gradual + mnv2_224 + mnv2_224_ep80 acc=0.829 f1=0.822 top3=0.972
+eff224_cutmix + eff224_gradual + mnv2_224 + mnv2_224_gradual acc=0.838 f1=0.829 top3=0.973
+eff224_cutmix + eff224_gradual + mnv2_224 + mnv2_224_strong acc=0.838 f1=0.828 top3=0.972
+eff224_cutmix + eff224_gradual + mnv2_224_bn + mnv2_224_cutmix acc=0.842 f1=0.831 top3=0.964
+eff224_cutmix + eff224_gradual + mnv2_224_bn + mnv2_224_ema acc=0.838 f1=0.830 top3=0.969
+eff224_cutmix + eff224_gradual + mnv2_224_bn + mnv2_224_ep80 acc=0.841 f1=0.832 top3=0.964
+eff224_cutmix + eff224_gradual + mnv2_224_bn + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.968
+eff224_cutmix + eff224_gradual + mnv2_224_bn + mnv2_224_strong acc=0.841 f1=0.832 top3=0.969
+eff224_cutmix + eff224_gradual + mnv2_224_cutmix + mnv2_224_ema acc=0.842 f1=0.833 top3=0.970
+eff224_cutmix + eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 acc=0.844 f1=0.834 top3=0.969
+eff224_cutmix + eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual acc=0.846 f1=0.837 top3=0.974
+eff224_cutmix + eff224_gradual + mnv2_224_cutmix + mnv2_224_strong acc=0.844 f1=0.834 top3=0.968
+eff224_cutmix + eff224_gradual + mnv2_224_ema + mnv2_224_ep80 acc=0.834 f1=0.827 top3=0.973
+eff224_cutmix + eff224_gradual + mnv2_224_ema + mnv2_224_gradual acc=0.838 f1=0.831 top3=0.974
+eff224_cutmix + eff224_gradual + mnv2_224_ema + mnv2_224_strong acc=0.838 f1=0.828 top3=0.972
+eff224_cutmix + eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.834 top3=0.970
+eff224_cutmix + eff224_gradual + mnv2_224_ep80 + mnv2_224_strong acc=0.835 f1=0.825 top3=0.970
+eff224_cutmix + eff224_gradual + mnv2_224_gradual + mnv2_224_strong acc=0.836 f1=0.826 top3=0.969
+eff224_cutmix + eff224_strong + eff256 + mnv2_224       acc=0.845 f1=0.836 top3=0.975
+eff224_cutmix + eff224_strong + eff256 + mnv2_224_bn    acc=0.844 f1=0.832 top3=0.966
+eff224_cutmix + eff224_strong + eff256 + mnv2_224_cutmix acc=0.845 f1=0.832 top3=0.975
+eff224_cutmix + eff224_strong + eff256 + mnv2_224_ema   acc=0.842 f1=0.832 top3=0.974
+eff224_cutmix + eff224_strong + eff256 + mnv2_224_ep80  acc=0.845 f1=0.835 top3=0.974
+eff224_cutmix + eff224_strong + eff256 + mnv2_224_gradual acc=0.842 f1=0.832 top3=0.979
+eff224_cutmix + eff224_strong + eff256 + mnv2_224_strong acc=0.847 f1=0.835 top3=0.975
+eff224_cutmix + eff224_strong + mnv2_224 + mnv2_224_bn  acc=0.847 f1=0.839 top3=0.968
+eff224_cutmix + eff224_strong + mnv2_224 + mnv2_224_cutmix acc=0.846 f1=0.836 top3=0.973
+eff224_cutmix + eff224_strong + mnv2_224 + mnv2_224_ema acc=0.840 f1=0.832 top3=0.973
+eff224_cutmix + eff224_strong + mnv2_224 + mnv2_224_ep80 acc=0.834 f1=0.825 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224 + mnv2_224_gradual acc=0.839 f1=0.829 top3=0.972
+eff224_cutmix + eff224_strong + mnv2_224 + mnv2_224_strong acc=0.838 f1=0.827 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224_bn + mnv2_224_cutmix acc=0.847 f1=0.837 top3=0.966
+eff224_cutmix + eff224_strong + mnv2_224_bn + mnv2_224_ema acc=0.845 f1=0.837 top3=0.966
+eff224_cutmix + eff224_strong + mnv2_224_bn + mnv2_224_ep80 acc=0.845 f1=0.836 top3=0.964
+eff224_cutmix + eff224_strong + mnv2_224_bn + mnv2_224_gradual acc=0.844 f1=0.834 top3=0.969
+eff224_cutmix + eff224_strong + mnv2_224_bn + mnv2_224_strong acc=0.850 f1=0.839 top3=0.967
+eff224_cutmix + eff224_strong + mnv2_224_cutmix + mnv2_224_ema acc=0.845 f1=0.835 top3=0.972
+eff224_cutmix + eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 acc=0.845 f1=0.833 top3=0.973
+eff224_cutmix + eff224_strong + mnv2_224_cutmix + mnv2_224_gradual acc=0.848 f1=0.836 top3=0.972
+eff224_cutmix + eff224_strong + mnv2_224_cutmix + mnv2_224_strong acc=0.845 f1=0.835 top3=0.973
+eff224_cutmix + eff224_strong + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.827 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224_ema + mnv2_224_gradual acc=0.841 f1=0.832 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224_ema + mnv2_224_strong acc=0.838 f1=0.829 top3=0.972
+eff224_cutmix + eff224_strong + mnv2_224_ep80 + mnv2_224_gradual acc=0.834 f1=0.823 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224_ep80 + mnv2_224_strong acc=0.842 f1=0.832 top3=0.970
+eff224_cutmix + eff224_strong + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.830 top3=0.966
+eff224_cutmix + eff256 + mnv2_224 + mnv2_224_bn         acc=0.844 f1=0.834 top3=0.969
+eff224_cutmix + eff256 + mnv2_224 + mnv2_224_cutmix     acc=0.840 f1=0.831 top3=0.973
+eff224_cutmix + eff256 + mnv2_224 + mnv2_224_ema        acc=0.839 f1=0.831 top3=0.975
+eff224_cutmix + eff256 + mnv2_224 + mnv2_224_ep80       acc=0.836 f1=0.828 top3=0.974
+eff224_cutmix + eff256 + mnv2_224 + mnv2_224_gradual    acc=0.844 f1=0.833 top3=0.973
+eff224_cutmix + eff256 + mnv2_224 + mnv2_224_strong     acc=0.842 f1=0.833 top3=0.973
+eff224_cutmix + eff256 + mnv2_224_bn + mnv2_224_cutmix  acc=0.845 f1=0.834 top3=0.963
+eff224_cutmix + eff256 + mnv2_224_bn + mnv2_224_ema     acc=0.844 f1=0.834 top3=0.966
+eff224_cutmix + eff256 + mnv2_224_bn + mnv2_224_ep80    acc=0.844 f1=0.836 top3=0.967
+eff224_cutmix + eff256 + mnv2_224_bn + mnv2_224_gradual acc=0.846 f1=0.837 top3=0.967
+eff224_cutmix + eff256 + mnv2_224_bn + mnv2_224_strong  acc=0.839 f1=0.828 top3=0.968
+eff224_cutmix + eff256 + mnv2_224_cutmix + mnv2_224_ema acc=0.841 f1=0.832 top3=0.977
+eff224_cutmix + eff256 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.845 f1=0.835 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_cutmix + mnv2_224_gradual acc=0.848 f1=0.838 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_cutmix + mnv2_224_strong acc=0.842 f1=0.833 top3=0.974
+eff224_cutmix + eff256 + mnv2_224_ema + mnv2_224_ep80   acc=0.841 f1=0.833 top3=0.976
+eff224_cutmix + eff256 + mnv2_224_ema + mnv2_224_gradual acc=0.840 f1=0.832 top3=0.973
+eff224_cutmix + eff256 + mnv2_224_ema + mnv2_224_strong acc=0.845 f1=0.835 top3=0.975
+eff224_cutmix + eff256 + mnv2_224_ep80 + mnv2_224_gradual acc=0.845 f1=0.834 top3=0.974
+eff224_cutmix + eff256 + mnv2_224_ep80 + mnv2_224_strong acc=0.841 f1=0.831 top3=0.974
+eff224_cutmix + eff256 + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.832 top3=0.972
+eff224_cutmix + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix acc=0.835 f1=0.826 top3=0.964
+eff224_cutmix + mnv2_224 + mnv2_224_bn + mnv2_224_ema   acc=0.836 f1=0.830 top3=0.964
+eff224_cutmix + mnv2_224 + mnv2_224_bn + mnv2_224_ep80  acc=0.835 f1=0.827 top3=0.962
+eff224_cutmix + mnv2_224 + mnv2_224_bn + mnv2_224_gradual acc=0.836 f1=0.828 top3=0.966
+eff224_cutmix + mnv2_224 + mnv2_224_bn + mnv2_224_strong acc=0.836 f1=0.829 top3=0.966
+eff224_cutmix + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema acc=0.827 f1=0.822 top3=0.969
+eff224_cutmix + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.834 f1=0.829 top3=0.968
+eff224_cutmix + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual acc=0.835 f1=0.827 top3=0.968
+eff224_cutmix + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong acc=0.833 f1=0.826 top3=0.968
+eff224_cutmix + mnv2_224 + mnv2_224_ema + mnv2_224_ep80 acc=0.832 f1=0.828 top3=0.964
+eff224_cutmix + mnv2_224 + mnv2_224_ema + mnv2_224_gradual acc=0.831 f1=0.824 top3=0.970
+eff224_cutmix + mnv2_224 + mnv2_224_ema + mnv2_224_strong acc=0.831 f1=0.824 top3=0.966
+eff224_cutmix + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual acc=0.835 f1=0.828 top3=0.966
+eff224_cutmix + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.832 top3=0.963
+eff224_cutmix + mnv2_224 + mnv2_224_gradual + mnv2_224_strong acc=0.838 f1=0.830 top3=0.967
+eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.835 f1=0.827 top3=0.962
+eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.839 f1=0.830 top3=0.962
+eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.838 f1=0.828 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.830 top3=0.966
+eff224_cutmix + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.838 f1=0.830 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.835 f1=0.829 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.961
+eff224_cutmix + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.834 f1=0.824 top3=0.964
+eff224_cutmix + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.832 top3=0.967
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.834 f1=0.828 top3=0.970
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.834 f1=0.827 top3=0.969
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.831 f1=0.823 top3=0.970
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.834 f1=0.827 top3=0.968
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.829 top3=0.967
+eff224_cutmix + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.839 f1=0.830 top3=0.968
+eff224_cutmix + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.832 top3=0.967
+eff224_cutmix + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.831 f1=0.824 top3=0.964
+eff224_cutmix + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.833 top3=0.967
+eff224_cutmix + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.834 top3=0.966
+eff224_ema + eff224_ep80 + eff224_gradual + eff224_strong acc=0.844 f1=0.834 top3=0.966
+eff224_ema + eff224_ep80 + eff224_gradual + eff256      acc=0.838 f1=0.828 top3=0.967
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224    acc=0.850 f1=0.844 top3=0.972
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224_bn acc=0.846 f1=0.836 top3=0.960
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224_cutmix acc=0.850 f1=0.842 top3=0.967
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224_ema acc=0.844 f1=0.837 top3=0.972
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224_ep80 acc=0.841 f1=0.832 top3=0.964
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224_gradual acc=0.840 f1=0.831 top3=0.968
+eff224_ema + eff224_ep80 + eff224_gradual + mnv2_224_strong acc=0.845 f1=0.835 top3=0.968
+eff224_ema + eff224_ep80 + eff224_strong + eff256       acc=0.844 f1=0.831 top3=0.968
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224     acc=0.842 f1=0.834 top3=0.967
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224_bn  acc=0.847 f1=0.838 top3=0.966
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224_cutmix acc=0.852 f1=0.843 top3=0.970
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224_ema acc=0.851 f1=0.843 top3=0.972
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224_ep80 acc=0.850 f1=0.839 top3=0.970
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224_gradual acc=0.845 f1=0.835 top3=0.972
+eff224_ema + eff224_ep80 + eff224_strong + mnv2_224_strong acc=0.845 f1=0.835 top3=0.970
+eff224_ema + eff224_ep80 + eff256 + mnv2_224            acc=0.839 f1=0.832 top3=0.972
+eff224_ema + eff224_ep80 + eff256 + mnv2_224_bn         acc=0.852 f1=0.843 top3=0.964
+eff224_ema + eff224_ep80 + eff256 + mnv2_224_cutmix     acc=0.845 f1=0.836 top3=0.973
+eff224_ema + eff224_ep80 + eff256 + mnv2_224_ema        acc=0.845 f1=0.839 top3=0.973
+eff224_ema + eff224_ep80 + eff256 + mnv2_224_ep80       acc=0.845 f1=0.836 top3=0.968
+eff224_ema + eff224_ep80 + eff256 + mnv2_224_gradual    acc=0.847 f1=0.839 top3=0.972
+eff224_ema + eff224_ep80 + eff256 + mnv2_224_strong     acc=0.850 f1=0.840 top3=0.970
+eff224_ema + eff224_ep80 + mnv2_224 + mnv2_224_bn       acc=0.842 f1=0.835 top3=0.967
+eff224_ema + eff224_ep80 + mnv2_224 + mnv2_224_cutmix   acc=0.844 f1=0.836 top3=0.972
+eff224_ema + eff224_ep80 + mnv2_224 + mnv2_224_ema      acc=0.841 f1=0.833 top3=0.972
+eff224_ema + eff224_ep80 + mnv2_224 + mnv2_224_ep80     acc=0.844 f1=0.835 top3=0.970
+eff224_ema + eff224_ep80 + mnv2_224 + mnv2_224_gradual  acc=0.845 f1=0.834 top3=0.968
+eff224_ema + eff224_ep80 + mnv2_224 + mnv2_224_strong   acc=0.841 f1=0.832 top3=0.968
+eff224_ema + eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix acc=0.841 f1=0.833 top3=0.960
+eff224_ema + eff224_ep80 + mnv2_224_bn + mnv2_224_ema   acc=0.842 f1=0.835 top3=0.968
+eff224_ema + eff224_ep80 + mnv2_224_bn + mnv2_224_ep80  acc=0.845 f1=0.839 top3=0.961
+eff224_ema + eff224_ep80 + mnv2_224_bn + mnv2_224_gradual acc=0.840 f1=0.831 top3=0.964
+eff224_ema + eff224_ep80 + mnv2_224_bn + mnv2_224_strong acc=0.836 f1=0.827 top3=0.962
+eff224_ema + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema acc=0.841 f1=0.832 top3=0.973
+eff224_ema + eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.844 f1=0.836 top3=0.969
+eff224_ema + eff224_ep80 + mnv2_224_cutmix + mnv2_224_gradual acc=0.846 f1=0.837 top3=0.970
+eff224_ema + eff224_ep80 + mnv2_224_cutmix + mnv2_224_strong acc=0.842 f1=0.833 top3=0.969
+eff224_ema + eff224_ep80 + mnv2_224_ema + mnv2_224_ep80 acc=0.841 f1=0.835 top3=0.970
+eff224_ema + eff224_ep80 + mnv2_224_ema + mnv2_224_gradual acc=0.839 f1=0.829 top3=0.973
+eff224_ema + eff224_ep80 + mnv2_224_ema + mnv2_224_strong acc=0.836 f1=0.828 top3=0.968
+eff224_ema + eff224_ep80 + mnv2_224_ep80 + mnv2_224_gradual acc=0.844 f1=0.835 top3=0.967
+eff224_ema + eff224_ep80 + mnv2_224_ep80 + mnv2_224_strong acc=0.846 f1=0.837 top3=0.969
+eff224_ema + eff224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.846 f1=0.836 top3=0.969
+eff224_ema + eff224_gradual + eff224_strong + eff256    acc=0.841 f1=0.828 top3=0.970
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224  acc=0.840 f1=0.829 top3=0.973
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224_bn acc=0.848 f1=0.839 top3=0.960
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224_cutmix acc=0.847 f1=0.834 top3=0.973
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224_ema acc=0.844 f1=0.834 top3=0.972
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224_ep80 acc=0.851 f1=0.840 top3=0.970
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224_gradual acc=0.845 f1=0.833 top3=0.973
+eff224_ema + eff224_gradual + eff224_strong + mnv2_224_strong acc=0.840 f1=0.831 top3=0.973
+eff224_ema + eff224_gradual + eff256 + mnv2_224         acc=0.846 f1=0.837 top3=0.973
+eff224_ema + eff224_gradual + eff256 + mnv2_224_bn      acc=0.848 f1=0.838 top3=0.968
+eff224_ema + eff224_gradual + eff256 + mnv2_224_cutmix  acc=0.850 f1=0.839 top3=0.974
+eff224_ema + eff224_gradual + eff256 + mnv2_224_ema     acc=0.852 f1=0.843 top3=0.975
+eff224_ema + eff224_gradual + eff256 + mnv2_224_ep80    acc=0.853 f1=0.844 top3=0.974
+eff224_ema + eff224_gradual + eff256 + mnv2_224_gradual acc=0.850 f1=0.840 top3=0.973
+eff224_ema + eff224_gradual + eff256 + mnv2_224_strong  acc=0.846 f1=0.836 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224 + mnv2_224_bn    acc=0.840 f1=0.831 top3=0.969
+eff224_ema + eff224_gradual + mnv2_224 + mnv2_224_cutmix acc=0.846 f1=0.839 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224 + mnv2_224_ema   acc=0.834 f1=0.827 top3=0.976
+eff224_ema + eff224_gradual + mnv2_224 + mnv2_224_ep80  acc=0.838 f1=0.830 top3=0.974
+eff224_ema + eff224_gradual + mnv2_224 + mnv2_224_gradual acc=0.842 f1=0.833 top3=0.973
+eff224_ema + eff224_gradual + mnv2_224 + mnv2_224_strong acc=0.844 f1=0.836 top3=0.970
+eff224_ema + eff224_gradual + mnv2_224_bn + mnv2_224_cutmix acc=0.845 f1=0.835 top3=0.964
+eff224_ema + eff224_gradual + mnv2_224_bn + mnv2_224_ema acc=0.841 f1=0.832 top3=0.968
+eff224_ema + eff224_gradual + mnv2_224_bn + mnv2_224_ep80 acc=0.846 f1=0.838 top3=0.964
+eff224_ema + eff224_gradual + mnv2_224_bn + mnv2_224_gradual acc=0.842 f1=0.832 top3=0.970
+eff224_ema + eff224_gradual + mnv2_224_bn + mnv2_224_strong acc=0.841 f1=0.832 top3=0.966
+eff224_ema + eff224_gradual + mnv2_224_cutmix + mnv2_224_ema acc=0.842 f1=0.834 top3=0.974
+eff224_ema + eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 acc=0.848 f1=0.840 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual acc=0.848 f1=0.838 top3=0.973
+eff224_ema + eff224_gradual + mnv2_224_cutmix + mnv2_224_strong acc=0.839 f1=0.830 top3=0.970
+eff224_ema + eff224_gradual + mnv2_224_ema + mnv2_224_ep80 acc=0.833 f1=0.824 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224_ema + mnv2_224_gradual acc=0.840 f1=0.830 top3=0.974
+eff224_ema + eff224_gradual + mnv2_224_ema + mnv2_224_strong acc=0.838 f1=0.829 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual acc=0.846 f1=0.836 top3=0.973
+eff224_ema + eff224_gradual + mnv2_224_ep80 + mnv2_224_strong acc=0.840 f1=0.832 top3=0.972
+eff224_ema + eff224_gradual + mnv2_224_gradual + mnv2_224_strong acc=0.839 f1=0.829 top3=0.968
+eff224_ema + eff224_strong + eff256 + mnv2_224          acc=0.847 f1=0.837 top3=0.973
+eff224_ema + eff224_strong + eff256 + mnv2_224_bn       acc=0.847 f1=0.838 top3=0.966
+eff224_ema + eff224_strong + eff256 + mnv2_224_cutmix   acc=0.851 f1=0.840 top3=0.975
+eff224_ema + eff224_strong + eff256 + mnv2_224_ema      acc=0.842 f1=0.833 top3=0.972
+eff224_ema + eff224_strong + eff256 + mnv2_224_ep80     acc=0.850 f1=0.837 top3=0.973
+eff224_ema + eff224_strong + eff256 + mnv2_224_gradual  acc=0.852 f1=0.842 top3=0.973
+eff224_ema + eff224_strong + eff256 + mnv2_224_strong   acc=0.848 f1=0.841 top3=0.973
+eff224_ema + eff224_strong + mnv2_224 + mnv2_224_bn     acc=0.847 f1=0.838 top3=0.969
+eff224_ema + eff224_strong + mnv2_224 + mnv2_224_cutmix acc=0.840 f1=0.831 top3=0.970
+eff224_ema + eff224_strong + mnv2_224 + mnv2_224_ema    acc=0.845 f1=0.836 top3=0.970
+eff224_ema + eff224_strong + mnv2_224 + mnv2_224_ep80   acc=0.839 f1=0.831 top3=0.968
+eff224_ema + eff224_strong + mnv2_224 + mnv2_224_gradual acc=0.841 f1=0.831 top3=0.969
+eff224_ema + eff224_strong + mnv2_224 + mnv2_224_strong acc=0.842 f1=0.834 top3=0.966
+eff224_ema + eff224_strong + mnv2_224_bn + mnv2_224_cutmix acc=0.846 f1=0.835 top3=0.966
+eff224_ema + eff224_strong + mnv2_224_bn + mnv2_224_ema acc=0.842 f1=0.835 top3=0.968
+eff224_ema + eff224_strong + mnv2_224_bn + mnv2_224_ep80 acc=0.851 f1=0.844 top3=0.967
+eff224_ema + eff224_strong + mnv2_224_bn + mnv2_224_gradual acc=0.845 f1=0.834 top3=0.970
+eff224_ema + eff224_strong + mnv2_224_bn + mnv2_224_strong acc=0.847 f1=0.838 top3=0.963
+eff224_ema + eff224_strong + mnv2_224_cutmix + mnv2_224_ema acc=0.841 f1=0.831 top3=0.972
+eff224_ema + eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 acc=0.847 f1=0.837 top3=0.972
+eff224_ema + eff224_strong + mnv2_224_cutmix + mnv2_224_gradual acc=0.851 f1=0.840 top3=0.970
+eff224_ema + eff224_strong + mnv2_224_cutmix + mnv2_224_strong acc=0.853 f1=0.844 top3=0.969
+eff224_ema + eff224_strong + mnv2_224_ema + mnv2_224_ep80 acc=0.840 f1=0.833 top3=0.970
+eff224_ema + eff224_strong + mnv2_224_ema + mnv2_224_gradual acc=0.850 f1=0.839 top3=0.970
+eff224_ema + eff224_strong + mnv2_224_ema + mnv2_224_strong acc=0.844 f1=0.835 top3=0.968
+eff224_ema + eff224_strong + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.830 top3=0.970
+eff224_ema + eff224_strong + mnv2_224_ep80 + mnv2_224_strong acc=0.845 f1=0.836 top3=0.966
+eff224_ema + eff224_strong + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.833 top3=0.964
+eff224_ema + eff256 + mnv2_224 + mnv2_224_bn            acc=0.846 f1=0.837 top3=0.969
+eff224_ema + eff256 + mnv2_224 + mnv2_224_cutmix        acc=0.845 f1=0.836 top3=0.974
+eff224_ema + eff256 + mnv2_224 + mnv2_224_ema           acc=0.847 f1=0.842 top3=0.974
+eff224_ema + eff256 + mnv2_224 + mnv2_224_ep80          acc=0.846 f1=0.839 top3=0.974
+eff224_ema + eff256 + mnv2_224 + mnv2_224_gradual       acc=0.847 f1=0.838 top3=0.970
+eff224_ema + eff256 + mnv2_224 + mnv2_224_strong        acc=0.841 f1=0.832 top3=0.969
+eff224_ema + eff256 + mnv2_224_bn + mnv2_224_cutmix     acc=0.844 f1=0.834 top3=0.967
+eff224_ema + eff256 + mnv2_224_bn + mnv2_224_ema        acc=0.841 f1=0.834 top3=0.968
+eff224_ema + eff256 + mnv2_224_bn + mnv2_224_ep80       acc=0.847 f1=0.838 top3=0.968
+eff224_ema + eff256 + mnv2_224_bn + mnv2_224_gradual    acc=0.845 f1=0.835 top3=0.970
+eff224_ema + eff256 + mnv2_224_bn + mnv2_224_strong     acc=0.847 f1=0.838 top3=0.969
+eff224_ema + eff256 + mnv2_224_cutmix + mnv2_224_ema    acc=0.848 f1=0.840 top3=0.975
+eff224_ema + eff256 + mnv2_224_cutmix + mnv2_224_ep80   acc=0.850 f1=0.840 top3=0.972
+eff224_ema + eff256 + mnv2_224_cutmix + mnv2_224_gradual acc=0.853 f1=0.842 top3=0.972
+eff224_ema + eff256 + mnv2_224_cutmix + mnv2_224_strong acc=0.840 f1=0.831 top3=0.973
+eff224_ema + eff256 + mnv2_224_ema + mnv2_224_ep80      acc=0.842 f1=0.834 top3=0.976
+eff224_ema + eff256 + mnv2_224_ema + mnv2_224_gradual   acc=0.848 f1=0.838 top3=0.972
+eff224_ema + eff256 + mnv2_224_ema + mnv2_224_strong    acc=0.845 f1=0.835 top3=0.973
+eff224_ema + eff256 + mnv2_224_ep80 + mnv2_224_gradual  acc=0.847 f1=0.838 top3=0.970
+eff224_ema + eff256 + mnv2_224_ep80 + mnv2_224_strong   acc=0.842 f1=0.833 top3=0.970
+eff224_ema + eff256 + mnv2_224_gradual + mnv2_224_strong acc=0.846 f1=0.836 top3=0.969
+eff224_ema + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix   acc=0.840 f1=0.831 top3=0.966
+eff224_ema + mnv2_224 + mnv2_224_bn + mnv2_224_ema      acc=0.841 f1=0.834 top3=0.960
+eff224_ema + mnv2_224 + mnv2_224_bn + mnv2_224_ep80     acc=0.834 f1=0.825 top3=0.963
+eff224_ema + mnv2_224 + mnv2_224_bn + mnv2_224_gradual  acc=0.834 f1=0.826 top3=0.966
+eff224_ema + mnv2_224 + mnv2_224_bn + mnv2_224_strong   acc=0.840 f1=0.833 top3=0.961
+eff224_ema + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema  acc=0.835 f1=0.831 top3=0.970
+eff224_ema + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.838 f1=0.833 top3=0.970
+eff224_ema + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual acc=0.839 f1=0.831 top3=0.968
+eff224_ema + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong acc=0.836 f1=0.830 top3=0.968
+eff224_ema + mnv2_224 + mnv2_224_ema + mnv2_224_ep80    acc=0.834 f1=0.829 top3=0.969
+eff224_ema + mnv2_224 + mnv2_224_ema + mnv2_224_gradual acc=0.831 f1=0.824 top3=0.972
+eff224_ema + mnv2_224 + mnv2_224_ema + mnv2_224_strong  acc=0.833 f1=0.827 top3=0.967
+eff224_ema + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual acc=0.832 f1=0.824 top3=0.967
+eff224_ema + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong acc=0.834 f1=0.830 top3=0.962
+eff224_ema + mnv2_224 + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.833 top3=0.959
+eff224_ema + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.839 f1=0.830 top3=0.966
+eff224_ema + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.840 f1=0.832 top3=0.962
+eff224_ema + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.966
+eff224_ema + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.840 f1=0.830 top3=0.961
+eff224_ema + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.830 top3=0.966
+eff224_ema + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.834 f1=0.828 top3=0.967
+eff224_ema + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.839 f1=0.833 top3=0.966
+eff224_ema + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.835 f1=0.828 top3=0.964
+eff224_ema + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.829 top3=0.963
+eff224_ema + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.836 top3=0.962
+eff224_ema + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.832 top3=0.973
+eff224_ema + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.836 f1=0.830 top3=0.972
+eff224_ema + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.832 f1=0.826 top3=0.970
+eff224_ema + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.835 top3=0.969
+eff224_ema + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.836 f1=0.829 top3=0.966
+eff224_ema + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.831 top3=0.964
+eff224_ema + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.833 f1=0.824 top3=0.968
+eff224_ema + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.829 f1=0.823 top3=0.964
+eff224_ema + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.834 top3=0.962
+eff224_ema + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.836 f1=0.827 top3=0.960
+eff224_ep80 + eff224_gradual + eff224_strong + eff256   acc=0.846 f1=0.834 top3=0.969
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224 acc=0.844 f1=0.836 top3=0.969
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224_bn acc=0.846 f1=0.836 top3=0.966
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224_cutmix acc=0.851 f1=0.840 top3=0.973
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224_ema acc=0.848 f1=0.842 top3=0.973
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224_ep80 acc=0.854 f1=0.846 top3=0.970
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224_gradual acc=0.846 f1=0.835 top3=0.974
+eff224_ep80 + eff224_gradual + eff224_strong + mnv2_224_strong acc=0.841 f1=0.831 top3=0.972
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224        acc=0.840 f1=0.832 top3=0.973
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224_bn     acc=0.853 f1=0.843 top3=0.964
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224_cutmix acc=0.847 f1=0.837 top3=0.975
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224_ema    acc=0.841 f1=0.834 top3=0.975
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224_ep80   acc=0.848 f1=0.839 top3=0.969
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224_gradual acc=0.846 f1=0.836 top3=0.972
+eff224_ep80 + eff224_gradual + eff256 + mnv2_224_strong acc=0.844 f1=0.833 top3=0.970
+eff224_ep80 + eff224_gradual + mnv2_224 + mnv2_224_bn   acc=0.840 f1=0.833 top3=0.969
+eff224_ep80 + eff224_gradual + mnv2_224 + mnv2_224_cutmix acc=0.845 f1=0.836 top3=0.970
+eff224_ep80 + eff224_gradual + mnv2_224 + mnv2_224_ema  acc=0.832 f1=0.825 top3=0.972
+eff224_ep80 + eff224_gradual + mnv2_224 + mnv2_224_ep80 acc=0.836 f1=0.827 top3=0.968
+eff224_ep80 + eff224_gradual + mnv2_224 + mnv2_224_gradual acc=0.845 f1=0.835 top3=0.969
+eff224_ep80 + eff224_gradual + mnv2_224 + mnv2_224_strong acc=0.838 f1=0.828 top3=0.968
+eff224_ep80 + eff224_gradual + mnv2_224_bn + mnv2_224_cutmix acc=0.846 f1=0.838 top3=0.966
+eff224_ep80 + eff224_gradual + mnv2_224_bn + mnv2_224_ema acc=0.841 f1=0.835 top3=0.967
+eff224_ep80 + eff224_gradual + mnv2_224_bn + mnv2_224_ep80 acc=0.845 f1=0.837 top3=0.963
+eff224_ep80 + eff224_gradual + mnv2_224_bn + mnv2_224_gradual acc=0.841 f1=0.835 top3=0.964
+eff224_ep80 + eff224_gradual + mnv2_224_bn + mnv2_224_strong acc=0.836 f1=0.828 top3=0.969
+eff224_ep80 + eff224_gradual + mnv2_224_cutmix + mnv2_224_ema acc=0.838 f1=0.828 top3=0.973
+eff224_ep80 + eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 acc=0.840 f1=0.832 top3=0.970
+eff224_ep80 + eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual acc=0.845 f1=0.835 top3=0.970
+eff224_ep80 + eff224_gradual + mnv2_224_cutmix + mnv2_224_strong acc=0.842 f1=0.833 top3=0.968
+eff224_ep80 + eff224_gradual + mnv2_224_ema + mnv2_224_ep80 acc=0.839 f1=0.831 top3=0.969
+eff224_ep80 + eff224_gradual + mnv2_224_ema + mnv2_224_gradual acc=0.842 f1=0.835 top3=0.969
+eff224_ep80 + eff224_gradual + mnv2_224_ema + mnv2_224_strong acc=0.840 f1=0.832 top3=0.972
+eff224_ep80 + eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual acc=0.845 f1=0.836 top3=0.968
+eff224_ep80 + eff224_gradual + mnv2_224_ep80 + mnv2_224_strong acc=0.845 f1=0.836 top3=0.970
+eff224_ep80 + eff224_gradual + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.833 top3=0.969
+eff224_ep80 + eff224_strong + eff256 + mnv2_224         acc=0.842 f1=0.835 top3=0.973
+eff224_ep80 + eff224_strong + eff256 + mnv2_224_bn      acc=0.847 f1=0.838 top3=0.966
+eff224_ep80 + eff224_strong + eff256 + mnv2_224_cutmix  acc=0.850 f1=0.839 top3=0.976
+eff224_ep80 + eff224_strong + eff256 + mnv2_224_ema     acc=0.846 f1=0.839 top3=0.975
+eff224_ep80 + eff224_strong + eff256 + mnv2_224_ep80    acc=0.853 f1=0.842 top3=0.972
+eff224_ep80 + eff224_strong + eff256 + mnv2_224_gradual acc=0.847 f1=0.837 top3=0.975
+eff224_ep80 + eff224_strong + eff256 + mnv2_224_strong  acc=0.846 f1=0.836 top3=0.969
+eff224_ep80 + eff224_strong + mnv2_224 + mnv2_224_bn    acc=0.851 f1=0.844 top3=0.969
+eff224_ep80 + eff224_strong + mnv2_224 + mnv2_224_cutmix acc=0.845 f1=0.836 top3=0.970
+eff224_ep80 + eff224_strong + mnv2_224 + mnv2_224_ema   acc=0.850 f1=0.841 top3=0.972
+eff224_ep80 + eff224_strong + mnv2_224 + mnv2_224_ep80  acc=0.845 f1=0.838 top3=0.964
+eff224_ep80 + eff224_strong + mnv2_224 + mnv2_224_gradual acc=0.841 f1=0.831 top3=0.966
+eff224_ep80 + eff224_strong + mnv2_224 + mnv2_224_strong acc=0.844 f1=0.835 top3=0.967
+eff224_ep80 + eff224_strong + mnv2_224_bn + mnv2_224_cutmix acc=0.847 f1=0.839 top3=0.963
+eff224_ep80 + eff224_strong + mnv2_224_bn + mnv2_224_ema acc=0.846 f1=0.840 top3=0.967
+eff224_ep80 + eff224_strong + mnv2_224_bn + mnv2_224_ep80 acc=0.851 f1=0.844 top3=0.967
+eff224_ep80 + eff224_strong + mnv2_224_bn + mnv2_224_gradual acc=0.851 f1=0.843 top3=0.967
+eff224_ep80 + eff224_strong + mnv2_224_bn + mnv2_224_strong acc=0.846 f1=0.836 top3=0.968
+eff224_ep80 + eff224_strong + mnv2_224_cutmix + mnv2_224_ema acc=0.844 f1=0.834 top3=0.973
+eff224_ep80 + eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 acc=0.847 f1=0.837 top3=0.973
+eff224_ep80 + eff224_strong + mnv2_224_cutmix + mnv2_224_gradual acc=0.852 f1=0.842 top3=0.970
+eff224_ep80 + eff224_strong + mnv2_224_cutmix + mnv2_224_strong acc=0.846 f1=0.835 top3=0.970
+eff224_ep80 + eff224_strong + mnv2_224_ema + mnv2_224_ep80 acc=0.845 f1=0.836 top3=0.967
+eff224_ep80 + eff224_strong + mnv2_224_ema + mnv2_224_gradual acc=0.850 f1=0.842 top3=0.970
+eff224_ep80 + eff224_strong + mnv2_224_ema + mnv2_224_strong acc=0.844 f1=0.835 top3=0.968
+eff224_ep80 + eff224_strong + mnv2_224_ep80 + mnv2_224_gradual acc=0.846 f1=0.836 top3=0.970
+eff224_ep80 + eff224_strong + mnv2_224_ep80 + mnv2_224_strong acc=0.842 f1=0.834 top3=0.969
+eff224_ep80 + eff224_strong + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.829 top3=0.966
+eff224_ep80 + eff256 + mnv2_224 + mnv2_224_bn           acc=0.839 f1=0.831 top3=0.968
+eff224_ep80 + eff256 + mnv2_224 + mnv2_224_cutmix       acc=0.845 f1=0.835 top3=0.972
+eff224_ep80 + eff256 + mnv2_224 + mnv2_224_ema          acc=0.841 f1=0.834 top3=0.972
+eff224_ep80 + eff256 + mnv2_224 + mnv2_224_ep80         acc=0.839 f1=0.831 top3=0.972
+eff224_ep80 + eff256 + mnv2_224 + mnv2_224_gradual      acc=0.847 f1=0.837 top3=0.968
+eff224_ep80 + eff256 + mnv2_224 + mnv2_224_strong       acc=0.841 f1=0.832 top3=0.972
+eff224_ep80 + eff256 + mnv2_224_bn + mnv2_224_cutmix    acc=0.845 f1=0.835 top3=0.964
+eff224_ep80 + eff256 + mnv2_224_bn + mnv2_224_ema       acc=0.840 f1=0.832 top3=0.974
+eff224_ep80 + eff256 + mnv2_224_bn + mnv2_224_ep80      acc=0.845 f1=0.838 top3=0.966
+eff224_ep80 + eff256 + mnv2_224_bn + mnv2_224_gradual   acc=0.846 f1=0.838 top3=0.962
+eff224_ep80 + eff256 + mnv2_224_bn + mnv2_224_strong    acc=0.844 f1=0.834 top3=0.970
+eff224_ep80 + eff256 + mnv2_224_cutmix + mnv2_224_ema   acc=0.845 f1=0.836 top3=0.975
+eff224_ep80 + eff256 + mnv2_224_cutmix + mnv2_224_ep80  acc=0.845 f1=0.837 top3=0.970
+eff224_ep80 + eff256 + mnv2_224_cutmix + mnv2_224_gradual acc=0.846 f1=0.835 top3=0.972
+eff224_ep80 + eff256 + mnv2_224_cutmix + mnv2_224_strong acc=0.841 f1=0.832 top3=0.970
+eff224_ep80 + eff256 + mnv2_224_ema + mnv2_224_ep80     acc=0.841 f1=0.835 top3=0.970
+eff224_ep80 + eff256 + mnv2_224_ema + mnv2_224_gradual  acc=0.845 f1=0.838 top3=0.970
+eff224_ep80 + eff256 + mnv2_224_ema + mnv2_224_strong   acc=0.844 f1=0.834 top3=0.973
+eff224_ep80 + eff256 + mnv2_224_ep80 + mnv2_224_gradual acc=0.850 f1=0.842 top3=0.967
+eff224_ep80 + eff256 + mnv2_224_ep80 + mnv2_224_strong  acc=0.850 f1=0.840 top3=0.969
+eff224_ep80 + eff256 + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.832 top3=0.970
+eff224_ep80 + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix  acc=0.838 f1=0.830 top3=0.963
+eff224_ep80 + mnv2_224 + mnv2_224_bn + mnv2_224_ema     acc=0.834 f1=0.828 top3=0.962
+eff224_ep80 + mnv2_224 + mnv2_224_bn + mnv2_224_ep80    acc=0.833 f1=0.826 top3=0.963
+eff224_ep80 + mnv2_224 + mnv2_224_bn + mnv2_224_gradual acc=0.836 f1=0.829 top3=0.963
+eff224_ep80 + mnv2_224 + mnv2_224_bn + mnv2_224_strong  acc=0.839 f1=0.832 top3=0.964
+eff224_ep80 + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema acc=0.838 f1=0.832 top3=0.970
+eff224_ep80 + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.841 f1=0.836 top3=0.968
+eff224_ep80 + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual acc=0.839 f1=0.831 top3=0.967
+eff224_ep80 + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong acc=0.834 f1=0.827 top3=0.967
+eff224_ep80 + mnv2_224 + mnv2_224_ema + mnv2_224_ep80   acc=0.835 f1=0.831 top3=0.969
+eff224_ep80 + mnv2_224 + mnv2_224_ema + mnv2_224_gradual acc=0.835 f1=0.829 top3=0.970
+eff224_ep80 + mnv2_224 + mnv2_224_ema + mnv2_224_strong acc=0.838 f1=0.831 top3=0.969
+eff224_ep80 + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.966
+eff224_ep80 + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong acc=0.832 f1=0.826 top3=0.966
+eff224_ep80 + mnv2_224 + mnv2_224_gradual + mnv2_224_strong acc=0.834 f1=0.827 top3=0.962
+eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.835 f1=0.827 top3=0.964
+eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.838 f1=0.830 top3=0.964
+eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.836 f1=0.827 top3=0.964
+eff224_ep80 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.836 f1=0.828 top3=0.964
+eff224_ep80 + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 acc=0.832 f1=0.828 top3=0.967
+eff224_ep80 + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.835 f1=0.830 top3=0.966
+eff224_ep80 + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.839 f1=0.832 top3=0.968
+eff224_ep80 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.835 f1=0.828 top3=0.967
+eff224_ep80 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.835 f1=0.828 top3=0.964
+eff224_ep80 + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.833 top3=0.964
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.840 f1=0.834 top3=0.970
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.840 f1=0.833 top3=0.972
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.831 f1=0.824 top3=0.969
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.970
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.834 f1=0.827 top3=0.967
+eff224_ep80 + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.833 top3=0.967
+eff224_ep80 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.830 top3=0.970
+eff224_ep80 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.829 f1=0.824 top3=0.967
+eff224_ep80 + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.835 top3=0.964
+eff224_ep80 + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.840 f1=0.833 top3=0.968
+eff224_gradual + eff224_strong + eff256 + mnv2_224      acc=0.847 f1=0.839 top3=0.974
+eff224_gradual + eff224_strong + eff256 + mnv2_224_bn   acc=0.851 f1=0.840 top3=0.969
+eff224_gradual + eff224_strong + eff256 + mnv2_224_cutmix acc=0.846 f1=0.834 top3=0.976
+eff224_gradual + eff224_strong + eff256 + mnv2_224_ema  acc=0.850 f1=0.841 top3=0.976
+eff224_gradual + eff224_strong + eff256 + mnv2_224_ep80 acc=0.851 f1=0.841 top3=0.976
+eff224_gradual + eff224_strong + eff256 + mnv2_224_gradual acc=0.850 f1=0.838 top3=0.975
+eff224_gradual + eff224_strong + eff256 + mnv2_224_strong acc=0.847 f1=0.837 top3=0.973
+eff224_gradual + eff224_strong + mnv2_224 + mnv2_224_bn acc=0.848 f1=0.840 top3=0.973
+eff224_gradual + eff224_strong + mnv2_224 + mnv2_224_cutmix acc=0.848 f1=0.840 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224 + mnv2_224_ema acc=0.845 f1=0.835 top3=0.974
+eff224_gradual + eff224_strong + mnv2_224 + mnv2_224_ep80 acc=0.840 f1=0.832 top3=0.970
+eff224_gradual + eff224_strong + mnv2_224 + mnv2_224_gradual acc=0.838 f1=0.826 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224 + mnv2_224_strong acc=0.844 f1=0.834 top3=0.969
+eff224_gradual + eff224_strong + mnv2_224_bn + mnv2_224_cutmix acc=0.846 f1=0.836 top3=0.964
+eff224_gradual + eff224_strong + mnv2_224_bn + mnv2_224_ema acc=0.844 f1=0.835 top3=0.969
+eff224_gradual + eff224_strong + mnv2_224_bn + mnv2_224_ep80 acc=0.851 f1=0.843 top3=0.969
+eff224_gradual + eff224_strong + mnv2_224_bn + mnv2_224_gradual acc=0.842 f1=0.833 top3=0.970
+eff224_gradual + eff224_strong + mnv2_224_bn + mnv2_224_strong acc=0.851 f1=0.842 top3=0.970
+eff224_gradual + eff224_strong + mnv2_224_cutmix + mnv2_224_ema acc=0.848 f1=0.839 top3=0.974
+eff224_gradual + eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 acc=0.851 f1=0.842 top3=0.975
+eff224_gradual + eff224_strong + mnv2_224_cutmix + mnv2_224_gradual acc=0.853 f1=0.842 top3=0.973
+eff224_gradual + eff224_strong + mnv2_224_cutmix + mnv2_224_strong acc=0.847 f1=0.838 top3=0.973
+eff224_gradual + eff224_strong + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.828 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224_ema + mnv2_224_gradual acc=0.851 f1=0.840 top3=0.973
+eff224_gradual + eff224_strong + mnv2_224_ema + mnv2_224_strong acc=0.845 f1=0.836 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224_ep80 + mnv2_224_gradual acc=0.845 f1=0.833 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224_ep80 + mnv2_224_strong acc=0.842 f1=0.834 top3=0.972
+eff224_gradual + eff224_strong + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.830 top3=0.969
+eff224_gradual + eff256 + mnv2_224 + mnv2_224_bn        acc=0.842 f1=0.834 top3=0.970
+eff224_gradual + eff256 + mnv2_224 + mnv2_224_cutmix    acc=0.841 f1=0.833 top3=0.973
+eff224_gradual + eff256 + mnv2_224 + mnv2_224_ema       acc=0.844 f1=0.837 top3=0.976
+eff224_gradual + eff256 + mnv2_224 + mnv2_224_ep80      acc=0.842 f1=0.835 top3=0.974
+eff224_gradual + eff256 + mnv2_224 + mnv2_224_gradual   acc=0.845 f1=0.835 top3=0.974
+eff224_gradual + eff256 + mnv2_224 + mnv2_224_strong    acc=0.844 f1=0.836 top3=0.970
+eff224_gradual + eff256 + mnv2_224_bn + mnv2_224_cutmix acc=0.841 f1=0.832 top3=0.967
+eff224_gradual + eff256 + mnv2_224_bn + mnv2_224_ema    acc=0.842 f1=0.835 top3=0.968
+eff224_gradual + eff256 + mnv2_224_bn + mnv2_224_ep80   acc=0.844 f1=0.834 top3=0.967
+eff224_gradual + eff256 + mnv2_224_bn + mnv2_224_gradual acc=0.841 f1=0.832 top3=0.969
+eff224_gradual + eff256 + mnv2_224_bn + mnv2_224_strong acc=0.846 f1=0.836 top3=0.968
+eff224_gradual + eff256 + mnv2_224_cutmix + mnv2_224_ema acc=0.846 f1=0.837 top3=0.974
+eff224_gradual + eff256 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.848 f1=0.839 top3=0.973
+eff224_gradual + eff256 + mnv2_224_cutmix + mnv2_224_gradual acc=0.848 f1=0.837 top3=0.975
+eff224_gradual + eff256 + mnv2_224_cutmix + mnv2_224_strong acc=0.842 f1=0.835 top3=0.972
+eff224_gradual + eff256 + mnv2_224_ema + mnv2_224_ep80  acc=0.840 f1=0.831 top3=0.977
+eff224_gradual + eff256 + mnv2_224_ema + mnv2_224_gradual acc=0.847 f1=0.837 top3=0.975
+eff224_gradual + eff256 + mnv2_224_ema + mnv2_224_strong acc=0.844 f1=0.835 top3=0.975
+eff224_gradual + eff256 + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.832 top3=0.970
+eff224_gradual + eff256 + mnv2_224_ep80 + mnv2_224_strong acc=0.846 f1=0.836 top3=0.972
+eff224_gradual + eff256 + mnv2_224_gradual + mnv2_224_strong acc=0.845 f1=0.835 top3=0.972
+eff224_gradual + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix acc=0.842 f1=0.834 top3=0.963
+eff224_gradual + mnv2_224 + mnv2_224_bn + mnv2_224_ema  acc=0.836 f1=0.830 top3=0.959
+eff224_gradual + mnv2_224 + mnv2_224_bn + mnv2_224_ep80 acc=0.835 f1=0.828 top3=0.962
+eff224_gradual + mnv2_224 + mnv2_224_bn + mnv2_224_gradual acc=0.835 f1=0.828 top3=0.964
+eff224_gradual + mnv2_224 + mnv2_224_bn + mnv2_224_strong acc=0.836 f1=0.828 top3=0.966
+eff224_gradual + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema acc=0.832 f1=0.827 top3=0.970
+eff224_gradual + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.836 f1=0.833 top3=0.966
+eff224_gradual + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual acc=0.841 f1=0.834 top3=0.969
+eff224_gradual + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong acc=0.834 f1=0.829 top3=0.967
+eff224_gradual + mnv2_224 + mnv2_224_ema + mnv2_224_ep80 acc=0.831 f1=0.826 top3=0.972
+eff224_gradual + mnv2_224 + mnv2_224_ema + mnv2_224_gradual acc=0.829 f1=0.824 top3=0.969
+eff224_gradual + mnv2_224 + mnv2_224_ema + mnv2_224_strong acc=0.831 f1=0.825 top3=0.963
+eff224_gradual + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual acc=0.834 f1=0.827 top3=0.968
+eff224_gradual + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong acc=0.835 f1=0.831 top3=0.963
+eff224_gradual + mnv2_224 + mnv2_224_gradual + mnv2_224_strong acc=0.834 f1=0.827 top3=0.961
+eff224_gradual + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.838 f1=0.830 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.838 f1=0.828 top3=0.962
+eff224_gradual + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.841 f1=0.833 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.839 f1=0.830 top3=0.966
+eff224_gradual + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 acc=0.831 f1=0.825 top3=0.966
+eff224_gradual + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.835 f1=0.829 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.838 f1=0.831 top3=0.964
+eff224_gradual + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.829 top3=0.964
+eff224_gradual + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.840 f1=0.832 top3=0.963
+eff224_gradual + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.834 top3=0.964
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.832 f1=0.827 top3=0.974
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.836 f1=0.831 top3=0.970
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.833 f1=0.827 top3=0.969
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.839 f1=0.830 top3=0.968
+eff224_gradual + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.838 f1=0.832 top3=0.967
+eff224_gradual + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.833 top3=0.968
+eff224_gradual + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.831 f1=0.823 top3=0.966
+eff224_gradual + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.832 f1=0.826 top3=0.966
+eff224_gradual + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.839 f1=0.832 top3=0.963
+eff224_gradual + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.835 f1=0.827 top3=0.962
+eff224_strong + eff256 + mnv2_224 + mnv2_224_bn         acc=0.851 f1=0.843 top3=0.968
+eff224_strong + eff256 + mnv2_224 + mnv2_224_cutmix     acc=0.842 f1=0.833 top3=0.970
+eff224_strong + eff256 + mnv2_224 + mnv2_224_ema        acc=0.845 f1=0.837 top3=0.970
+eff224_strong + eff256 + mnv2_224 + mnv2_224_ep80       acc=0.846 f1=0.837 top3=0.968
+eff224_strong + eff256 + mnv2_224 + mnv2_224_gradual    acc=0.848 f1=0.837 top3=0.972
+eff224_strong + eff256 + mnv2_224 + mnv2_224_strong     acc=0.847 f1=0.838 top3=0.969
+eff224_strong + eff256 + mnv2_224_bn + mnv2_224_cutmix  acc=0.844 f1=0.833 top3=0.967
+eff224_strong + eff256 + mnv2_224_bn + mnv2_224_ema     acc=0.847 f1=0.839 top3=0.968
+eff224_strong + eff256 + mnv2_224_bn + mnv2_224_ep80    acc=0.855 f1=0.848 top3=0.964
+eff224_strong + eff256 + mnv2_224_bn + mnv2_224_gradual acc=0.851 f1=0.842 top3=0.966
+eff224_strong + eff256 + mnv2_224_bn + mnv2_224_strong  acc=0.857 f1=0.849 top3=0.968
+eff224_strong + eff256 + mnv2_224_cutmix + mnv2_224_ema acc=0.847 f1=0.838 top3=0.969
+eff224_strong + eff256 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.852 f1=0.842 top3=0.970
+eff224_strong + eff256 + mnv2_224_cutmix + mnv2_224_gradual acc=0.858 f1=0.847 top3=0.970
+eff224_strong + eff256 + mnv2_224_cutmix + mnv2_224_strong acc=0.847 f1=0.837 top3=0.973
+eff224_strong + eff256 + mnv2_224_ema + mnv2_224_ep80   acc=0.846 f1=0.839 top3=0.972
+eff224_strong + eff256 + mnv2_224_ema + mnv2_224_gradual acc=0.851 f1=0.841 top3=0.969
+eff224_strong + eff256 + mnv2_224_ema + mnv2_224_strong acc=0.846 f1=0.838 top3=0.972
+eff224_strong + eff256 + mnv2_224_ep80 + mnv2_224_gradual acc=0.853 f1=0.843 top3=0.969
+eff224_strong + eff256 + mnv2_224_ep80 + mnv2_224_strong acc=0.847 f1=0.839 top3=0.968
+eff224_strong + eff256 + mnv2_224_gradual + mnv2_224_strong acc=0.846 f1=0.835 top3=0.968
+eff224_strong + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix acc=0.844 f1=0.836 top3=0.966
+eff224_strong + mnv2_224 + mnv2_224_bn + mnv2_224_ema   acc=0.834 f1=0.829 top3=0.957
+eff224_strong + mnv2_224 + mnv2_224_bn + mnv2_224_ep80  acc=0.840 f1=0.834 top3=0.959
+eff224_strong + mnv2_224 + mnv2_224_bn + mnv2_224_gradual acc=0.842 f1=0.835 top3=0.963
+eff224_strong + mnv2_224 + mnv2_224_bn + mnv2_224_strong acc=0.846 f1=0.839 top3=0.961
+eff224_strong + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema acc=0.838 f1=0.834 top3=0.968
+eff224_strong + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 acc=0.844 f1=0.837 top3=0.967
+eff224_strong + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual acc=0.844 f1=0.837 top3=0.964
+eff224_strong + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong acc=0.834 f1=0.826 top3=0.966
+eff224_strong + mnv2_224 + mnv2_224_ema + mnv2_224_ep80 acc=0.834 f1=0.827 top3=0.964
+eff224_strong + mnv2_224 + mnv2_224_ema + mnv2_224_gradual acc=0.829 f1=0.822 top3=0.966
+eff224_strong + mnv2_224 + mnv2_224_ema + mnv2_224_strong acc=0.839 f1=0.832 top3=0.961
+eff224_strong + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual acc=0.834 f1=0.826 top3=0.963
+eff224_strong + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong acc=0.838 f1=0.831 top3=0.957
+eff224_strong + mnv2_224 + mnv2_224_gradual + mnv2_224_strong acc=0.836 f1=0.827 top3=0.959
+eff224_strong + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.844 f1=0.836 top3=0.967
+eff224_strong + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.836 f1=0.826 top3=0.963
+eff224_strong + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.846 f1=0.836 top3=0.964
+eff224_strong + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.844 f1=0.835 top3=0.963
+eff224_strong + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 acc=0.836 f1=0.830 top3=0.962
+eff224_strong + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.841 f1=0.834 top3=0.963
+eff224_strong + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.842 f1=0.835 top3=0.964
+eff224_strong + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.841 f1=0.831 top3=0.962
+eff224_strong + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.842 f1=0.833 top3=0.960
+eff224_strong + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.845 f1=0.836 top3=0.962
+eff224_strong + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.846 f1=0.839 top3=0.967
+eff224_strong + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.845 f1=0.838 top3=0.968
+eff224_strong + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.835 f1=0.828 top3=0.967
+eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.846 f1=0.836 top3=0.966
+eff224_strong + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.845 f1=0.838 top3=0.963
+eff224_strong + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.832 top3=0.963
+eff224_strong + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.838 f1=0.829 top3=0.964
+eff224_strong + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.834 f1=0.828 top3=0.961
+eff224_strong + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.842 f1=0.834 top3=0.961
+eff224_strong + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.833 top3=0.960
+eff256 + mnv2_224 + mnv2_224_bn + mnv2_224_cutmix       acc=0.839 f1=0.831 top3=0.964
+eff256 + mnv2_224 + mnv2_224_bn + mnv2_224_ema          acc=0.834 f1=0.829 top3=0.962
+eff256 + mnv2_224 + mnv2_224_bn + mnv2_224_ep80         acc=0.834 f1=0.826 top3=0.960
+eff256 + mnv2_224 + mnv2_224_bn + mnv2_224_gradual      acc=0.835 f1=0.828 top3=0.963
+eff256 + mnv2_224 + mnv2_224_bn + mnv2_224_strong       acc=0.840 f1=0.832 top3=0.963
+eff256 + mnv2_224 + mnv2_224_cutmix + mnv2_224_ema      acc=0.838 f1=0.835 top3=0.966
+eff256 + mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80     acc=0.844 f1=0.839 top3=0.969
+eff256 + mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual  acc=0.841 f1=0.834 top3=0.966
+eff256 + mnv2_224 + mnv2_224_cutmix + mnv2_224_strong   acc=0.838 f1=0.830 top3=0.966
+eff256 + mnv2_224 + mnv2_224_ema + mnv2_224_ep80        acc=0.831 f1=0.826 top3=0.966
+eff256 + mnv2_224 + mnv2_224_ema + mnv2_224_gradual     acc=0.831 f1=0.823 top3=0.966
+eff256 + mnv2_224 + mnv2_224_ema + mnv2_224_strong      acc=0.838 f1=0.834 top3=0.964
+eff256 + mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual    acc=0.839 f1=0.831 top3=0.962
+eff256 + mnv2_224 + mnv2_224_ep80 + mnv2_224_strong     acc=0.838 f1=0.833 top3=0.961
+eff256 + mnv2_224 + mnv2_224_gradual + mnv2_224_strong  acc=0.839 f1=0.832 top3=0.961
+eff256 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema   acc=0.838 f1=0.830 top3=0.967
+eff256 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80  acc=0.840 f1=0.830 top3=0.963
+eff256 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.841 f1=0.832 top3=0.963
+eff256 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.836 f1=0.826 top3=0.964
+eff256 + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80     acc=0.835 f1=0.830 top3=0.963
+eff256 + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual  acc=0.841 f1=0.837 top3=0.963
+eff256 + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong   acc=0.840 f1=0.833 top3=0.967
+eff256 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.840 f1=0.831 top3=0.962
+eff256 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong  acc=0.841 f1=0.835 top3=0.963
+eff256 + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.836 top3=0.963
+eff256 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.839 f1=0.834 top3=0.969
+eff256 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.842 f1=0.835 top3=0.969
+eff256 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.836 f1=0.831 top3=0.969
+eff256 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.846 f1=0.837 top3=0.968
+eff256 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.842 f1=0.836 top3=0.964
+eff256 + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.844 f1=0.835 top3=0.966
+eff256 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.842 f1=0.836 top3=0.964
+eff256 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.833 f1=0.828 top3=0.962
+eff256 + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.841 f1=0.834 top3=0.964
+eff256 + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.839 f1=0.829 top3=0.964
+mnv2_224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema acc=0.827 f1=0.820 top3=0.964
+mnv2_224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 acc=0.829 f1=0.822 top3=0.962
+mnv2_224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual acc=0.828 f1=0.821 top3=0.962
+mnv2_224 + mnv2_224_bn + mnv2_224_cutmix + mnv2_224_strong acc=0.833 f1=0.825 top3=0.961
+mnv2_224 + mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80   acc=0.823 f1=0.815 top3=0.956
+mnv2_224 + mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual acc=0.820 f1=0.814 top3=0.957
+mnv2_224 + mnv2_224_bn + mnv2_224_ema + mnv2_224_strong acc=0.831 f1=0.827 top3=0.956
+mnv2_224 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual acc=0.822 f1=0.815 top3=0.951
+mnv2_224 + mnv2_224_bn + mnv2_224_ep80 + mnv2_224_strong acc=0.832 f1=0.828 top3=0.956
+mnv2_224 + mnv2_224_bn + mnv2_224_gradual + mnv2_224_strong acc=0.832 f1=0.825 top3=0.957
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.818 f1=0.812 top3=0.962
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.816 f1=0.812 top3=0.964
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.818 f1=0.813 top3=0.964
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.821 f1=0.816 top3=0.959
+mnv2_224 + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.825 f1=0.821 top3=0.960
+mnv2_224 + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.829 f1=0.824 top3=0.959
+mnv2_224 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.816 f1=0.810 top3=0.961
+mnv2_224 + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.819 f1=0.816 top3=0.953
+mnv2_224 + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.815 f1=0.810 top3=0.950
+mnv2_224 + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.820 f1=0.813 top3=0.955
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 acc=0.831 f1=0.823 top3=0.962
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual acc=0.832 f1=0.827 top3=0.966
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ema + mnv2_224_strong acc=0.832 f1=0.824 top3=0.964
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual acc=0.828 f1=0.823 top3=0.961
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_strong acc=0.832 f1=0.824 top3=0.962
+mnv2_224_bn + mnv2_224_cutmix + mnv2_224_gradual + mnv2_224_strong acc=0.828 f1=0.822 top3=0.963
+mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.820 f1=0.814 top3=0.956
+mnv2_224_bn + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.835 f1=0.832 top3=0.957
+mnv2_224_bn + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.836 f1=0.832 top3=0.957
+mnv2_224_bn + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.834 f1=0.829 top3=0.957
+mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual acc=0.828 f1=0.824 top3=0.961
+mnv2_224_cutmix + mnv2_224_ema + mnv2_224_ep80 + mnv2_224_strong acc=0.822 f1=0.818 top3=0.961
+mnv2_224_cutmix + mnv2_224_ema + mnv2_224_gradual + mnv2_224_strong acc=0.823 f1=0.819 top3=0.960
+mnv2_224_cutmix + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.829 f1=0.824 top3=0.960
+mnv2_224_ema + mnv2_224_ep80 + mnv2_224_gradual + mnv2_224_strong acc=0.826 f1=0.818 top3=0.954

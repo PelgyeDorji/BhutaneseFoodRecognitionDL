@@ -17,15 +17,13 @@ import { ACCEPT_ATTR, MAX_UPLOAD_MB, PhotoProblem, preparePhoto } from '../lib/i
 import { useDishes, useRecent, useStats } from '../lib/queries'
 import type { PredictResult, Prediction, Stats } from '../lib/types'
 
-const DISH_COUNT = 9
-
 function Greeting({ stats }: { stats?: Stats }) {
   const { user } = useAuth()
   const { data: recent } = useRecent()
   const first = user?.name.split(' ')[0] ?? ''
   const last = recent?.items[0]
 
-  let line = 'Photograph a plate of Bhutanese food and Druk Lens will name the dish.'
+  let line = 'Photograph a plate of Bhutanese food and Druk Dishes will name the dish.'
   if (stats && stats.total_scans > 0 && last) {
     line = `${plural(stats.total_scans, 'dish', 'dishes')} scanned so far. The last was ${last.predicted_name}, ${when(last.created_at).toLowerCase()}.`
   }
@@ -41,11 +39,12 @@ function Greeting({ stats }: { stats?: Stats }) {
 }
 
 function Counts({ stats, loading }: { stats?: Stats; loading: boolean }) {
+  const { data: dishes } = useDishes()
   const cells = [
     { label: 'Scans', value: stats?.total_scans, note: 'Photos you have checked' },
     { label: 'Answered by you', value: stats?.with_feedback, note: 'Marked right or wrong' },
     { label: 'Correct', value: stats?.correct, note: stats?.with_feedback ? `of ${stats.with_feedback} answered` : 'None answered yet' },
-    { label: 'Dishes seen', value: stats?.dishes_seen, suffix: ` of ${DISH_COUNT}`, note: 'Different dishes named' },
+    { label: 'Dishes seen', value: stats?.dishes_seen, suffix: dishes ? ` of ${dishes.length}` : undefined, note: 'Different dishes named' },
   ]
   return (
     <dl className="mb-4 grid grid-cols-2 overflow-hidden bg-raised lg:grid-cols-4">
@@ -71,12 +70,12 @@ function Counts({ stats, loading }: { stats?: Stats; loading: boolean }) {
   )
 }
 
-/** Before the first scan, the side panel lists what Druk Lens can recognise. */
+/** Before the first scan, the side panel lists what Druk Dishes can recognise. */
 function KnownDishes() {
   const { data: dishes = [] } = useDishes()
   return (
     <div>
-      <p className="text-[14px] text-muted">Nothing scanned yet. It knows these nine:</p>
+      <p className="text-[14px] text-muted">Nothing scanned yet. It knows these {dishes.length} dishes:</p>
       <ul className="mt-3 space-y-2">
         {dishes.map((dish) => (
           <li key={dish.slug} className="text-[14px] leading-tight">
@@ -163,8 +162,8 @@ function Result({ result, url, onAgain }: { result: PredictResult; url: string; 
       <div className="min-w-0">
         {result.is_placeholder && (
           <p className="mb-4 border border-[var(--pill-warning-border)] bg-[var(--pill-warning-bg)] px-3.5 py-2.5 text-[13px] text-[var(--pill-warning-ink)]">
-            Demo answer. The model isn’t trained yet, so this guess is made up from the photo’s pixels. It shows how
-            results will look.
+            Demo answer. The recognition model isn’t switched on, so this guess is made up from the photo’s pixels.
+            It shows how results look.
           </p>
         )}
 
@@ -396,7 +395,7 @@ export default function ScanPage() {
       </div>
       {stats && stats.total_scans === 0 && (
         <p className="mt-6 text-[14px] text-muted">
-          Not sure what Druk Lens knows? <Link to="/dishes" className="font-medium text-ink underline underline-offset-4">See the nine dishes</Link>.
+          Not sure what Druk Dishes knows? <Link to="/dishes" className="font-medium text-ink underline underline-offset-4">See the dishes</Link>.
         </p>
       )}
     </>

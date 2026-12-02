@@ -83,4 +83,5 @@ for router in (
 @app.get("/api/health", tags=["meta"])
 def health() -> dict[str, object]:
     predictor = get_predictor()
+    # model is None when the model service can't be reached; scans then fail with 503.
     return {"status": "ok", "model": predictor.name, "placeholder": predictor.is_placeholder}

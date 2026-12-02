@@ -151,7 +151,7 @@ function PhoneBar({ children }: { children?: ReactNode }) {
       <header className="sticky top-0 z-30 flex h-14 items-center gap-3 bg-chrome px-4 lg:hidden">
         <Mark size={26} />
         <span className="flex-1 truncate font-serif text-[18px] font-semibold">
-          {location.pathname === '/settings' ? 'Settings' : (current?.label ?? 'Druk Lens')}
+          {location.pathname === '/settings' ? 'Settings' : (current?.label ?? 'Druk Dishes')}
         </span>
         {children}
         <button

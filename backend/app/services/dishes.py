@@ -1,7 +1,9 @@
-"""The dishes the classifier is planned to recognise.
+"""The 15 dishes the classifier recognises.
 
-`slug` is the class label the model will output. Keep this list in the same
-order as the model's output layer once it is trained.
+`slug` is the class label the model outputs (the dataset folder names, see
+notebook 1). The model service sends its class names with every answer, so the
+order here does not have to match the model; it is kept alphabetical by slug,
+the model's own order, anyway. Every class the model knows must be listed here.
 """
 
 from typing import TypedDict
@@ -136,7 +138,87 @@ DISHES: list[Dish] = [
         "region": "Bumthang",
         "kind": "Noodles",
     },
+    {
+        "slug": "bathup",
+        "name": "Bathup",
+        "tagline": "Hand-made noodle soup",
+        "description": (
+            "A warming soup of flat pieces of hand-rolled dough cooked in a broth with vegetables, "
+            "often with meat, ginger and chilli."
+        ),
+        "ingredients": ["Wheat dough", "Vegetables", "Ginger", "Chilli", "Meat (optional)"],
+        "spice": 1,
+        "region": "Nationwide",
+        "kind": "Soup",
+    },
+    {
+        "slug": "goep",
+        "name": "Goep",
+        "tagline": "Tripe with chillies",
+        "description": (
+            "Cleaned tripe, sliced and stir-fried with dried red chillies, onion and garlic. "
+            "Nothing of the animal is wasted in a Bhutanese kitchen."
+        ),
+        "ingredients": ["Tripe", "Dried red chillies", "Onion", "Garlic"],
+        "spice": 3,
+        "region": "Nationwide",
+        "kind": "Meat",
+    },
+    {
+        "slug": "jangbali",
+        "name": "Jangbali",
+        "tagline": "Hand-cut flat noodles",
+        "description": (
+            "Wide, flat noodles cut from hand-rolled dough, boiled and then tossed in a pan with "
+            "chilli, onion and spring onion."
+        ),
+        "ingredients": ["Wheat flour", "Chilli", "Onion", "Spring onion"],
+        "spice": 2,
+        "region": "Nationwide",
+        "kind": "Noodles",
+    },
+    {
+        "slug": "khule",
+        "name": "Khule",
+        "tagline": "Buckwheat pancakes",
+        "description": (
+            "Thin, grey-brown pancakes of buckwheat batter, eaten with ezay or butter. "
+            "A staple in the buckwheat-growing valleys of central Bhutan."
+        ),
+        "ingredients": ["Buckwheat flour", "Water", "Butter", "Ezay"],
+        "spice": 0,
+        "region": "Bumthang",
+        "kind": "Bread",
+    },
+    {
+        "slug": "thukpa",
+        "name": "Thukpa",
+        "tagline": "Noodle soup",
+        "description": (
+            "Noodles in a hot, savoury broth with vegetables and often meat or egg, "
+            "a Himalayan favourite for cold mornings."
+        ),
+        "ingredients": ["Noodles", "Broth", "Vegetables", "Chilli", "Meat or egg"],
+        "spice": 1,
+        "region": "Nationwide",
+        "kind": "Soup",
+    },
+    {
+        "slug": "ting_momo",
+        "name": "Ting Momo",
+        "tagline": "Steamed twisted buns",
+        "description": (
+            "Soft, plain steamed bread twisted into a spiral, sometimes with spring onion. "
+            "Served with curries and stews instead of rice."
+        ),
+        "ingredients": ["Wheat flour", "Yeast", "Spring onion"],
+        "spice": 0,
+        "region": "Nationwide",
+        "kind": "Bread",
+    },
 ]
+
+DISHES.sort(key=lambda dish: dish["slug"])  # the model's class order (alphabetical)
 
 DISH_SLUGS = frozenset(dish["slug"] for dish in DISHES)
 DISH_BY_SLUG = {dish["slug"]: dish for dish in DISHES}

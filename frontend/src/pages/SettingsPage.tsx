@@ -172,7 +172,7 @@ function Sessions() {
 export default function SettingsPage() {
   return (
     <>
-      <PageTitle title="Settings" sub="Your account and how Druk Lens looks on this device." />
+      <PageTitle title="Settings" sub="Your account and how Druk Dishes looks on this device." />
       <Section title="Profile" description="The name used in your greeting.">
         <Profile />
       </Section>

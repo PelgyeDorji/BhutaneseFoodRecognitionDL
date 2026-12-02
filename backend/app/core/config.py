@@ -27,7 +27,9 @@ class Settings(BaseSettings):
     upload_dir: Path = Path("uploads")
     max_upload_mb: int = 5
     confidence_threshold: float = 0.6
-    model_path: str = ""
+    # Base URL of the model service (docker compose service "model"); empty = placeholder predictor
+    model_url: str = ""
+    model_timeout_seconds: float = 10.0
 
     seed_user_name: str = "Dorji"
     seed_user_email: str = ""

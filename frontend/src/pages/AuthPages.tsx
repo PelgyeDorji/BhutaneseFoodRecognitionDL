@@ -10,7 +10,7 @@ import { ApiError } from '../lib/api'
 import { useDishes } from '../lib/queries'
 
 /**
- * The brand field: monastic maroon in both themes, the nine dishes set as type,
+ * The brand field: monastic maroon in both themes, the dishes set as type,
  * the kira weave along its foot. No pictures.
  */
 function BrandField({ statement }: { statement: string }) {
@@ -20,7 +20,7 @@ function BrandField({ statement }: { statement: string }) {
       <div className="flex flex-1 flex-col px-12 pb-10 pt-10 xl:px-16">
         <div className="flex items-center gap-2.5">
           <Mark />
-          <span className="font-serif text-[19px] font-semibold tracking-[-0.01em]">Druk Lens</span>
+          <span className="font-serif text-[19px] font-semibold tracking-[-0.01em]">Druk Dishes</span>
         </div>
 
         <div className="my-auto max-w-[520px] py-12">
@@ -31,7 +31,7 @@ function BrandField({ statement }: { statement: string }) {
 
           {dishes.length > 0 && (
             <div className="mt-12">
-              <p className="text-[13px] text-[#f6efe3]/60">Learning to recognise</p>
+              <p className="text-[13px] text-[#f6efe3]/60">Recognises</p>
               <ul className="mt-3 grid grid-cols-3 gap-x-6 gap-y-2.5">
                 {dishes.map((dish) => (
                   <li key={dish.slug} className="font-serif text-[17px] font-medium leading-snug">

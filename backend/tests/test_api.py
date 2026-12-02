@@ -148,5 +148,5 @@ def test_delete_removes_scan(user_client):
 
 def test_dishes_are_public_and_complete(client):
     dishes = client.get("/api/dishes").json()
-    assert len(dishes) == 9
-    assert {"ema_datshi", "momo", "hoentay"} <= {d["slug"] for d in dishes}
+    assert len(dishes) == 15
+    assert {"ema_datshi", "momo", "hoentay", "bathup", "goep", "ting_momo"} <= {d["slug"] for d in dishes}

@@ -1,0 +1,20 @@
+# Jupyter server for training, with the GPU and the whole project mounted at /workspace.
+#   docker compose -f model/docker-compose.yml up --build
+# Then in VS Code: Select Kernel -> Existing Jupyter Server -> paste the http://127.0.0.1:8888/lab?token=...
+# URL printed in the logs.
+services:
+  trainer:
+    build: .
+    image: bhutanese-food-trainer
+    ports:
+      - "127.0.0.1:8888:8888"   # reachable from this computer only
+    volumes:
+      - ..:/workspace
+    shm_size: "2gb"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

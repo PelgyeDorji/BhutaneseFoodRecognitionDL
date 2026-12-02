@@ -1,28 +1,30 @@
-# Druk Lens: Bhutanese Food Recognition
+# Druk Dishes: Bhutanese Food Recognition
 
 CSA301 Deep Learning project, Gyalpozhing College of Information Technology.
 Pelgye Dorji · Karma Subba · Tshering Dema · Dorji Choden
 
 A web app where a user signs in, photographs a Bhutanese dish and gets the dish name with a
 confidence score. Every scan is kept in the user's history, where they can mark it right or wrong.
-The deep learning model (a from-scratch CNN against MobileNetV2/ResNet50) comes in a later phase;
-until then a clearly labelled **placeholder predictor** answers so the whole app can be used.
+Scans are answered by the trained model: an ensemble of two MobileNetV2 and two EfficientNetB0
+networks that recognises 15 dishes (81.6% top-1 and 94.3% top-3 accuracy on held-out test photos;
+see `model/`). It runs in its own Docker container, the **model service**. Without it, a clearly
+labelled **placeholder predictor** answers so the rest of the app can still be used.
 
 ## What's in the repo
 
 ```
 backend/            FastAPI + SQLAlchemy + Alembic (Python)
   app/api/routes/   auth, users, predict/history, feedback, stats, dishes
-  app/services/     predictor.py  ← plug the trained model in here
+  app/services/     predictor.py  calls the model service (or the placeholder)
                     images.py     upload checks, re-encoding, thumbnails
-                    dishes.py     the 9 dish classes (keep in model output order)
+                    dishes.py     the 15 dish classes the model knows
   alembic/          database migrations
   scripts/seed.py   creates the demo account
   tests/            API tests (run on SQLite, no database server needed)
 frontend/           React + Vite + TypeScript + Tailwind CSS
-model/              notebooks and saved models (training phase)
+model/              notebooks, saved models, and serve/ (the model service)
 dataset/            local dataset (not committed)
-docker-compose.yml  PostgreSQL 17
+docker-compose.yml  PostgreSQL 17 and the model service
 .env.example        every setting, documented
 ```
 
@@ -32,12 +34,19 @@ Needs Node 22+, Python 3.12+, and Docker Desktop (for PostgreSQL).
 
 ```bash
 cp .env.example .env            # then set POSTGRES_PASSWORD, JWT_SECRET, SEED_USER_PASSWORD
-docker compose up -d db
+docker compose up -d db model
 ```
+
+The first `docker compose up` builds the model service image (about 2 GB, a few minutes). The
+service needs `model/saved_models/final_model.keras` and `model_info.json`, which are not committed
+(see `model/README.md`); it takes about 20 seconds to load the model and is ready when
+`docker compose ps` shows it as healthy.
 
 If port 5432 is already taken (another project's Postgres), set `POSTGRES_PORT` to a free port and
 use the same port in `DATABASE_URL`. Keep `127.0.0.1` in `DATABASE_URL`: `localhost` tries IPv6
-first, and the container only listens on IPv4, so connections stall.
+first, and the container only listens on IPv4, so connections stall. The URL uses the pure-Python
+`pg8000` driver (`postgresql+pg8000://`) because Windows Smart App Control blocks the compiled
+DLLs that `psycopg` needs.
 
 Backend (from `backend/`):
 
@@ -80,15 +89,24 @@ cd backend && .venv/Scripts/python -m pytest -q
 cd frontend && npx tsc -b && npx eslint src
 ```
 
-## Plugging in the trained model
+## The trained model
 
-1. Save the better model as `model/saved_models/<name>.keras`.
-2. Implement `KerasPredictor` in `backend/app/services/predictor.py`: load the model once, and in
-   `predict()` resize and normalise **exactly as in training**, then return the top guesses.
-3. Keep `DISHES` in `backend/app/services/dishes.py` in the same order as the model's output layer.
-4. Set `MODEL_PATH` in `.env`. Results stop being labelled as demo answers automatically.
-5. TensorFlow does not support the newest Python yet; use a Python version TensorFlow supports
-   for the backend's virtualenv when you add it.
+The backend can't import TensorFlow (its Python is newer than TensorFlow supports, and on Windows
+Smart App Control blocks TensorFlow's DLLs), so the model runs in the **model service**
+(`model/serve/`, the `model` service in `docker-compose.yml`) on `127.0.0.1:8501`:
+
+1. The backend validates and decodes the upload as before, shrinks it to at most 512 px (LANCZOS,
+   exactly as notebook 1 shrank the training photos) and sends the raw RGB pixels.
+2. The model service resizes them to 256 x 256 with the same bilinear resize used in training, runs
+   `final_model.keras` and returns all 15 class probabilities with their class names.
+3. The backend checks the reply (known dishes only, valid probabilities) and keeps the top three.
+
+`MODEL_URL` in `.env` turns it on; leave it empty for the placeholder. If the model service is
+down, scans fail with "The recognition model isn't available right now" and nothing is stored; the
+app never falls back to made-up answers. `GET /api/health` shows the served model (`null` while the
+service is unreachable). To deploy a retrained model, overwrite `model/saved_models/` and run
+`docker compose restart model`; the service reads the model name, class order and input size from
+`model_info.json`.
 
 Below `CONFIDENCE_THRESHOLD` (0.6 by default) the app says it isn't sure and asks for another photo.
 Feedback is stored, but it does not retrain the model by itself.
@@ -107,4 +125,8 @@ Feedback is stored, but it does not retrain the model by itself.
   re-encoded (dropping EXIF/GPS data) and saved under a random name. Images are served only to their
   owner and to admins.
 - Every history, feedback and image query is scoped to the signed-in user; other users' ids return 404.
+- Model service: published on `127.0.0.1` only, never parses image files (it receives raw pixels of
+  a fixed, checked size from the backend), loads the model in Keras safe mode from a read-only mount,
+  and runs as a non-root user. The backend treats its replies as untrusted and fails closed (503)
+  when it is down or answers with anything unexpected.
 

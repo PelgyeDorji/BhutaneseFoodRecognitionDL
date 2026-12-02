@@ -214,5 +214,5 @@ def feedback_csv(db: DbSession, admin: AdminUser) -> StreamingResponse:
     return StreamingResponse(
         iter([buffer.getvalue()]),
         media_type="text/csv; charset=utf-8",
-        headers={"Content-Disposition": f'attachment; filename="druklens-feedback-{stamp}.csv"'},
+        headers={"Content-Disposition": f'attachment; filename="drukdishes-feedback-{stamp}.csv"'},
     )

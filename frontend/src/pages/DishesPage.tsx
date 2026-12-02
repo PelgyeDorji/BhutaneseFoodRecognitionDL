@@ -44,7 +44,7 @@ export default function DishesPage() {
     <>
       <PageTitle
         title="Dishes"
-        sub="The nine dishes Druk Lens is learning to recognise, chosen because food datasets rarely include them."
+        sub="The Bhutanese dishes the model recognises, chosen because general food datasets rarely include them."
       />
 
       {isError ? (
@@ -52,7 +52,7 @@ export default function DishesPage() {
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {isLoading
-            ? Array.from({ length: 9 }, (_, i) => <Bar key={i} className="h-[300px]" />)
+            ? Array.from({ length: 15 }, (_, i) => <Bar key={i} className="h-[300px]" />)
             : dishes?.map((dish) => <DishCard key={dish.slug} dish={dish} />)}
         </div>
       )}
@@ -65,21 +65,22 @@ export default function DishesPage() {
               About the project
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed">
-              Druk Lens is a CSA301 Deep Learning project at Gyalpozhing College of Information Technology. A
-              convolutional network built from scratch will be compared with a transfer-learning model (MobileNetV2 or
-              ResNet50) on a dataset of Bhutanese dishes the team is collecting, and the better one will answer here.
+              Druk Dishes is a CSA301 Deep Learning project at Gyalpozhing College of Information Technology. A
+              convolutional network built from scratch was compared with two transfer-learning models, MobileNetV2
+              and EfficientNetB0, on 985 photos of 15 Bhutanese dishes. Answers here come from the final model: two
+              MobileNetV2 and two EfficientNetB0 networks whose scores are averaged.
             </p>
             <p className="mt-3 text-[15px] leading-relaxed">
-              Until then, answers come from a placeholder and are marked as demo answers. Your “right or wrong”
-              replies are saved as feedback. They do not retrain the model by themselves, but they show where it
-              fails.
+              On photos it never saw in training it names the dish correctly about 82% of the time, and the right
+              dish is among its top three 94% of the time. Your “right or wrong” replies are saved as feedback.
+              They do not retrain the model by themselves, but they show where it fails.
             </p>
           </div>
           <div className="lg:col-span-3">
             <h3 className="text-[14px] font-semibold">How a scan works</h3>
             <ol className="mt-3 list-decimal space-y-2 pl-5 text-[14px] text-ink marker:text-muted">
-              <li>Your photo is resized and normalised exactly as in training.</li>
-              <li>The model scores each of the nine dishes.</li>
+              <li>Your photo is resized to 256 × 256 pixels, exactly as in training.</li>
+              <li>The model scores each of the {dishes?.length ?? 15} dishes.</li>
               <li>The top dish and its confidence are saved to your history.</li>
               <li>Below 60% confidence it says it isn’t sure.</li>
             </ol>

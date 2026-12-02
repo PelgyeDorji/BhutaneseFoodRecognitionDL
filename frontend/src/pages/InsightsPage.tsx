@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { Bar, InlineError, PageTitle, Panel } from '../components/ui'
 import { WeaveChart } from '../components/WeaveChart'
 import { percent, plural } from '../lib/format'
-import { useStats } from '../lib/queries'
+import { useDishes, useStats } from '../lib/queries'
 import type { Stats } from '../lib/types'
 
 function finding(stats: Stats) {
@@ -20,6 +20,7 @@ function finding(stats: Stats) {
 
 export default function InsightsPage() {
   const { data: stats, isLoading, isError, refetch } = useStats()
+  const { data: dishes } = useDishes()
 
   if (isError) {
     return (
@@ -37,7 +38,7 @@ export default function InsightsPage() {
     { label: 'Scans', value: stats ? stats.total_scans.toLocaleString('en-GB') : null },
     { label: 'Answered by you', value: stats ? stats.with_feedback.toLocaleString('en-GB') : null },
     { label: 'Average confidence', value: stats ? (stats.avg_confidence === null ? '—' : percent(stats.avg_confidence, 1)) : null },
-    { label: 'Dishes seen', value: stats ? `${stats.dishes_seen}` : null, suffix: ' of 9' },
+    { label: 'Dishes seen', value: stats ? `${stats.dishes_seen}` : null, suffix: dishes ? ` of ${dishes.length}` : undefined },
   ]
 
   return (
