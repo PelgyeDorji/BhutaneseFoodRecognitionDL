@@ -8,6 +8,7 @@ from app.db.session import Base
 
 if TYPE_CHECKING:
     from app.models.feedback import Feedback
+    from app.models.training import TrainingSample
     from app.models.user import User
 
 
@@ -27,5 +28,9 @@ class Prediction(Base):
 
     user: Mapped["User"] = relationship(back_populates="predictions")
     feedback: Mapped["Feedback | None"] = relationship(
+        back_populates="prediction", cascade="all, delete-orphan", uselist=False, passive_deletes=True
+    )
+    # The photo as a labelled training example, once the user has answered (see app.models.training).
+    training_sample: Mapped["TrainingSample | None"] = relationship(
         back_populates="prediction", cascade="all, delete-orphan", uselist=False, passive_deletes=True
     )

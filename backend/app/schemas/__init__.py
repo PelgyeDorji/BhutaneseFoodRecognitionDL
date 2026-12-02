@@ -1,5 +1,5 @@
 from datetime import UTC, datetime
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import AfterValidator, BaseModel, ConfigDict, EmailStr, Field, StringConstraints, field_validator
 
@@ -200,3 +200,82 @@ class AdminSummaryOut(BaseModel):
     correct: int
     accuracy: float | None
     mix_ups: list[MixUp]
+
+
+# --- Learning from users -----------------------------------------------------
+
+SampleStatus = Literal["pending", "approved", "rejected"]
+
+
+class TrainingSampleOut(BaseModel):
+    id: int
+    label: str
+    label_name: str
+    source: Literal["scan", "upload"]
+    status: SampleStatus
+    in_model: bool
+    created_at: UtcDatetime
+    image_url: str
+    thumb_url: str
+
+
+class TrainingSamplesOut(BaseModel):
+    items: list[TrainingSampleOut]
+    total: int
+
+
+class AdminTrainingSampleOut(TrainingSampleOut):
+    user: Owner
+
+
+class AdminTrainingSamplesOut(BaseModel):
+    items: list[AdminTrainingSampleOut]
+    total: int
+
+
+class ReviewIn(BaseModel):
+    status: SampleStatus
+    label: str | None = None
+
+    @field_validator("label")
+    @classmethod
+    def known_dish(cls, value: str | None) -> str | None:
+        if value is not None and value not in DISH_SLUGS:
+            raise ValueError("Pick one of the supported dishes.")
+        return value
+
+
+class RetrainJobOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    status: Literal["queued", "running", "done", "failed"]
+    samples: int
+    skipped: int
+    promoted: bool | None
+    model_name: str | None
+    current_accuracy: float | None
+    current_macro_f1: float | None
+    new_accuracy: float | None
+    new_macro_f1: float | None
+    new_top3_accuracy: float | None
+    message: str | None
+    created_at: UtcDatetime
+    started_at: UtcDatetime | None
+    finished_at: UtcDatetime | None
+
+
+class TrainingCounts(BaseModel):
+    pending: int
+    approved: int
+    rejected: int
+    in_model: int
+    approved_not_in_model: int
+
+
+class TrainingOverviewOut(BaseModel):
+    counts: TrainingCounts
+    model: str | None
+    worker_online: bool
+    active_job: RetrainJobOut | None
+    jobs: list[RetrainJobOut]

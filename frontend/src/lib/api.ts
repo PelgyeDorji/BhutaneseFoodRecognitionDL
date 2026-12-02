@@ -1,5 +1,6 @@
 import type {
   AdminScan,
+  AdminTrainingSample,
   AdminSummary,
   AdminUser,
   Answer,
@@ -7,8 +8,12 @@ import type {
   History,
   PredictResult,
   Prediction,
+  RetrainJob,
+  SampleStatus,
   Session,
   Stats,
+  TrainingOverview,
+  TrainingSample,
   User,
 } from './types'
 
@@ -102,6 +107,18 @@ export const api = {
     comment?: string | null
   }) => request<Prediction>('/feedback', { method: 'POST', body: json(body) }),
 
+  training: {
+    mine: (params: { limit?: number; offset?: number } = {}) =>
+      request<{ items: TrainingSample[]; total: number }>(`/training/samples${toQuery(params)}`),
+    contribute: (file: Blob, label: string, filename = 'photo.jpg') => {
+      const form = new FormData()
+      form.append('file', file, filename)
+      form.append('label', label)
+      return request<TrainingSample>('/training/samples', { method: 'POST', body: form })
+    },
+    remove: (id: number) => request<void>(`/training/samples/${id}`, { method: 'DELETE' }),
+  },
+
   stats: () => request<Stats>(`/stats?tz=${encodeURIComponent(Intl.DateTimeFormat().resolvedOptions().timeZone)}`),
   dishes: () => request<Dish[]>('/dishes'),
 
@@ -112,6 +129,14 @@ export const api = {
     scans: (params: { limit?: number; offset?: number; user_id?: number; dish?: string; answer?: Answer } = {}) =>
       request<{ items: AdminScan[]; total: number }>(`/admin/scans${toQuery(params)}`),
     feedbackCsvUrl: '/api/admin/feedback.csv',
+    training: {
+      overview: () => request<TrainingOverview>('/admin/training/overview'),
+      samples: (params: { status?: SampleStatus; limit?: number; offset?: number } = {}) =>
+        request<{ items: AdminTrainingSample[]; total: number }>(`/admin/training/samples${toQuery(params)}`),
+      review: (id: number, body: { status: SampleStatus; label?: string }) =>
+        request<TrainingSample>(`/admin/training/samples/${id}`, { method: 'PATCH', body: json(body) }),
+      retrain: () => request<RetrainJob>('/admin/training/retrain', { method: 'POST' }),
+    },
   },
 }
 

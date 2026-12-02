@@ -27,6 +27,9 @@ dataset/*
 model/saved_models/*.keras
 !model/saved_models/final_model.keras
 
+# Retraining jobs (users' photos, written by the backend for the retraining worker)
+model/retrain/jobs/
+
 # Editors / OS
 .vscode/
 .idea/

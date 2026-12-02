@@ -7,7 +7,7 @@ from starlette.middleware.base import BaseHTTPMiddleware, RequestResponseEndpoin
 from starlette.responses import Response
 
 from app.api.deps import AUTH_COOKIE
-from app.api.routes import admin, auth, dishes, feedback, predictions, stats, users
+from app.api.routes import admin, auth, dishes, feedback, predictions, stats, training, users
 from app.core.config import get_settings
 from app.services.predictor import get_predictor
 
@@ -76,6 +76,8 @@ for router in (
     stats.router,
     dishes.router,
     admin.router,
+    training.router,
+    training.admin_router,
 ):
     app.include_router(router, prefix="/api")
 

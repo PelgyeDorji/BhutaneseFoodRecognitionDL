@@ -166,6 +166,8 @@ def prediction_image(
 def delete_prediction(prediction_id: int, user: CurrentUser, db: DbSession) -> None:
     prediction = _owned(db, user.id, prediction_id)
     image_path = prediction.image_path
+    if prediction.training_sample is not None:  # loaded so the ORM deletes it too (SQLite has no FK cascade)
+        db.delete(prediction.training_sample)
     db.delete(prediction)
     db.commit()
     delete_image(image_path)

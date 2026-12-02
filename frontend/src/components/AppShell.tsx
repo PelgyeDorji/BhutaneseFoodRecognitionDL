@@ -1,6 +1,7 @@
 import clsx from 'clsx'
 import {
   BookOpen,
+  BrainCircuit,
   Camera,
   ChartColumn,
   History,
@@ -9,6 +10,7 @@ import {
   Menu,
   MessageSquareText,
   Settings,
+  Sparkles,
   Users,
   X,
   type LucideIcon,
@@ -26,12 +28,14 @@ const NAV = [
   { to: '/history', label: 'History', icon: History },
   { to: '/insights', label: 'Insights', icon: ChartColumn },
   { to: '/dishes', label: 'Dishes', icon: BookOpen },
+  { to: '/teach', label: 'Teach the model', icon: Sparkles },
 ]
 
 const ADMIN_NAV = [
   { to: '/admin/users', label: 'Users', icon: Users, end: false },
   { to: '/admin/scans', label: 'All scans', icon: Images, end: false },
   { to: '/admin/feedback', label: 'All feedback', icon: MessageSquareText, end: false },
+  { to: '/admin/training', label: 'Training', icon: BrainCircuit, end: false },
 ]
 
 const ALL_NAV = [...NAV, ...ADMIN_NAV]

@@ -28,5 +28,34 @@ services:
     volumes:
       - ./model/saved_models:/models:ro
 
+  # Retrains the model when an admin clicks Retrain (model/retrain/worker.py). Not started by a plain
+  # `docker compose up`; start it with: docker compose --profile retrain up -d retrainer
+  # It needs the local dataset (dataset/splits) and an NVIDIA GPU (without one, remove the deploy
+  # block: it then runs on the CPU, much more slowly).
+  retrainer:
+    profiles: ["retrain"]
+    build: ./model
+    image: bhutanese-food-trainer
+    container_name: bhutanese-food-retrainer
+    restart: unless-stopped
+    command: ["python", "-u", "/app/worker.py"]
+    environment:
+      JOBS_DIR: /jobs
+      MODELS_DIR: /models
+      SPLITS_DIR: /splits
+    volumes:
+      - ./model/retrain/worker.py:/app/worker.py:ro
+      - ./model/retrain/jobs:/jobs
+      - ./model/saved_models:/models
+      - ./dataset/splits:/splits:ro
+    shm_size: "2gb"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
 volumes:
   pgdata:

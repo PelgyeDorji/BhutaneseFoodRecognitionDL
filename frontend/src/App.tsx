@@ -11,9 +11,11 @@ const HistoryPage = lazy(() => import('./pages/HistoryPage'))
 const InsightsPage = lazy(() => import('./pages/InsightsPage'))
 const DishesPage = lazy(() => import('./pages/DishesPage'))
 const SettingsPage = lazy(() => import('./pages/SettingsPage'))
+const TeachPage = lazy(() => import('./pages/TeachPage'))
 const AdminUsersPage = lazy(() => import('./pages/AdminPages').then((m) => ({ default: m.AdminUsersPage })))
 const AdminScansPage = lazy(() => import('./pages/AdminPages').then((m) => ({ default: m.AdminScansPage })))
 const AdminFeedbackPage = lazy(() => import('./pages/AdminPages').then((m) => ({ default: m.AdminFeedbackPage })))
+const AdminTrainingPage = lazy(() => import('./pages/AdminTrainingPage'))
 
 /** Hides the admin screens from everyone else. The API enforces the same rule on every request. */
 function RequireAdmin({ children }: { children: ReactNode }) {
@@ -73,11 +75,13 @@ export default function App() {
         <Route path="history" element={<Suspense fallback={null}><HistoryPage /></Suspense>} />
         <Route path="insights" element={<Suspense fallback={null}><InsightsPage /></Suspense>} />
         <Route path="dishes" element={<Suspense fallback={null}><DishesPage /></Suspense>} />
+        <Route path="teach" element={<Suspense fallback={null}><TeachPage /></Suspense>} />
         <Route path="settings" element={<Suspense fallback={null}><SettingsPage /></Suspense>} />
         <Route path="admin" element={<Navigate to="/admin/users" replace />} />
         <Route path="admin/users" element={<RequireAdmin><AdminUsersPage /></RequireAdmin>} />
         <Route path="admin/scans" element={<RequireAdmin><AdminScansPage /></RequireAdmin>} />
         <Route path="admin/feedback" element={<RequireAdmin><AdminFeedbackPage /></RequireAdmin>} />
+        <Route path="admin/training" element={<RequireAdmin><AdminTrainingPage /></RequireAdmin>} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

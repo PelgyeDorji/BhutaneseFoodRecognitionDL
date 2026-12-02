@@ -10,21 +10,27 @@ networks that recognises 15 dishes (81.6% top-1 and 94.3% top-3 accuracy on held
 see `model/`). It runs in its own Docker container, the **model service**. Without it, a clearly
 labelled **placeholder predictor** answers so the rest of the app can still be used.
 
+The model also **learns from its users**: people label photos (by answering "is it right?" after a
+scan, or on the Teach page), an admin approves the labels, and a retraining worker fine-tunes the
+model on them. A retrained model replaces the current one only if it scores at least as well on the
+fixed test photos (see "Learning from users" below).
+
 ## What's in the repo
 
 ```
 backend/            FastAPI + SQLAlchemy + Alembic (Python)
-  app/api/routes/   auth, users, predict/history, feedback, stats, dishes
+  app/api/routes/   auth, users, predict/history, feedback, stats, dishes, training
   app/services/     predictor.py  calls the model service (or the placeholder)
+                    training.py   labelled photos, admin review, retraining jobs
                     images.py     upload checks, re-encoding, thumbnails
                     dishes.py     the 15 dish classes the model knows
   alembic/          database migrations
   scripts/seed.py   creates the demo account
   tests/            API tests (run on SQLite, no database server needed)
 frontend/           React + Vite + TypeScript + Tailwind CSS
-model/              notebooks, saved models, and serve/ (the model service)
+model/              notebooks, saved models, serve/ (the model service), retrain/ (the retraining worker)
 dataset/            local dataset (not committed)
-docker-compose.yml  PostgreSQL 17 and the model service
+docker-compose.yml  PostgreSQL 17, the model service and the retraining worker
 .env.example        every setting, documented
 ```
 
@@ -77,7 +83,8 @@ to the values in `.env`):
 | Admin | `admin@druklens.bt` | `SEED_ADMIN_PASSWORD` | Also every user, every scan and all feedback, with a CSV export |
 
 The admin role can only be granted by the seed script or directly in the database, never through
-the API. Admin views are read-only: an admin can't change or delete anyone else's scans or answers.
+the API. An admin can approve or reject labelled photos and start retraining (the Training page),
+but can't change or delete anyone else's scans or answers.
 
 **Without Docker:** set `DATABASE_URL=sqlite:///./preview.db` for the backend commands above to
 try the app on SQLite. The project's database is PostgreSQL; use SQLite only for a quick look.
@@ -109,7 +116,43 @@ service is unreachable). To deploy a retrained model, overwrite `model/saved_mod
 `model_info.json`.
 
 Below `CONFIDENCE_THRESHOLD` (0.6 by default) the app says it isn't sure and asks for another photo.
-Feedback is stored, but it does not retrain the model by itself.
+
+## Learning from users
+
+1. **Labelling.** When a user answers "Is it X?" after a scan, the photo is labelled with the right
+   dish. On the **Teach the model** page they can also upload a photo and pick its dish without
+   scanning. Each labelled photo waits for review (at most `MAX_PENDING_SAMPLES` per user). Users
+   see their photos' status and can withdraw any of them; deleting a scan withdraws its photo too.
+2. **Review.** On the admin **Training** page, an admin approves each photo (correcting the dish if
+   needed) or marks it as not used. Only approved photos are ever trained on, so one careless or
+   malicious user can't teach the model wrong answers.
+3. **Retraining.** The admin clicks **Retrain now**. The backend writes a job folder into
+   `model/retrain/jobs/` (the approved photos, shrunk to 512 px exactly like the training set, and a
+   `job.json`). The **retraining worker** (`model/retrain/worker.py`) picks it up and:
+   - drops photos that are near-copies of test photos (perceptual hash), so the test score stays honest;
+   - fine-tunes the **original** model from notebook 2 for 8 epochs on the original train + val
+     photos plus every approved photo, with the notebook's settings (pretrained bases unfrozen,
+     BatchNorm frozen, class weights, label smoothing, MixUp for EfficientNetB0). Starting from the
+     original each time, not from the last retrain, keeps errors from piling up, and a photo that is
+     later rejected or withdrawn drops out of the next model;
+   - scores the current and the retrained model on the 141 test photos;
+   - only if the retrained model is at least as good on **both** accuracy and macro-F1, saves it as
+     `final_model_v<N>.keras` and points `model_info.json` at it (with a `retrain_history` entry).
+     The model service notices the change and switches over by itself; the old model keeps
+     answering until the new one is loaded, so no scan fails during the switch.
+4. The Training page shows the worker's progress, each retrain's old → new test scores, and which
+   photos are in the model now. The worker deletes the photos from the job folder when the job ends.
+
+Start the worker (it needs the local `dataset/splits` and, for speed, an NVIDIA GPU; a retrain takes
+about 6 minutes on a 6 GB laptop GPU):
+
+```bash
+docker compose --profile retrain up -d retrainer
+```
+
+Because the test photos decide every promotion, they are no longer completely unseen after many
+retrains; the notebook's 81.6% stays the reference score for the original model. To go back to the
+original model, set `best_model` in `model_info.json` back to `final_model.keras`.
 
 ## Security notes
 
@@ -125,6 +168,10 @@ Feedback is stored, but it does not retrain the model by itself.
   re-encoded (dropping EXIF/GPS data) and saved under a random name. Images are served only to their
   owner and to admins.
 - Every history, feedback and image query is scoped to the signed-in user; other users' ids return 404.
+- Learning from users: only admin-approved photos are trained on; a retrained model is promoted only
+  if it is at least as good on the fixed test photos, and photos that copy a test photo are dropped.
+  The backend and the retraining worker share only a job folder; each side validates the other's
+  files (known dishes, file names inside the job folder, size-capped status with checked values).
 - Model service: published on `127.0.0.1` only, never parses image files (it receives raw pixels of
   a fixed, checked size from the backend), loads the model in Keras safe mode from a read-only mount,
   and runs as a non-root user. The backend treats its replies as untrusted and fails closed (503)

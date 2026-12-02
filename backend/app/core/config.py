@@ -30,6 +30,11 @@ class Settings(BaseSettings):
     # Base URL of the model service (docker compose service "model"); empty = placeholder predictor
     model_url: str = ""
     model_timeout_seconds: float = 10.0
+    # Folder shared with the retraining worker (docker compose service "retrainer"): the backend
+    # writes one folder per job, the worker writes status.json back and a heartbeat file.
+    retrain_dir: Path = ROOT_DIR / "model" / "retrain" / "jobs"
+    # A user can have at most this many labelled photos waiting for review.
+    max_pending_samples: int = 50
 
     seed_user_name: str = "Dorji"
     seed_user_email: str = ""
@@ -49,6 +54,12 @@ class Settings(BaseSettings):
     @property
     def upload_path(self) -> Path:
         path = self.upload_dir if self.upload_dir.is_absolute() else BACKEND_DIR / self.upload_dir
+        path.mkdir(parents=True, exist_ok=True)
+        return path
+
+    @property
+    def retrain_path(self) -> Path:
+        path = self.retrain_dir if self.retrain_dir.is_absolute() else BACKEND_DIR / self.retrain_dir
         path.mkdir(parents=True, exist_ok=True)
         return path
 

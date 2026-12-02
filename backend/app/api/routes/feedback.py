@@ -5,6 +5,7 @@ from app.api.deps import CurrentUser, DbSession
 from app.api.routes.predictions import to_out
 from app.models import Feedback, Prediction
 from app.schemas import FeedbackIn, PredictionOut
+from app.services.training import record_scan_answer
 
 router = APIRouter(tags=["feedback"])
 
@@ -30,4 +31,6 @@ def submit_feedback(body: FeedbackIn, user: CurrentUser, db: DbSession) -> Predi
         prediction.feedback.comment = body.comment
     db.commit()
     db.refresh(prediction)
+    # The answer labels the photo; it waits for an admin's review before any retraining uses it.
+    record_scan_answer(db, prediction)
     return to_out(prediction)

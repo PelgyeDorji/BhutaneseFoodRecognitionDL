@@ -11,6 +11,7 @@ os.environ["DATABASE_URL"] = f"sqlite:///{(_tmp / 'test.db').as_posix()}"
 os.environ["UPLOAD_DIR"] = str(_tmp / "uploads")
 os.environ["JWT_SECRET"] = "test-secret-" + "x" * 40
 os.environ["MODEL_URL"] = ""
+os.environ["RETRAIN_DIR"] = str(_tmp / "retrain")
 
 import pytest  # noqa: E402
 from fastapi.testclient import TestClient  # noqa: E402

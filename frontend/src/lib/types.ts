@@ -85,3 +85,45 @@ export type AdminSummary = {
   accuracy: number | null
   mix_ups: Stats['mix_ups']
 }
+
+export type SampleStatus = 'pending' | 'approved' | 'rejected'
+
+export type TrainingSample = {
+  id: number
+  label: string
+  label_name: string
+  source: 'scan' | 'upload'
+  status: SampleStatus
+  in_model: boolean
+  created_at: string
+  image_url: string
+  thumb_url: string
+}
+
+export type AdminTrainingSample = TrainingSample & { user: Owner }
+
+export type RetrainJob = {
+  id: number
+  status: 'queued' | 'running' | 'done' | 'failed'
+  samples: number
+  skipped: number
+  promoted: boolean | null
+  model_name: string | null
+  current_accuracy: number | null
+  current_macro_f1: number | null
+  new_accuracy: number | null
+  new_macro_f1: number | null
+  new_top3_accuracy: number | null
+  message: string | null
+  created_at: string
+  started_at: string | null
+  finished_at: string | null
+}
+
+export type TrainingOverview = {
+  counts: { pending: number; approved: number; rejected: number; in_model: number; approved_not_in_model: number }
+  model: string | null
+  worker_online: boolean
+  active_job: RetrainJob | null
+  jobs: RetrainJob[]
+}
