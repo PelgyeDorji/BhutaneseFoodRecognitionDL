@@ -1,0 +1,115 @@
+{
+  "best_model": "final_model.keras",
+  "best_model_description": "ensemble trained on all train + val photos (mobilenetv2_full_seed1 + mobilenetv2_full_seed2 + efficientnetb0_full_seed1 + efficientnetb0_full_seed2, softmax outputs averaged); chosen by 5-fold cross-validated macro-F1",
+  "class_names": [
+    "bathup",
+    "ema_datshi",
+    "goep",
+    "hoentay",
+    "jangbali",
+    "jasha_maru",
+    "kewa_datshi",
+    "khule",
+    "momo",
+    "phaksha_paa",
+    "puta",
+    "shakam_paa",
+    "shamu_datshi",
+    "thukpa",
+    "ting_momo"
+  ],
+  "input_size": [
+    256,
+    256
+  ],
+  "preprocessing": "Convert to RGB, resize to 256x256 (bilinear, no crop), float32 pixels in [0, 255], shape (1, 256, 256, 3). Do NOT normalise: the model scales pixels internally.",
+  "results": {
+    "custom_cnn": {
+      "val_accuracy": 0.5774647887323944,
+      "val_macro_f1": 0.5724813180567657,
+      "test_accuracy": 0.5390070921985816,
+      "test_top3_accuracy": 0.8368794326241135,
+      "test_macro_precision": 0.5981349206349206,
+      "test_macro_recall": 0.5477348577348576,
+      "test_macro_f1": 0.5348584157967703,
+      "parameters": 2805231.0,
+      "trainable_parameters": 2800431.0,
+      "file_size_mb": 33.939895,
+      "latency_ms": 48.58822006666894,
+      "epochs": 300.0,
+      "train_minutes": 15.674485786755879
+    },
+    "mobilenetv2": {
+      "val_accuracy": 0.795774647887324,
+      "val_macro_f1": 0.7585811477840463,
+      "test_accuracy": 0.7730496453900709,
+      "test_top3_accuracy": 0.9219858156028369,
+      "test_macro_precision": 0.7617460317460318,
+      "test_macro_recall": 0.7524860324860326,
+      "test_macro_f1": 0.7438744523450407,
+      "parameters": 4390607.0,
+      "trainable_parameters": 4294735.0,
+      "file_size_mb": 52.566777,
+      "latency_ms": 110.86056886666331,
+      "epochs": 55.0,
+      "train_minutes": 3.5184852282206216
+    },
+    "efficientnetb0": {
+      "val_accuracy": 0.8450704225352113,
+      "val_macro_f1": 0.8389482971639262,
+      "test_accuracy": 0.7446808510638298,
+      "test_top3_accuracy": 0.9078014184397163,
+      "test_macro_precision": 0.7384001184001184,
+      "test_macro_recall": 0.7303207903207903,
+      "test_macro_f1": 0.7203532530421076,
+      "parameters": 4068786.0,
+      "trainable_parameters": 3984747.0,
+      "file_size_mb": 49.100427,
+      "latency_ms": 212.49402886667212,
+      "epochs": 55.0,
+      "train_minutes": 4.521658929189046
+    },
+    "final_model": {
+      "val_accuracy": NaN,
+      "val_macro_f1": NaN,
+      "test_accuracy": 0.8156028368794326,
+      "test_top3_accuracy": 0.9432624113475178,
+      "test_macro_precision": 0.8178536496183556,
+      "test_macro_recall": 0.7931779331779332,
+      "test_macro_f1": 0.794972941407232,
+      "parameters": 16918786.0,
+      "trainable_parameters": 92220.0,
+      "file_size_mb": 70.602208,
+      "latency_ms": 593.2431257000038,
+      "epochs": 55.0,
+      "train_minutes": 24.681636357307433
+    }
+  },
+  "cross_validation": {
+    "mobilenetv2": {
+      "cv_accuracy": 0.8317535545023697,
+      "cv_top3_accuracy": 0.957345971563981,
+      "cv_macro_precision": 0.8279011740105886,
+      "cv_macro_recall": 0.8206007191930114,
+      "cv_macro_f1": 0.8210058456534767
+    },
+    "efficientnetb0": {
+      "cv_accuracy": 0.8293838862559242,
+      "cv_top3_accuracy": 0.9644549763033176,
+      "cv_macro_precision": 0.8371807297019659,
+      "cv_macro_recall": 0.810715141206248,
+      "cv_macro_f1": 0.8146845734815747
+    },
+    "ensemble": {
+      "cv_accuracy": 0.8471563981042654,
+      "cv_top3_accuracy": 0.966824644549763,
+      "cv_macro_precision": 0.8482232054073838,
+      "cv_macro_recall": 0.8315470023306105,
+      "cv_macro_f1": 0.8352275375563739
+    }
+  },
+  "versions": {
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2"
+  }
+}

@@ -22,9 +22,10 @@ backend/uploads/*
 dataset/*
 !dataset/README.md
 
-# Trained models (large; share via Drive/Releases)
-model/saved_models/*
-!model/saved_models/.gitkeep
+# Trained models: only the deployed model (final_model.keras, stored with Git LFS) is committed,
+# with its model_info.json, results and plots. The single models from notebook 2 stay local.
+model/saved_models/*.keras
+!model/saved_models/final_model.keras
 
 # Editors / OS
 .vscode/

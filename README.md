@@ -38,8 +38,8 @@ docker compose up -d db model
 ```
 
 The first `docker compose up` builds the model service image (about 2 GB, a few minutes). The
-service needs `model/saved_models/final_model.keras` and `model_info.json`, which are not committed
-(see `model/README.md`); it takes about 20 seconds to load the model and is ready when
+service needs `model/saved_models/final_model.keras`, which is stored with Git LFS: install Git LFS
+before cloning, or run `git lfs pull` if the file is only a few hundred bytes. It takes about 20 seconds to load the model and is ready when
 `docker compose ps` shows it as healthy.
 
 If port 5432 is already taken (another project's Postgres), set `POSTGRES_PORT` to a free port and

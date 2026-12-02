@@ -39,7 +39,9 @@ The model runs in the **model service** (`serve/`), the `model` service in the r
 `saved_models/` read-only and serves whatever `saved_models/model_info.json` names
 (`final_model.keras`), so a retrained model only needs `docker compose restart model`.
 
-`saved_models/` is not committed (large); share it through Drive or a GitHub release.
+`final_model.keras` is committed with Git LFS (install Git LFS before cloning, or run
+`git lfs pull` afterwards); the single models (`custom_cnn.keras`, `mobilenetv2.keras`,
+`efficientnetb0.keras`) are not committed, so rerun notebook 2 to recreate them.
 `model_info.json` records the preprocessing contract the service follows:
 
 - photos are first shrunk to at most 512 px (LANCZOS), as notebook 1 did; the backend does this
